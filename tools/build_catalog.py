@@ -26,7 +26,7 @@ MATERIAL = {256: "Plastic", 272: "SmoothPlastic", 288: "Neon", 1568: "Glass", 15
 TEXKEYS = {("ParticleEmitter", "Texture"): "PE", ("Beam", "Texture"): "Beam", ("Trail", "Texture"): "Trail",
            ("Decal", "Texture"): "Decal", ("Texture", "Texture"): "Decal", ("MeshPart", "TextureID"): "MeshTex",
            ("SpecialMesh", "TextureId"): "MeshTex"}
-TEX_COLS = ["id", "name", "look", "tags", "role", "uses", "classes", "flipbook", "flip_mode", "fps", "orientation",
+TEX_COLS = ["id", "name", "grade", "quality", "dup_of", "look", "tags", "role", "uses", "classes", "flipbook", "flip_mode", "fps", "orientation",
             "life_med", "size_peak_med", "speed_med", "light_emission", "colours", "emit_count_med", "names", "modules",
             "notes", "thumb"]
 MESH_COLS = ["id", "name", "look", "tags", "family", "uses", "classes", "size_med", "materials", "colours",
@@ -172,7 +172,7 @@ def cmd_usage(o):
                       "speed_med": med(d["speed"], 1), "light_emission": med(d["le"]), "colours": top(C(d["col"]), 3, " "),
                       "emit_count_med": med(d["ec"], 0), "names": top(C(d["names"]), 6), "modules": top(C(d["mods"]), 8)})
     trows.sort(key=lambda r: -r["uses"])
-    write_tsv(os.path.join(CAT, "_usage_tex.tsv"), trows, [c for c in TEX_COLS if c not in ("name", "look", "tags", "role", "notes", "thumb")])
+    write_tsv(os.path.join(CAT, "_usage_tex.tsv"), trows, [c for c in TEX_COLS if c not in ("name", "grade", "quality", "dup_of", "look", "tags", "role", "notes", "thumb")])
     mrows = []
     for i, d in M.items():
         mrows.append({"id": i, "uses": len(d["cls"]), "classes": top(C(d["cls"]), 2, "+"),
@@ -220,6 +220,10 @@ def cmd_merge(o):
             key = (t.get("texture_id") or t.get("mesh_id") or t.get("id") or "").strip()
             if key:
                 notes[key] = t
+        quality = {}
+        if kind == "tex":
+            for q in read_tsv(os.path.join(CAT, "quality.tsv")):
+                quality[q["id"]] = q
         names = collections.Counter()
         for r in rows:
             t = tags.get(r["id"], {})
@@ -233,6 +237,10 @@ def cmd_merge(o):
             r["tags"] = t.get("tags", "")
             n = notes.get(r["id"], {})
             if kind == "tex":
+                q = quality.get(r["id"], {})
+                r["grade"] = q.get("grade", "")
+                r["quality"] = "; ".join(x for x in (q.get("reason", ""), q.get("flags", ""), q.get("notes", "")) if x)
+                r["dup_of"] = q.get("dup_of", "")
                 r["role"] = t.get("role") or n.get("your role guess") or n.get("role") or n.get("role_guess") or ""
             else:
                 r["family"] = t.get("family") or ""
@@ -264,7 +272,7 @@ def cmd_xlsx(o):
             cell.font = Font(bold=True, color="FFFFFF"); cell.fill = PatternFill("solid", fgColor="30343C")
         ws.freeze_panes = "C2"
         ws.column_dimensions["A"].width = px / 7 + 1
-        widths = {"id": 18, "name": 28, "look": 46, "tags": 34, "role": 20, "family": 18, "names": 40, "modules": 44,
+        widths = {"id": 18, "name": 28, "grade": 7, "quality": 34, "dup_of": 18, "look": 46, "tags": 34, "role": 20, "family": 18, "names": 40, "modules": 44,
                   "colours": 24, "notes": 40, "size_med": 20, "materials": 20, "asset_url": 34, "textures": 24,
                   "decal_textures": 24, "drive": 22}
         for c, h in enumerate(head, 1):
@@ -296,6 +304,15 @@ def cmd_xlsx(o):
                     ws.add_image(xi, f"A{n}")
                 except Exception as e:  # noqa
                     ws.cell(n, 1).value = "bad image"
+        if "grade" in head:
+            gcol = head.index("grade") + 1
+            fills = {"A": "2E7D32", "B": "558B2F", "C": "EF8F00", "D": "C62828"}
+            for n in range(2, len(rows) + 2):
+                cell = ws.cell(n, gcol)
+                if cell.value in fills:
+                    cell.fill = PatternFill("solid", fgColor=fills[cell.value])
+                    cell.font = Font(bold=True, color="FFFFFF")
+                    cell.alignment = Alignment(horizontal="center", vertical="center")
         ws.auto_filter.ref = f"A1:{get_column_letter(len(head))}{len(rows) + 1}"
     out = os.path.join(CAT, "vfx_assets.xlsx")
     wb.save(out)

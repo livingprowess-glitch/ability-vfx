@@ -12,6 +12,12 @@ often the reference game uses the asset.
 
 Texture filters:  --class PE|Beam|Trail|Decal|MeshTex   --flipbook none|2x2|4x4|8x8|any
                   --orient camera|worldup|parallel|perp  --min-uses N  --module Name
+                  --min-grade A|B|C|D   (default B: textures graded C or D are hidden)
+
+Quality grades (catalog/quality.tsv): A excellent, B good, C weak (last resort), D never use.
+Duplicate uploads of the same image are collapsed onto the most-used copy (--with-copies lists them).
+Textures are ranked with A above B at equal relevance. C textures appear only when fewer than 4 A/B
+textures match, marked LAST RESORT; D textures never appear unless you pass --min-grade D.
 Mesh filters:     --family ring|sphere|...  --material Neon|ForceField|Glass  --min-uses N  --module Name
 
 It always writes a contact sheet PNG of the candidates (default: catalog/_picks/<kind>_<words>.png) and prints
@@ -66,6 +72,13 @@ def fnum(v):
         return 0.0
 
 
+GRADE_BONUS = {"A": 4, "B": 0, "C": -6, "D": -20, "": -3}
+
+
+def grade_of(r):
+    return (r.get("grade") or "").strip().upper()[:1]
+
+
 def show(kind, rows):
     for r in rows:
         if kind == "tex":
@@ -75,6 +88,9 @@ def show(kind, rows):
                   + (f"  life~{r['life_med']}s size~{r.get('size_peak_med', '')} LE={r.get('light_emission', '')} {r.get('orientation', '')}" if r.get("life_med") else ""))
             print(f"{'':>18}look: {r.get('look', '')}  | tags: {r.get('tags', '')}")
             print(f"{'':>18}seen as: {r.get('names', '')}  | in: {r.get('modules', '')}  | colours: {r.get('colours', '')}")
+            g = grade_of(r) or "?"
+            tag = {"C": "  ** LAST RESORT (grade C) **", "D": "  ** DO NOT USE (grade D) **"}.get(g, "")
+            print(f"{'':>18}quality {g}: {r.get('quality', '') or '-'}{tag}")
         else:
             print(f"{r['id']:>16}  {r.get('name') or '(unnamed)':<30} x{r['uses']:<4} {r['classes']:<20} family={r.get('family', '')}"
                   f"  size~{r.get('size_med', '')}  {r.get('materials', '')}  T~{r.get('transparency_med', '')}")
@@ -95,6 +111,8 @@ def main():
     ap.add_argument("--module")
     ap.add_argument("--not", dest="exclude", action="append", default=[], help="exclude assets matching this word (repeatable)")
     ap.add_argument("--min-uses", type=int, default=0)
+    ap.add_argument("--with-copies", action="store_true", help="also list duplicate uploads of the same image")
+    ap.add_argument("--min-grade", default="B", choices=list("ABCD"), help="lowest texture grade to show (default B)")
     ap.add_argument("--top", type=int, default=24)
     ap.add_argument("--sheet")
     o = ap.parse_args()
@@ -106,6 +124,9 @@ def main():
             rows = load(kind)
             c = collections.Counter((r.get(col) or "(untagged)") for r in rows)
             print(f"{kind}: {len(rows)} assets, {sum(1 for r in rows if r.get('name'))} named")
+            if kind == "tex":
+                gc = collections.Counter(grade_of(r) or "?" for r in rows)
+                print("  quality grades: " + ", ".join(f"{g}={gc.get(g, 0)}" for g in "ABCD?"))
             print("  " + ", ".join(f"{k}={v}" for k, v in c.most_common(40)))
         return
     if o.kind == "id":
@@ -116,7 +137,8 @@ def main():
                 pd = os.path.join(CAT, "_picks")
                 os.makedirs(pd, exist_ok=True)
                 path = o.sheet or os.path.join(pd, f"{kind}_id_{'_'.join(r['id'] for r in hit)[:80]}.png")
-                vfxcat.contact_sheet([(r["id"], r["id"], (r.get("name") or "")[5:29]) for r in hit], path, cols=6, cell=170, kind=kind)
+                lab = lambda r: (((grade_of(r) or "?") + " ") if kind == "tex" else "") + re.sub(r"^(pe|flip|beam|trail|decal|mesh)_", "", r.get("name") or "")
+                vfxcat.contact_sheet([(r["id"], r["id"], lab(r)[:24]) for r in hit], path, cols=6, cell=170, kind=kind)
                 print("\nPICK SHEET (Read this image before choosing): " + os.path.normpath(path))
         return
 
@@ -140,6 +162,10 @@ def main():
                     continue
             if o.orient and r.get("orientation") != ORI.get(o.orient, o.orient):
                 continue
+            if grade_of(r) == "D" and o.min_grade != "D":
+                continue
+            if r.get("dup_of") and not o.with_copies:
+                continue  # the same image under another id; the most-used copy is listed instead
         else:
             if o.family and o.family.lower() not in (r.get("family") or "").lower():
                 continue
@@ -148,10 +174,24 @@ def main():
         words = o.words + ["-" + x for x in o.exclude]
         s = score(r, kind, words) if words else 1
         if s:
-            out.append((s, fnum(r.get("uses")), r))
+            bonus = GRADE_BONUS.get(grade_of(r), -3) if kind == "tex" else 0
+            out.append((s + bonus, fnum(r.get("uses")), r))
     out.sort(key=lambda t: (-t[0], -t[1]))
+    note = ""
+    if kind == "tex":
+        allowed = "ABCD"[: "ABCD".index(o.min_grade) + 1]
+        good = [t for t in out if grade_of(t[2]) in allowed and grade_of(t[2]) in "AB"]
+        weak = [t for t in out if grade_of(t[2]) in allowed and grade_of(t[2]) not in "AB"]
+        hidden = len(out) - len(good) - len(weak)
+        if o.min_grade in "AB" and len(good) < 4:
+            weak = [t for t in out if grade_of(t[2]) == "C"]
+            note = f" (fewer than 4 A/B matches: {len(weak)} grade-C textures added as LAST RESORT)"
+            hidden = len(out) - len(good) - len(weak)
+        out = good + weak
+        if hidden:
+            note += f"; {hidden} lower-grade matches hidden (--min-grade C or D to see them)"
     picks = [t[2] for t in out[:o.top]]
-    print(f"{len(out)} match, showing {len(picks)}")
+    print(f"{len(out)} match, showing {len(picks)}{note}")
     show(kind, picks)
     if picks:
         pd = os.path.join(CAT, "_picks")
@@ -159,7 +199,10 @@ def main():
         filt = [str(v) for v in (o.cls, o.flipbook, o.orient, o.family, o.material, o.module, o.min_uses or None, o.top if o.top != 24 else None) if v]
         slug = re.sub(r"[^a-z0-9]+", "_", " ".join(o.words + filt).lower()).strip("_")[:90] or "all"
         path = o.sheet or os.path.join(pd, f"{kind}_{slug}.png")
-        items = [(r["id"], r["id"], re.sub(r"^(pe|flip|beam|trail|decal|mesh)_", "", r.get("name") or r.get("names") or "")[:24]) for r in picks]
+        def label(r):
+            nm = re.sub(r"^(pe|flip|beam|trail|decal|mesh)_", "", r.get("name") or r.get("names") or "")
+            return ((grade_of(r) or "?") + " " + nm if kind == "tex" else nm)[:24]
+        items = [(r["id"], r["id"], label(r)) for r in picks]
         vfxcat.contact_sheet(items, path, cols=6, cell=170, kind=kind)
         print(f"\nPICK SHEET (Read this image before choosing): {os.path.normpath(path)}")
 

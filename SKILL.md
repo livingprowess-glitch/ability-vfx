@@ -14,6 +14,8 @@ references were not provable from the code.
 1. **Never guess an asset id.** Every texture and mesh id you put in an effect comes from `tools/pick.py`, and
    you have **Read the pick sheet image** it wrote and can say in one line why that asset fits. If nothing fits,
    say so; do not invent an id or reuse one from memory.
+   **Use only grade A and B textures.** A grade C texture is a last resort: use it only when the picker shows
+   it as LAST RESORT and no A/B texture can do the job, and tell the user which one and why. Never use grade D.
 2. **Read before you build.** Find the closest reference ability in `breakdowns/INDEX.md`, read its breakdown,
    then read the reference file for each layer type you will use. Quote the numbers you are borrowing.
 
@@ -69,7 +71,13 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
   decal textures worn on it, drive system and scale behaviour. Start from those values.
 - It prints `PICK SHEET: <path>.png`. **Read that image**, then choose. State the choice as
   `tex <id> (<name>): <why it fits this beat>`.
-- Prefer assets with many uses (proven, and their measured settings are reliable) unless the look demands a rare one.
+- **Quality grades** (`catalog/quality.tsv`, shown on every row and in front of each sheet label): A excellent,
+  B good, C weak, D broken or unusable (moderated "unavailable" placeholders, blank, baked square background).
+  The picker hides C and D by default, ranks A above B at equal relevance, adds C only when fewer than 4 A/B
+  textures match (marked LAST RESORT), and collapses duplicate uploads of the same image onto one id.
+  Prefer A for the hero layers (core flash, main ring, slash, the shape the eye lands on); B is fine for
+  supporting layers. `--min-grade C` shows weak ones on purpose, e.g. to compare.
+- Between equal grades, prefer assets with many uses (proven, and their measured settings are reliable).
 - `catalog/vfx_assets.xlsx` is the same catalog as a spreadsheet with embedded thumbnails for the user to browse.
   `catalog/textures.tsv` and `catalog/meshes.tsv` are the grep-able source.
 - These ids belong to other creators' uploads. Tell the user when an effect depends on them, and offer to swap in
@@ -161,7 +169,7 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
 - `task.wait` chains for stagger; emitting from templates; destroying a live emitter's parent to stop it.
 - Shake on wind-up, FOV restored to a constant, edits to the map's main ColorCorrection, bloom without a stack guard.
 - Dead attributes and two timings on one layer; zero-size Start poses; start transparency far above 1.
-- An asset id you have not looked at.
+- An asset id you have not looked at, or a grade D texture.
 
 ## Checklist before showing an effect
 - [ ] Beat sheet exists; every hit-frame element fires in the same call; cleanup time set at creation.
@@ -169,10 +177,12 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
 - [ ] 3-5 mesh layers, 3+ meshes, non-uniform scale, different durations, each one moves; streaked ones rotate.
 - [ ] Camera/screen/light values taken from the lookup table for this weight class, all over by ~0.5 s.
 - [ ] Every texture and mesh id came from a pick sheet you read; each has a one-line reason.
+- [ ] Every texture is grade A or B (any grade C is named to the user with the reason); no grade D.
 - [ ] Culling distance set; templates untouched; nothing yields at module top level.
 
 ## Maintaining the study
 `tools/` rebuilds everything from a place file: `rbxlx_extract.py` (place → scripts, instances), `vfxdump.py`
 (compact subtree dump), `build_catalog.py usage|sheets|merge|xlsx`, `fetch_thumbs.py`, `build_index.py`,
-`studio.py` (command-line client for the official Roblox Studio MCP). See `tools/README.md`. To add a new
-reference game or new assets: extract, run `usage`, fetch thumbnails, tag the new sheets, `merge`, `xlsx`.
+`grade_quality.py` (texture quality grades), `studio.py` (command-line client for the official Roblox Studio MCP). See `tools/README.md`. To add a new
+reference game or new assets: extract, run `usage`, fetch thumbnails, tag the new sheets, grade them
+(`grade_quality.py metrics`, `sheets`, grade by eye, `merge`), then `build_catalog.py merge` and `xlsx`.
