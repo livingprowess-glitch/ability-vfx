@@ -1,0 +1,181 @@
+id	name	look	tags	family
+8501563708	mesh_half_sphere_cut	smooth solid half sphere sliced by a flat plane, seen from the round side; the most used carrier for scrolling decal textures on domes, blasts and impact bubbles	hemisphere,dome,smooth,solid,decal,carrier,blast	dome/hemisphere
+4681227436	mesh_wind_swirl_torn_ribbons	loose orbit of ragged torn ribbons with feathered spiky edges, open centre, uneven density with a heavy clump on one side; spinning wind burst around a body or impact	wind,swirl,ragged,ribbons,spin,torn,orbit	wind swirl
+7430299023	mesh_wind_ring_flat_wisps	very flat wide ring made of a few thin overlapping blade streaks with tapered tips, hollow centre; a fast low ground wind ring that expands and spins	wind,ring,flat,thin,streaks,spin,ground	wind swirl
+84070513778170	mesh_ring_band_streaked	short upright cylinder band with vertical slits and streak cuts through the wall, open top and bottom; expanding energy ring or shock band around an impact	ring,band,cylinder,streaked,slits,shockwave	ring
+750305703	mesh_ring_wire_thin	extremely thin clean wire hoop, perfectly round, no thickness variation; crisp fast expanding shockwave outline	ring,thin,wire,clean,shockwave,hoop	ring
+121387125059545	mesh_wind_double_ring_blades	two stacked thin rings whose ends break into tapered curved blade tips, slightly tilted against each other; spinning wind ring for dashes and landings	wind,ring,double,blades,spin,tapered	wind swirl
+136867373491158	mesh_bowl_open_smooth	smooth open bowl, half sphere with the hollow facing up and a visible rim; rising dome or crater shell that grows outward	bowl,hemisphere,open,smooth,dome,shell	dome/hemisphere
+17700114556	mesh_cone_frustum_solid	solid truncated cone, wide base and flat narrower top, smooth sides; flaring blast column or shock cone that widens as it grows	cone,frustum,truncated,solid,smooth,blast	cone/tornado
+5423346840	mesh_wind_swirl_thin_ribbons	sparse spiral of thin curved ribbons crossing each other at shallow angles, mostly hollow; light rising wind twirl	wind,swirl,thin,ribbons,spiral,sparse	wind swirl
+7472640445	mesh_ring_band_tapered_width	thin ring band whose wall height varies around the circle, tall at the front and paper thin at the back; fast flat shockwave that collapses in height	ring,band,thin,tapered,shockwave,flat	ring
+7423457269	mesh_cone_shallow_funnel	shallow inverted cone dish with radial facets, wide flat top and a point underneath; funnel burst or downward impact cone	cone,funnel,shallow,dish,faceted,impact	cone/tornado
+70748882767267	mesh_crossed_planes_streaked	three flat streaked blades intersecting at one edge like a folded fan or arrow fletching; crossed planes that carry a streak texture for thrust and dash lines	planes,crossed,blades,fan,streaks,thrust,carrier	shell (decal carrier)
+5922911496	mesh_ring_ragged_debris	thin wide ring with a frayed broken outline and small chips scattered along the edge; dusty ground shock ring	ring,ragged,broken,debris,thin,ground	ring
+4920625565	mesh_wind_double_ring_wisps	two concentric thin rings with short blade wisps peeling off the outer edge, flat; spinning wind ring with trailing tails	wind,ring,double,wisps,flat,spin	wind swirl
+7211026250	mesh_wind_swirl_torn_ribbons_b	orbit of ragged torn ribbons with spiky feathered edges and a heavy clump on the right, near twin of the top wind swirl; chaotic spinning wind burst	wind,swirl,ragged,torn,spin,chaotic	wind swirl
+7722530552	mesh_ring_flat_washer	flat thick washer, wide annulus with a round hole in the middle and slightly bevelled face; flat ground ring or halo plate	ring,washer,annulus,flat,thick,halo	ring
+79805169658691	mesh_dome_hollow_half_shell	hollow half sphere shell seen from the side with the open rim visible, thin wall; dome shield or expanding blast shell	dome,hemisphere,hollow,shell,shield,blast	dome/hemisphere
+93715862823147	mesh_wind_tornado_tangled_ribbons	tall tangle of thin ribbons spiralling around a vertical axis, crossing at many angles, airy and uneven; rising whirlwind column	wind,tornado,vertical,ribbons,tangled,rising	wind swirl
+5769821635	mesh_flat_jagged_streak	flat horizontal sliver with a long needle point on one side and a jagged sawtooth burst on the other, zero height; ground streak or flat slash flash	flat,jagged,streak,pointed,slash,sawtooth	crescent/slash
+5922911630	mesh_wind_swirl_sparse_fragments	very sparse ring of small thin curved fragments with tiny spiky tips, mostly empty; faint wind accent around a charge	wind,swirl,sparse,fragments,thin,faint	wind swirl
+18739246604	mesh_cylinder_tapered_cup	closed smooth tapered cylinder, wider at the top than the base like a cup; pillar or dash column that stretches upward	cylinder,tapered,cup,pillar,smooth,solid	cylinder/tube
+7628060784	mesh_bowl_shallow_dish	shallow smooth dish with a soft rim, wider than it is deep; low dome or ground impact bowl	bowl,dish,shallow,smooth,dome,ground	dome/hemisphere
+7472102456	mesh_ring_band_thin_clean	clean thin ring band with a small even wall height, slightly tilted; simple expanding shock ring	ring,band,thin,clean,shockwave,simple	ring
+92402376579619	mesh_streak_blades_v_pair	two tall flat blades with vertical streak grooves leaning apart in a V; upward streak burst or geyser sides	blades,streaked,vertical,v,burst,tall	other
+7183193418	mesh_wind_claw_ribbons_rising	four or five thin curved ribbons sweeping upward like claws from a common base, tapered sharp tips; rising wind slashes around a launch	wind,ribbons,claws,rising,curved,sharp	wind swirl
+5922911838	mesh_wind_swirl_faint_flat	flat faint swirl of hair thin streaks with a few small curled tips, nearly invisible mass; subtle ground wind	wind,swirl,faint,thin,flat,subtle	wind swirl
+14251493221	mesh_disc_shallow_cone_hat	shallow cone disc with a small raised cap in the centre like a flat hat; low shield disc or decal plate	disc,cone,shallow,hat,flat,plate	disc
+13326056785	mesh_disc_flat_small_hole	flat round disc with a small hole in the centre, smooth face; ground decal plate or flat halo	disc,flat,hole,plate,ground,decal	disc
+5697933202	mesh_sphere_smooth	plain smooth sphere; blast core, orb or container bubble	sphere,ball,smooth,orb,blast,bubble	sphere
+1726537151	mesh_ring_broken_ragged_shards	wide flat ring broken into ragged elongated shards with gaps between them; shattered ground shockwave	ring,broken,ragged,shards,flat,shockwave	ring
+104200487677378	mesh_cylinder_waisted_drum	solid cylinder pinched slightly at the waist with flat caps, a gentle hourglass drum; twisting column or pillar base	cylinder,hourglass,waisted,drum,pillar,solid	cylinder/tube
+5697180926	mesh_spike_fan_swept	flat fan of many long sharp spikes swept to one side like a feathered wing or comb; directional burst behind a dash or hit	spikes,fan,swept,sharp,directional,burst	spikes
+71508918655028	mesh_bowl_deep_open	deep smooth open bowl with thin rim, taller than the shallow dish; rising dome wall or crater shell	bowl,deep,open,smooth,dome,shell	dome/hemisphere
+78165263765331	mesh_wind_swirl_sparse_thin_ring	flat sparse ring of thin streak arcs with a couple of small hooked tips, mostly hollow; light wind ring	wind,swirl,sparse,thin,ring,light	wind swirl
+1851169338	mesh_tube_open_twisted	tall open tube with thin walls and a slight twist visible on the surface, no caps; energy column or beam sleeve that scrolls a texture	tube,cylinder,open,tall,column,sleeve	cylinder/tube
+5671930987	mesh_spike_burst_vertical_fan	dense upright fan of jagged sharp spikes radiating from one side, uneven lengths; impact spike burst or splash crown	spikes,burst,jagged,fan,sharp,impact	spikes
+4936753590	mesh_wind_ribbon_single_hook	single long curved ribbon making about three quarters of a loop with a hooked tapered end; one clean wind trail around a limb	wind,ribbon,single,curved,hook,trail	wind swirl
+6351288405	mesh_wind_swirl_chunky_jagged	thick chunky swirl with torn spiky edges and heavy solid pieces, dense on the left; violent wind or debris vortex	wind,swirl,chunky,jagged,dense,violent	wind swirl
+10691561431	mesh_sphere_smooth_b	plain smooth sphere, second copy used for bubbles, distortion shells and cores	sphere,ball,smooth,bubble,distort,core	sphere
+10248063848	mesh_disc_squashed_torus_dimple	squashed rounded disc with a dimple in the centre like a flattened donut; thick soft disc for flat blasts and slash plates	disc,torus,squashed,dimple,rounded,thick	disc
+5787412714	mesh_ring_ribbon_tapered_tail	tilted ribbon ring whose band narrows into a thin trailing tail on one side; spinning ring with a sense of direction	ring,ribbon,tapered,tail,tilted,spin	ring
+132076825196721	mesh_ring_band_medium_wall	plain ring band with a medium even wall, open cylinder slice; standard expanding shock ring	ring,band,cylinder,plain,shockwave,even	ring
+119539621916735	mesh_wind_swirl_layered_chunks	layered ragged swirl ring with several stacked torn bands and loose chunks; heavy spinning wind around an explosion	wind,swirl,layered,ragged,chunks,heavy	wind swirl
+11326621393	mesh_crescent_flat_spiral	flat thick C shaped spiral swoosh with one blunt end and one tapering end; flat slash crescent or spin swipe	crescent,spiral,flat,swoosh,slash,thick	crescent/slash
+5370376390	mesh_ring_thin_double_edge	thin ring with a doubled edge line, low wall, clean; crisp expanding shockwave	ring,thin,double,clean,shockwave,crisp	ring
+9461802538	mesh_disc_flat_ellipse_plate	perfectly flat thin round plate with no hole; flat carrier for slash and ground decal textures	disc,flat,plate,thin,slash,carrier	disc
+8418190596	mesh_ring_flat_thick_jagged_gap	thick flat ring band with a torn jagged break on one side, sloped face; cracked ground ring or broken halo	ring,thick,flat,broken,jagged,gap	ring
+18651634841	mesh_ring_conical_wide_band	wide ring band that flares outward like the rim of a bowl, open centre; flared shockwave ring	ring,conical,flared,wide,band,shockwave	ring
+4849911853	mesh_ring_thorny_flat	flat thin ring whose outer rim carries short irregular thorn spikes, hollow centre; a sharp ground shockwave with bite	ring,thorns,spiky,flat,thin,shockwave	ring
+14425625600	mesh_sphere_smooth_c	plain smooth sphere used as a blast ball that scales from nothing	sphere,ball,smooth,blast,orb,grow	sphere
+4933939180	mesh_scraps_torn_floating	a handful of separate torn scraps with holes and stringy points drifting apart, no overall ring; shredded energy or cloth fragments rising from a hit	scraps,torn,fragments,scattered,ragged,rising	shards/rocks
+120122174162771	mesh_ice_sheet_crumpled	low flat slab of crumpled sharp facets like crushed ice or foil with a pointed end; ice sheet or frozen ground patch	ice,sheet,crumpled,faceted,sharp,ground	shards/rocks
+12771419678	mesh_ring_wire_thin_b	very thin clean wire hoop, second copy; large distant shockwave outline	ring,thin,wire,clean,shockwave,large	ring
+5774635802	mesh_ring_spike_fringe_hanging	ring made entirely of dense needle spikes hanging downward like a grass skirt, hollow middle; bristling burst collar around a blast	ring,spikes,fringe,dense,needles,collar	ring
+4316118084	mesh_spike_crown_burst	crown of tall sharp triangular spikes fanning up and outward from a small round base, uneven heights; ground eruption or splash crown	spikes,crown,burst,sharp,eruption,splash	spikes
+120381169720201	mesh_capsule_bullet_dome	smooth upright cylinder with a rounded dome cap, bullet or capsule shape; beam head, pillar shell or shield capsule	capsule,bullet,pillar,rounded,smooth,beam	beam/pillar
+15992361409	mesh_tornado_dense_tangled	dense funnel of many tangled ribbons, wide and messy at the top and narrowing below, lots of crossing strands; violent whirlwind or reverse suction wind	tornado,funnel,dense,tangled,ribbons,whirlwind	cone/tornado
+15093843406	mesh_sphere_smooth_d	plain smooth sphere, used stretched as an elongated blast	sphere,ball,smooth,stretched,blast,orb	sphere
+14656986640	mesh_spike_blades_curved_cluster	small vertical cluster of thin sharp curved blades mirrored top and bottom like claws; quick stab or impact spike flare	spikes,blades,curved,sharp,claws,flare	spikes
+15400721273	mesh_wind_broad_bands_branching	very broad flat ribbon bands that fork and cross with long thin tips, seen close; heavy sweeping wind bands for big swings	wind,bands,broad,branching,ribbons,sweep	wind swirl
+71480905683012	mesh_teardrop_onion_dome	smooth round body pulled up into a soft point like an onion or water drop; drop shaped blast shell or charge bulb	teardrop,onion,pointed,smooth,bulb,drop	other
+76778499745845	mesh_ring_band_double_thin	thin low ring band with a second inner edge line, clean and wide; fast flat shockwave	ring,band,thin,double,flat,shockwave	ring
+489415286	mesh_ring_crown_zigzag	ring band cut into large even triangular points along the top like a crown; spiked shock ring rising from the ground	ring,crown,zigzag,points,spiked,rising	ring
+6582567291	mesh_disc_flat_ridge_hole	flat thin disc with a small centre hole and a raised lip around it; ground decal plate	disc,flat,hole,ridge,plate,ground	disc
+15499321195	mesh_ring_flat_torus_thick	flat thick rounded ring like a squashed donut with a wide hole; soft ground halo	ring,torus,thick,flat,donut,halo	ring
+13977609871	mesh_disc_shallow_cone	very shallow smooth cone with a soft central peak, almost a disc; low shield or flat impact cone	disc,cone,shallow,smooth,peak,flat	disc
+74866045971507	mesh_slash_flat_hooked_barbs	flat horizontal blade shape with long needle tips and curved hooked barbs along the body; stylised flat slash flash	slash,flat,hooked,barbs,sharp,blade	crescent/slash
+14254104486	mesh_sphere_smooth_dark	plain smooth sphere rendered darker; used stretched long as coloured beam cores	sphere,ball,smooth,stretched,core,beam	sphere
+5922651859	mesh_shock_specks_faint	almost empty frame with a few tiny slivers and one small spiky wisp; very sparse shock fragments, only reads when scaled huge	sparse,slivers,faint,fragments,shock,tiny	other
+5946435396	mesh_shock_large_unseen	no thumbnail	shock,ring,large,unseen,expanding	ring
+5926607506	mesh_wind_cage_vertical_ribbons	loose upright cage of thin curved ribbons with small spiky tufts, roughly spherical outline; wind sphere wrapping a charge or travelling shot	wind,cage,ribbons,vertical,sphere,thin	wind swirl
+15686256212	mesh_wind_loops_faint	very faint pair of thin ribbon loops, almost transparent mass; subtle wind accent	wind,loops,faint,thin,ribbons,subtle	wind swirl
+79093649282943	mesh_wind_swirl_long_tails	flat swirl of long sweeping thin arcs with comet like tapered tails on the left; fast spin wind with motion streaks	wind,swirl,long,tails,flat,spin	wind swirl
+3454554153	mesh_rings_stacked_wire	three or four thin wire hoops stacked and slightly offset; layered ring pulse or charge circles	rings,stacked,wire,thin,pulse,charge	ring
+81201759750966	mesh_sphere_smooth_small_orb	plain smooth sphere used tiny as an orb or trail head	sphere,ball,smooth,orb,small,projectile	sphere
+103303353189974	mesh_blade_teardrop_flat	dark flattened pointed lobe like a leaf or thrown blade, round at one end and sharp at the other; flying slash projectile body	blade,teardrop,pointed,flat,projectile,slash	crescent/slash
+86127234895616	mesh_crescent_shell_curved	curved hollow shell with two sharp ends like a petal or horn, darker inside; curved slash wave projectile	crescent,shell,curved,pointed,slash,projectile	crescent/slash
+15288629614	mesh_sphere_smooth_huge	plain smooth sphere used at huge scale as an inverted sky or domain shell	sphere,ball,smooth,huge,inverted,domain	sphere
+5644846238	mesh_rock_lowpoly_chunk	chunky low poly boulder with flat triangular facets; ground debris rock	rock,lowpoly,faceted,boulder,debris,chunk	shards/rocks
+7167100055	mesh_spike_fan_long_claws	fan of long sharp curved spikes sweeping from lower left to upper right like claw streaks; directional thrust or beam muzzle burst	spikes,fan,long,curved,claws,thrust	spikes
+5704434847	mesh_spike_crown_bowl	bowl shaped crown of large triangular spikes opening upward, even zigzag; rising burst crown around a launch	spikes,crown,bowl,zigzag,rising,burst	spikes
+94345505910150	mesh_wind_swirl_thick_layered	flat swirl of several thick overlapping ribbon bands with heavier clumps on the right; strong spinning wind ring at large scale	wind,swirl,thick,layered,bands,spin	wind swirl
+79301798897773	mesh_cone_bucket_open	open inverted truncated cone like a bucket, wide rim on top and narrow base, thin wall; flaring blast funnel	cone,bucket,open,funnel,flared,blast	cone/tornado
+133837435927928	mesh_ring_ragged_crown_spikes	ragged ring with torn uneven spikes sticking up and out along the rim; rough exploding ground ring	ring,ragged,spikes,crown,torn,explosion	ring
+89036317027705	mesh_dome_solid_half	solid smooth dome sitting flat side down; ground blast dome or shield	dome,hemisphere,solid,smooth,ground,blast	dome/hemisphere
+116910731309687	mesh_sphere_smooth_e	plain smooth sphere used small as a core	sphere,ball,smooth,core,small,orb	sphere
+15551223919	mesh_cone_funnel_ragged_base	inverted cone with a wide flat top narrowing to a ragged streaked lower end; tornado funnel or drill cone	cone,funnel,inverted,ragged,tornado,drill	cone/tornado
+5638740836	mesh_wind_ring_upright_blades	large upright circle built from long curved blade ribbons with sharp tips, open centre; vertical spin ring for cartwheel slashes	wind,ring,upright,blades,curved,spin	wind swirl
+110109841010559	mesh_wind_ring_flat_spiky_wisps	flat ring of thin streaks with spiky wisps flicking off the top edge; fast ground wind ring	wind,ring,flat,spiky,wisps,ground	wind swirl
+117822161592368	mesh_wind_ring_faint_streaks	faint flat ring of thin streak wisps with short tails, low mass; soft wind ring	wind,ring,faint,streaks,flat,soft	wind swirl
+95495228642245	mesh_ice_pillar_crystal_cluster	tall column of jagged overlapping crystal shards with rough faceted faces; ice pillar erupting from the ground	ice,pillar,crystal,jagged,shards,eruption	spikes
+7183193422	mesh_spike_fringe_downward	upright curtain of pointed strips hanging downward with long needle tips, wider at the top; falling spike fringe or rising streak skirt	spikes,fringe,downward,strips,needles,skirt	spikes
+16018479316	mesh_cone_bowl_open_wide	open inverted truncated cone with a wide rim and thin wall, shallower than the bucket; flaring shock funnel	cone,bowl,open,wide,flared,funnel	cone/tornado
+16400873344	mesh_ring_conical_short_band	short ring band that flares outward toward the top, open both sides; flared shock ring	ring,conical,band,short,flared,shockwave	ring
+15751865424	mesh_cone_frustum_tall	solid truncated cone with a flat top, taller and steeper than the wide one; pillar blast or rising shock cone	cone,frustum,tall,solid,pillar,blast	cone/tornado
+12205636999	mesh_sphere_smooth_f	plain smooth sphere that scales up a hundredfold as an explosion ball	sphere,ball,smooth,explosion,grow,orb	sphere
+6351288657	mesh_wind_swirl_streak_arcs	tilted swirl of thin streak arcs layered into a loose spiral with a few curled tips; light spinning wind around a body	wind,swirl,streaks,thin,spiral,light	wind swirl
+101026750100280	mesh_wind_wisps_scattered_tiny	few tiny thin wisps scattered around an empty centre, barely any mass; faint rising wind flecks	wind,wisps,tiny,scattered,faint,rising	wind swirl
+5697180531	mesh_streak_sheet_flat_jagged	flat horizontal sheet of overlapping jagged slivers all pointing the same way, zero height; ground speed streak or flat dash slash	streaks,flat,jagged,slivers,directional,dash	crescent/slash
+5697180112	mesh_streak_sheet_flat_jagged_b	flat horizontal sheet of overlapping jagged slivers pointing one way, twin of the first; ground speed streak for the other side	streaks,flat,jagged,slivers,directional,speed	crescent/slash
+1668442348	mesh_ring_flat_washer_wide	flat wide washer with a round centre hole and thick body; flat halo plate stretched into a tall decal column in use	ring,washer,flat,wide,halo,plate	ring
+11067917371	mesh_sphere_smooth_g	plain smooth sphere, stretched long as a beam body that collapses	sphere,ball,smooth,stretched,beam,collapse	sphere
+7225571664	mesh_bowl_shallow_rimmed	shallow open bowl with a thin visible rim and darker inside; rising dome shell	bowl,shallow,open,rim,dome,shell	dome/hemisphere
+96424733832109	mesh_wind_wisps_vertical_few	three or four thin curved wisps standing upright and crossing, tiny footprint; small rising wind lick	wind,wisps,vertical,thin,few,rising	wind swirl
+117701979506507	mesh_tornado_torn_ribbon_funnel	funnel of broad torn ribbons with ragged spiky lower edges, wide at the top and winding down; chunky whirlwind	tornado,funnel,torn,ribbons,ragged,whirlwind	cone/tornado
+84247499246332	mesh_ring_band_thick_twisted	thick ring band with a twisting sloped face, heavier than the plain bands; solid energy ring	ring,band,thick,twisted,solid,energy	ring
+7471918216	mesh_scraps_spiky_flat_scatter	several separate jagged spiky scraps lying in a flat line with gaps; shattered ground wind or debris flecks	scraps,spiky,jagged,scattered,flat,debris	shards/rocks
+7183193419	mesh_wind_blades_opposite_pair	two small curved blade wisps on opposite sides of an empty centre, feathered tips; minimal spin accent	wind,blades,pair,curved,sparse,spin	wind swirl
+3641410933	mesh_tornado_wire_coil_tall	tall narrow coil of many thin wire loops tightening toward the bottom with loose strands at the top; drill tornado or rising spiral	tornado,coil,wire,tall,spiral,drill	cone/tornado
+12626696970	mesh_wind_rings_wire_faint	flat set of faint concentric wire rings slightly offset, very light; soft multi ring wind pulse	wind,rings,wire,faint,concentric,flat	wind swirl
+7337203849	mesh_disc_flat_plate_b	flat thin round plate with no hole; light or fill disc on the ground	disc,flat,plate,thin,ground,fill	disc
+93431986665839	mesh_bucket_open_tapered_tall	tall open bucket, thin wall, wider at the top and open above; rising energy wall or column sleeve	bucket,tube,open,tapered,tall,wall	cylinder/tube
+9692213763	mesh_ball_white_red_holes_colored	white ball with large black holes outlined in red, textured prop rather than a VFX shape; leftover model part	ball,prop,holes,red,white,textured	prop/model
+94265884837681	mesh_lava_blob_patch_colored	lumpy patch of rounded orange lumps with black scorched tops, baked lava texture; magma puddle on the ground	lava,magma,blob,lumps,orange,ground	ground crack
+9645431458	mesh_sword_blade_thin	long thin upright sword blade with a small guard near the top; weapon model used inside an effect	sword,blade,thin,weapon,prop,long	prop/model
+6553284529	mesh_wind_disc_dense_streaks	flat dense disc of many overlapping streak ribbons swirling around the centre, busy and full; heavy ground vortex	wind,swirl,dense,disc,streaks,vortex	wind swirl
+4729380505	mesh_sphere_smooth_h	plain smooth sphere, single use	sphere,ball,smooth,orb,plain,single	sphere
+128776190160271	mesh_greatsword_upright	long upright greatsword with crossguard and pommel, very thin; spirit weapon model	sword,greatsword,weapon,prop,upright,thin	prop/model
+85444982723134	mesh_rock_fracture_chunk_a	large angular fracture chunk with flat cut faces and a sharp upper corner; shattered wall or cube piece	rock,fracture,chunk,angular,flat,shatter	shards/rocks
+93443947534188	mesh_rock_fracture_chunk_b	broad angular fracture slab with a flat face and a pointed corner on the right; shattered cube piece	rock,fracture,slab,angular,shatter,piece	shards/rocks
+91114139645824	mesh_rock_fracture_chunk_c	pyramid like angular chunk with three flat faces meeting in a peak; shattered cube piece	rock,fracture,pyramid,angular,shatter,peak	shards/rocks
+104889698305014	mesh_rock_fracture_chunk_d	tall narrow angular shard with flat faces, standing on end; shattered cube sliver	rock,fracture,shard,tall,narrow,shatter	shards/rocks
+107783352227651	mesh_rock_fracture_chunk_e	blocky angular chunk with a flat top and slanted cut side; shattered cube corner	rock,fracture,block,angular,corner,shatter	shards/rocks
+135670208594936	mesh_rock_fracture_chunk_f	long wedge shaped angular chunk with a sharp ridge; shattered cube wedge	rock,fracture,wedge,angular,ridge,shatter	shards/rocks
+105592683841604	mesh_rock_fracture_chunk_g	angular chunk with a triangular top face and flat sides; cell fracture piece	rock,fracture,cell,angular,triangular,shatter	shards/rocks
+117014412246977	mesh_castle_wall_square_open	square open box with crenellated battlement edges like a small castle wall; inner prop of a domain or jail	castle,battlement,box,square,prop,wall	prop/model
+85376455649217	mesh_pillar_square_tall	tall thin square column with flat faces; outer pillar or light shaft	pillar,square,tall,column,box,shaft	beam/pillar
+482906818	mesh_sphere_smooth_drop	plain smooth sphere used tiny as a liquid drop	sphere,ball,smooth,drop,tiny,liquid	sphere
+847989174	mesh_puddle_blob_a	flat soft edged puddle with a wavy irregular outline and glossy rounded rim; liquid or blood pool on the ground	puddle,blob,flat,liquid,ground,soft	ground crack
+9896474690	mesh_puddle_blob_b	flat rounded puddle with lobed outline and thicker rim; liquid pool on the ground	puddle,blob,lobed,liquid,ground,flat	ground crack
+4743523462	mesh_puddle_blob_c	flat puddle with gentle lobes and a smooth domed surface; liquid pool on the ground	puddle,blob,smooth,liquid,ground,pool	ground crack
+563974169	mesh_cylinder_solid_plain	plain solid cylinder with flat caps; squashed flat in use as an ice trail patch	cylinder,solid,plain,flat,caps,patch	cylinder/tube
+121121847676577	mesh_lava_blob_patch_colored_b	lumpy patch of rounded orange lumps with black scorched tops, baked lava texture; small magma blob	lava,magma,blob,lumps,orange,small	ground crack
+87365706955067	mesh_crystal_shard_cluster_a	upright cluster of jagged crystal shards leaning outward with rough faceted faces; ice or rock eruption	crystal,shards,cluster,jagged,ice,eruption	spikes
+79244754730187	mesh_crystal_shard_cluster_b	tall flame shaped cluster of jagged crystal shards with one long central spike; ice spire eruption	crystal,shards,spire,jagged,ice,tall	spikes
+72314089817203	mesh_crystal_shard_cluster_c	tall narrow cluster of jagged shards with a thin top spike and a wide crumpled base; ice spire	crystal,shards,spire,narrow,ice,jagged	spikes
+127824204528401	mesh_crystal_shard_cluster_d	slim leaning cluster of jagged shards tapering to a point; thin ice spike	crystal,shards,slim,leaning,ice,spike	spikes
+133914059679750	mesh_crystal_shard_cluster_e	slim upright cluster of jagged shards with a pointed top and rough sides; ice spike	crystal,shards,upright,slim,ice,spike	spikes
+18264658702	mesh_ice_pillar_crystal_big	thick tall column of jagged overlapping crystal shards with a ragged crown; big ice pillar	ice,pillar,crystal,jagged,thick,column	spikes
+72586399956368	mesh_beam_long_unseen	no thumbnail	beam,pillar,long,unseen,cylinder	beam/pillar
+137425180738001	mesh_ring_thin_thorn_halo	thin flat ring with a handful of long sharp thorns pointing outward at even gaps; flame halo or spiked shock ring	ring,thin,thorns,halo,spiked,flame	ring
+133743230147441	mesh_ice_sheet_crumpled_b	flat slab of crumpled sharp facets with a ragged outline, like crushed ice; highlight layer for an ice patch	ice,sheet,crumpled,faceted,ground,patch	shards/rocks
+13131329161	mesh_ring_flat_raised_lip	flat wide ring with a raised inner lip, clean and thick; burning floor ring or ground halo	ring,flat,wide,lip,ground,halo	ring
+17298932627	mesh_pillar_cylinder_blue_colored	tall smooth cylinder coloured deep blue with a bright highlight stripe; main beam body	beam,pillar,cylinder,tall,blue,smooth	beam/pillar
+6192559867	mesh_blade_strip_thin_long	very thin long flat strip tapering slightly, like a blade edge; stand in sword blade	blade,strip,thin,long,flat,sword	crescent/slash
+10849341506	mesh_cone_inverted_faceted	inverted cone with faceted sides, flat wide top and rounded tip at the bottom; drill or downward beam cone	cone,inverted,faceted,drill,pointed,beam	cone/tornado
+12640007832	mesh_ring_hoop_thin_round	thin round hoop with a rounded tube profile; large outer ring	ring,hoop,thin,round,outer,large	ring
+14025642983	mesh_creature_upper_head_horned	armoured creature upper body piece with a masked face, dark eye slits and small horns; rig part of a summoned creature	creature,head,armour,horns,prop,rig	prop/model
+14076147659	mesh_creature_eyes_slits	two small dark curved slivers, eye shapes of the creature rig	creature,eyes,slits,small,prop,rig	prop/model
+14025642829	mesh_creature_lower_shell_tusks	rounded armoured shell with a rim and a pair of hanging tusks; lower body of the creature rig	creature,shell,tusks,armour,prop,rig	prop/model
+14356646609	mesh_creature_limb_segment_a	chunky angular armoured segment with a ridge and a small peg below; limb of the creature rig	creature,limb,armour,segment,prop,rig	prop/model
+14356646459	mesh_creature_tail_shell	open angular shell cup with a pointed flap; tail piece of the creature rig	creature,tail,shell,angular,prop,rig	prop/model
+14356646458	mesh_creature_head_block	rounded bevelled block with a flat face; head piece of the creature rig	creature,head,block,bevelled,prop,rig	prop/model
+14356646577	mesh_creature_limb_segment_b	chunky angular armoured segment with ridge and peg, same as the first limb; creature rig	creature,limb,armour,chunky,prop,rig	prop/model
+14356646461	mesh_creature_antenna_left	long curved segmented horn tapering to a point, leaning right; left antenna of the creature rig	creature,antenna,horn,curved,prop,rig	prop/model
+14356646460	mesh_creature_upper_middle_slit	angular armoured segment with a dark slit on top; upper middle body of the creature rig	creature,body,armour,slit,prop,rig	prop/model
+14356646462	mesh_creature_antenna_right	curved segmented horn tapering upward, leaning left; right antenna of the creature rig	creature,antenna,horn,tapered,prop,rig	prop/model
+14356646454	mesh_creature_lower_middle	chunky angular armoured segment with ridge and peg; lower middle body of the creature rig	creature,body,armour,angular,prop,rig	prop/model
+14356646608	mesh_creature_limb_segment_c	chunky angular armoured segment with ridge and peg; third copy of the creature limb	creature,limb,armour,ridge,prop,rig	prop/model
+14356646486	mesh_creature_limb_segment_d	chunky angular armoured segment with ridge and peg; fourth copy of the creature limb	creature,limb,armour,peg,prop,rig	prop/model
+11470920170	mesh_strip_tall_thin_left	tall very thin flat strip standing upright; left side bar of a paired effect	strip,tall,thin,flat,bar,left	beam/pillar
+11470920011	mesh_strip_tall_thin_right	tall very thin flat strip standing upright; right side bar of a paired effect	strip,tall,thin,flat,bar,right	beam/pillar
+11470920001	mesh_wedge_slab_flat	flat four sided wedge slab with bevelled thickness; rig bone marker	wedge,slab,flat,bone,prop,marker	prop/model
+11470919993	mesh_strip_long_flat_a	long thin flat horizontal strip with square ends; plain bar	strip,long,flat,bar,thin,plain	beam/pillar
+11470919968	mesh_strip_long_flat_b	long thin flat horizontal strip with square ends; second plain bar	strip,long,flat,bar,thin,pair	beam/pillar
+13343604529	mesh_letterbox_bar_bottom	long thin box bar; bottom cinematic letterbox bar of a cutscene camera rig	letterbox,bar,cutscene,camera,box,bottom	prop/model
+13343604538	mesh_cube_camera_marker	plain cube; camera marker of a cutscene rig	cube,box,camera,cutscene,marker,prop	prop/model
+13343604539	mesh_cube_rig_left_a	plain cube; left side rig marker	cube,box,rig,marker,left,prop	prop/model
+13343604555	mesh_cube_rig_left_b	plain cube; left side rig marker, second	cube,box,rig,marker,left,second	prop/model
+13343604559	mesh_cube_rig_left_c	plain cube; left side rig marker, third	cube,box,rig,marker,left,third	prop/model
+13343604588	mesh_cube_rig_left_d	plain cube; left side rig marker, fourth	cube,box,rig,marker,left,fourth	prop/model
+13343604547	mesh_cube_rig_right_a	plain cube; right side rig marker	cube,box,rig,marker,right,prop	prop/model
+13343604571	mesh_cube_rig_right_b	plain cube; right side rig marker, second	cube,box,rig,marker,right,second	prop/model
+13343604603	mesh_cube_rig_right_c	plain cube; right side rig marker, third	cube,box,rig,marker,right,third	prop/model
+13343604616	mesh_cube_rig_right_d	plain cube; right side rig marker, fourth	cube,box,rig,marker,right,fourth	prop/model
+13343604651	mesh_letterbox_bar_top	long thin box bar; top cinematic letterbox bar of a cutscene camera rig	letterbox,bar,cutscene,camera,box,top	prop/model
+643098245	mesh_ring_flat_sawtooth_outer	flat ring with an even sawtooth of sharp teeth around the outer edge and a clean round hole; spiky ground shockwave	ring,sawtooth,spiky,flat,shockwave,teeth	ring
+757168289	mesh_sphere_smooth_line	plain smooth sphere, stretched into a thin line in use	sphere,ball,smooth,stretched,line,thin	sphere
+991968698	mesh_crescent_fang_blade	solid curved fang with a thick middle and one long sharp tip, faceted; flying slash crescent	crescent,fang,curved,sharp,slash,projectile	crescent/slash
+7001758539	mesh_ice_sheet_spiky_splat	flat thin splat with many jagged points around the outline, layered; frozen ground burst	ice,splat,spiky,flat,jagged,ground	spikes

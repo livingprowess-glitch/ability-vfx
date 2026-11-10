@@ -1,0 +1,5 @@
+_study/
+__pycache__/
+*.pyc
+catalog/_picks/
+catalog/sheets/

@@ -1,0 +1,183 @@
+mesh_id	uses	modules	instance_names	classes	median_size_xyz	materials	texture_ids	drive_systems	typical_duration_s	typical_scale_behaviour	family_guess
+8501563708	330	MedallionCrack,MuayThaiCrit2,FourthBurnerFinger,WhirlwindCutter,ArmadilloFX,StaggerKicks,FlameShikaiFX,DragonFist	Model, DecalMesh, Shock, wind, Impact, Mesh1	SpecialMesh	0.26,0.14,0.13	Plastic:324,Neon:6	9572542664,125292877384397,12318427672,9622368924,16892258895,18766556311	StartEnd(curve attrs):106, StartEnd(tween):49, script or static:16	0.25	x flat; y grows 3.8x; z grows 3.94x | turns ~36 deg about X, moves 4.3 studs (horizontal)	decal sheet (textured mesh)
+4681227436	105	GranReyCero,SuperstarCheer,ArrancarAwaken,ColmilloEffect,WhiteWalker_RockBarrage,ParasiteFX,FourthBurnerFinger,StarLariat	wind3, Wind, ShootMesh, spin3, Wind1, Model	MeshPart	6.08,2.89,5.89	Neon:89,SmoothPlastic:16		StartEnd(tween):35, StartEnd(curve attrs):14, script or static:7	0.57	x grows 3.35x; y grows 2.85x; z grows 3.39x | turns ~135 deg about Y, moves 1.7 studs (up)	wind swirl
+7430299023	56	WhiteWalker_RockBarrage,ParasiteFX,FlowerVisuals,DragonFist,ThirdBurnerFinger,FourthBurnerFinger,SuperstarCheer,(ClientEffects)	Wind, AnotherWind, wind, spin1, M7, Wind1	MeshPart	5.39,2.16,5.39	Neon:56		StartEnd(tween):23, StartEnd(curve attrs):4, legacy-attr/hand tween:2	0.75	x,z grows 3.33x; y shrinks 0.87x | turns ~180 deg about X, moves 0.7 studs (down)	wind swirl
+84070513778170	26	StaggerKicks,ArmadilloFX,Kurohitsugi,DragonFist,SurgeFist,SurgeFistExplosion,BlastPunisher,BlastPunisherDash	Model, Shock1, Ring1, mesh1	MeshPart	2.34,1.85,2.34	Neon:26		StartEnd(curve attrs):8, StartEnd(tween):5	0.25	x,z grows 4.73x; y collapses to ~0 | moves 3.9 studs (horizontal)	ring/shockwave
+750305703	24	GranReyCero,MedallionCrack,HollowCutterFX,HeiligVerbegun,SurgeFist,BlastPunisher,BlastPunisherDash,UpwardsKick	Circle, M3, M8, Model	MeshPart	2.11,2.26,2.11	Neon:24		StartEnd(curve attrs):7, StartEnd(tween):5	0.99	x,z grows 19.6x; y grows 2.6x | moves 11.9 studs (horizontal)	ring/shockwave
+121387125059545	24	RoundKick,WaypointKick,HeiligVerbegun,SurgeFist,BlastPunisher,BlastPunisherDash,UpwardsKick,360Slash	meshModel	MeshPart	3.50,1.59,2.90	Neon:24		StartEnd(curve attrs):12	0.10	x grows 4.8x; y grows 1.4x; z grows 5.59x | moves 1.2 studs (up)	unclassified
+136867373491158	20	FinalBreath,360Slash,WhiteWalker_RockBarrage,WhitewalkerSlam,SwingingThrow_OnGrab,FlashStrike,FalseCutter,Schlagen	Model, Spin, Model2, waha	SpecialMesh	0.77,0.33,0.48	Plastic:20	128598236397646,107138475066304,13712011229,98413457229793	StartEnd(curve attrs):7, StartEnd(tween):3	0.60	x grows 2x; y shrinks 0.85x; z grows 2.79x | turns ~144 deg about Y, moves 2.8 studs (down)	wind swirl
+17700114556	20	GranReyCero,DefaultBladeSnap,HollowCutterFX,DragonMagmaFly,StarFlash,SuperstarCheer,HeiligVerbegun,MuayThaiCrit2	Smth, Model, WindMesh22, Wave, EmitMesh	SpecialMesh	-0.02,-0.09,-0.02	Plastic:20	18560112342,89458847117516,10423614733,17736066486,125982167696096	StartEnd(tween):6, StartEnd(curve attrs):4	0.33	x,z grows 4.65x; y shrinks 0.41x | moves 7.4 studs (down)	ring/shockwave
+5423346840	18	GranReyCero,StarLariat,FireballEnableVFX,SplittingStandstill_FX,SuperstarCheer,Incinerator	SlashWind3, Mesh6, 2, Wave2, Wind, SlashWind	MeshPart	15.48,2.25,14.87	Neon:18		StartEnd(tween):7, StartEnd(curve attrs):2	0.80	x,z grows 1.24x; y grows 2.99x | turns ~175 deg about Y, moves 4.1 studs (up)	wind swirl
+7472640445	18	FlameShikaiFX,MedallionCrack,ParasiteFX,UpwardsKick,FalseCutter,DefaultBladeSnap,Tenran,RoarLoop	CircleMeshes, RingMesh, Ring1	MeshPart	0.92,4.00,0.92	Neon:18		StartEnd(curve attrs):7, StartEnd(tween):2	0.10	x,z grows 19.2x; y collapses to ~0 | moves 1.3 studs (horizontal)	ring/shockwave
+7423457269	18	StaggerKicks,FellCrescent,RoundKick,WaypointKick,FlashStrike,ThrustFX,FalseCutter	Wind3, Mesh2, Model, WindMesh	SpecialMesh	0.17,2.56,0.17	Plastic:16,Neon:2	18280512172,12318427672,10423614733	StartEnd(curve attrs):9	0.45	x grows 14.2x; y grows 1.49x; z grows 13.7x | turns ~90 deg about Y, moves 3.8 studs (down)	wind swirl
+70748882767267	16	ParasiteFX,FellCrescent,FinalBreath,ThrustFX,360Slash,Schlagen,360Lightning	Wind, Wind4	SpecialMesh	1.34,3.63,2.95	Plastic:16	86131384216074,127104276637924	StartEnd(curve attrs):8	1.10	x grows 3.22x; y grows 3.31x; z grows 3.48x | turns ~177 deg about X, moves 2.7 studs (horizontal)	wind swirl
+5922911496	14	GranReyCero,StarEagleKick,WhiteWalker_RockBarrage,FinalBreath,ArmDetach	Wind, Ring	MeshPart	17.43,10.47,18.70	Neon:14		StartEnd(tween):5, StartEnd(curve attrs):2	1.20	x,z shrinks 0.45x; y grows 2.04x | turns ~75 deg about Y, moves 10.5 studs (horizontal)	ring/shockwave
+4920625565	14	FinalBreath,ArmadilloFX,PiercingDraw,DragonFist_Part2,HeiligVerbegun,UpwardsKick	WindShock, FlashSpin, 4	MeshPart	5.46,2.10,5.31	Neon:14		StartEnd(curve attrs):4, StartEnd(tween):3	0.65	x,z grows 4.4x; y grows 1.35x | turns ~50 deg about Y, moves 0.4 studs (up)	wind swirl
+7211026250	12	ThirdBurnerFinger,(ClientEffects),GranReyCero,FlowerVisuals	5	MeshPart	3.41,1.58,3.35	Neon:12		StartEnd(tween):6	0.65	x,z grows 6.76x; y grows 3.18x | turns ~165 deg about Y	unclassified
+7722530552	12	ParasiteFX,ThrustFX,360Slash,DefaultBladeSnap,Schlagen,360Lightning	Wind, Wind1	SpecialMesh	12.42,29.42,12.42	Plastic:12	108886089477305,7639015692	StartEnd(curve attrs):5, StartEnd(tween):1	1.03	x,z grows 1.77x; y shrinks 0.84x | turns ~175 deg about Y, moves 1.5 studs (up)	wind swirl
+79805169658691	12	Ressureccion,ParasiteFX,FinalBreath,360Slash,DefaultBladeSnap	yo4, wind3, wind6, wind5	SpecialMesh	0.54,0.09,0.09	Plastic:12	109567425736652,72971395373637,73070588325551	StartEnd(curve attrs):5, StartEnd(tween):1	0.75	x shrinks 0.71x; y,z grows 6.34x | turns ~111 deg about X, moves 3.7 studs (down)	wind swirl
+93715862823147	12	ThirdBurnerFinger,(ClientEffects),FlowerVisuals,FourthBurnerFinger	7, Wind1	MeshPart	1.63,1.45,1.63	Neon:12		StartEnd(tween):6	0.70	x,z grows 14.2x; y grows 2.2x | turns ~115 deg about Y, moves 0.3 studs (horizontal)	wind swirl
+5769821635	12	SurgeFist,BlastPunisher,BlastPunisherDash	SideRight, SideLeft	MeshPart	1.99,0.04,0.45	Neon:12		StartEnd(curve attrs):6	0.80	x grows 3.78x; y flat; z grows 7.32x | turns ~22 deg about Z, moves 3.8 studs (diag-up)	cylinder/pillar
+5922911630	11	ColmilloEffect,CeroMetralleta,FireballEnableVFX,GranReyCero,FirstBurnerFinger	ehe3, c, Mesh_7, Mesh, Mesh3, d	MeshPart	2.01,1.32,2.00	Neon:11		StartEnd(tween):3, script or static:3, StartEnd(curve attrs):1	0.63	x grows 6.75x; y grows 5.95x; z grows 6.97x | turns ~77 deg about Y, moves 12.0 studs (horizontal)	unclassified
+18739246604	11	BreakerFist,TempestCombo,ColmilloEffect,KatanaCrit,ShikaiActivate,BreakerFist[OLD],Dragonlash,DropKick	Meshes, Wind, h, End, PillarUpTemplate, FinalHitMeshEffects	SpecialMesh	0.01,0.02,0.01	Neon:11	132618291249051,10439914655	StartEnd(tween):5, script or static:4, StartEnd(curve attrs):1		x grows 71.6x; y grows 11x; z grows 57.2x | turns ~90 deg about Z, moves 2.0 studs (horizontal)	wind swirl
+7628060784	11	MuayThaiCrit2,DefaultBladeSnap,HighPostureHit,TempestCombo,Hainawa,BreakerFist[OLD],Dragonlash,DropKick	Start2, Wind1, WindS	SpecialMesh	3.44,19.23,3.44	Plastic:11	107730493714449,7555875456,123411397238768	script or static:7, StartEnd(curve attrs):2	0.24		wind swirl
+7472102456	10	MuayThaiCrit2,WhiteWalker_RockBarrage,FlowerVisuals,UpwardsKick	TBottom, ez5, CircleJump	MeshPart	5.07,0.57,5.07	Neon:10		StartEnd(curve attrs):3, StartEnd(tween):2	1.00	x,z grows 3.89x; y grows 2.26x | moves 2.5 studs (horizontal)	ring/shockwave
+92402376579619	10	FlyingCyclone,BaseFinisher,FireballEnableVFX	S2, S23	MeshPart	12.26,14.19,12.26	Neon:8,Plastic:2	130908160381655,114596849579469,86209946558702	StartEnd(curve attrs):5	0.10	x,z grows 1.77x; y shrinks 0.25x | moves 5.2 studs (down)	unclassified
+7183193418	10	FlameShikaiFX,FlowerVisuals,FourthBurnerFinger,FinalBreath,DefaultBladeSnap	Mesh4, WindUp, Wind, SwirlHitFinal	MeshPart	2.41,3.30,2.93	Neon:10		StartEnd(tween):3, StartEnd(curve attrs):2	0.90	x grows 6.58x; y grows 6.85x; z grows 6.52x | turns ~90 deg about Y, moves 5.2 studs (horizontal)	wind swirl
+5922911838	10	ThirdBurnerFinger,(ClientEffects),FlowerVisuals	6	MeshPart	5.86,2.36,5.86	Neon:10		StartEnd(tween):5	0.75	x,z grows 3.87x; y grows 1.88x | turns ~104 deg about Y	unclassified
+14251493221	10	WhirlwindCutter,RoundKick,WaypointKick	Model	SpecialMesh	0.03,0.31,0.30	Plastic:10	14251744066,14251973169	StartEnd(curve attrs):5	0.60	x,y,z flat | turns ~118 deg about X	decal sheet (textured mesh)
+13326056785	10	360Slash	Model	SpecialMesh	13.00,134.64,13.00	Plastic:10	128598236397646,139760115182321	StartEnd(curve attrs):5	0.07	x,y,z flat	decal sheet (textured mesh)
+5697933202	9	Kurohitsugi,ArmadilloFX,DragonFist,SurgeFistExplosion,CeroMetralleta	ehe9, JailContainer	MeshPart	9.10,9.10,9.10	ForceField:9	2930247814	StartEnd(tween):3, script or static:1, StartEnd(curve attrs):1	0.44	x,z grows 3.01x; y grows 2.45x | moves 3.6 studs (down)	sphere/dome
+1726537151	8	GranReyCero,StarEagleKick,DragonMagmaFly	ShockNew, Model	MeshPart	13.98,3.95,13.98	Neon:8		StartEnd(tween):4	0.90	x,z grows 3.79x; y collapses to ~0 | turns ~38 deg about Y, moves 25.0 studs (horizontal)	ring/shockwave
+104200487677378	8	SwingingThrow_OnGrab,WhiteWalker_RockBarrage,WhitewalkerSlam	gig	SpecialMesh	-1.02,-1.74,-1.02	Plastic:8	99376117551803	StartEnd(tween):4	0.72	x grows 4.77x; y shrinks 0.72x; z grows 4.82x | turns ~149 deg about Y, moves 2.7 studs (diag-down)	decal sheet (textured mesh)
+5697180926	8	StaggerKicks,DragonMagmaFly,MuayThaiCrit2	Model	MeshPart	3.15,0.95,4.00	Neon:8		StartEnd(tween):3, StartEnd(curve attrs):1	0.15	x grows 5.64x; y grows 1.66x; z grows 3.41x | moves 9.4 studs (horizontal)	ring/shockwave
+71508918655028	8	DragonFist,ParasiteFX,FlameShikaiFX	ColorMesh, Swirls, Wind	SpecialMesh	0.40,1.11,0.40	Plastic:8	89931356173315	StartEnd(tween):3, StartEnd(curve attrs):1	0.55	x,z grows 4.48x; y grows 2.53x | turns ~125 deg about Y, moves 4.8 studs (up)	wind swirl
+78165263765331	8	FlameShikaiFX,FinalBreath,Schlagen,360Lightning	ehe5	MeshPart	2.61,1.85,2.59	Neon:8		StartEnd(curve attrs):4	0.76	x grows 11.8x; y grows 5.87x; z grows 12.2x | turns ~157 deg about Y, moves 5.3 studs (up)	unclassified
+1851169338	8	FlowerVisuals,FourthBurnerFinger	spin2, spinx, EmitMesh	MeshPart	2.83,0.36,2.83	Neon:8		StartEnd(tween):4	0.65	x,z grows 8.25x; y grows 3.44x | moves 0.7 studs (down)	wind swirl
+5671930987	8	DragonFist_Part2,FinalBreath,UpwardsKick,BaseFinisher	Model, Shockwave	MeshPart	8.54,3.30,3.30	Neon:8		StartEnd(curve attrs):3, StartEnd(tween):1	0.40	x shrinks 0.35x; y,z grows 4.31x | turns ~61 deg about X, moves 5.9 studs (down)	ring/shockwave
+4936753590	8	DragonFist_Part2,FinalBreath,UpwardsKick,FalseCutter	Swirl	MeshPart	13.50,4.10,10.13	Neon:8		StartEnd(curve attrs):3, StartEnd(tween):1	1.15	x,z shrinks 0.34x; y grows 2.54x | turns ~106 deg about Y, moves 3.8 studs (up)	wind swirl
+6351288405	8	StarLariat,UpwardsKick,FalseCutter,Tenran	wind1, SlashWind6	MeshPart	18.07,7.79,18.04	Neon:8		StartEnd(curve attrs):3, StartEnd(tween):1	0.17	x,z shrinks 0.58x; y grows 2.49x | turns ~105 deg about Y, moves 3.2 studs (horizontal)	wind swirl
+10691561431	7	GranReyCero,DistortionBubbleTrack,StarEagleKick,Kurohitsugi	Distort, Bubble, BubbleMesh, Outer, Center, Outline	MeshPart	18.00,18.00,18.00	Neon:4,Glass:3		script or static:6, legacy-attr/hand tween:1			sphere/dome
+10248063848	7	WhirlwindCutter,SplittingStandstill_FX	Model, slash2	SpecialMesh	0.04,0.31,0.30	Neon:7	10248578339,10246449372,10255728292,10291478297,10291336427,10248571943	StartEnd(curve attrs):3, script or static:1	0.40	x,y,z flat | turns ~118 deg about X	crescent/slash
+5787412714	6	ColmilloEffect,GranReyCero	a, Model, b	MeshPart	8.41,2.49,8.95	Neon:6		script or static:4, StartEnd(tween):1	1.00	x grows 4.87x; y,z grows 4.28x | turns ~150 deg about Y, moves 93.3 studs (horizontal)	unclassified
+132076825196721	6	GranReyCero,StarFlash	Shock, Circle	MeshPart	1.90,5.33,1.90	Neon:6		StartEnd(tween):3	0.50	x,z grows 13.6x; y collapses to ~0 | moves 3.3 studs (down)	ring/shockwave
+Sphere	6	HeiligVerbegun,GranReyCero,(ClientEffects)	mesher, Drop, Spark	SpecialMesh	20.70,20.43,46.99	Neon:5,Glass:1		script or static:2, StartEnd(curve attrs):2	0.52	x,y collapses to ~0; z shrinks 0.75x | moves 10.4 studs (horizontal)	cylinder/pillar
+119539621916735	6	DragonFist,FirstBurnerFinger,FinalBreath	a, Mesh1, Mesh3	MeshPart	0.84,2.04,0.84	Neon:6		StartEnd(tween):2, StartEnd(curve attrs):1	0.50	x,z grows 12.7x; y grows 8.03x | turns ~148 deg about Y, moves 2.5 studs (up)	cylinder/pillar
+11326621393	6	WhirlwindCutter	Slash	SpecialMesh	-1.65,0.98,-1.65	820:6	11325585309,11325585920,11325585629,15797026410	StartEnd(curve attrs):3	0.40	x,z flat; y grows 1.22x | turns ~89 deg about Y, moves 0.7 studs (down)	crescent/slash
+5370376390	6	SurgeFist,BlastPunisher,BlastPunisherDash	Ring	MeshPart	1.57,1.90,1.57	Neon:6		StartEnd(curve attrs):3	0.25	x,z grows 4.99x; y collapses to ~0 | moves 3.6 studs (horizontal)	ring/shockwave
+9461802538	5	(ClientEffects)	Slash, Slash2, Slash (farmed), Slasholder, Slashold	MeshPart	14.71,0.00,13.60	Neon:5	9462114938,10780069857,9508144743	script or static:5			crescent/slash
+8418190596	4	ColmilloEffect	d, e	SpecialMesh	3.00,6.00,3.00	Plastic:4	7555875456	script or static:4			decal sheet (textured mesh)
+18651634841	4	StarEagleKick,UpwardsKick	AiraShi, Circle	MeshPart	9.35,4.19,9.36	Neon:4		StartEnd(tween):1, StartEnd(curve attrs):1	0.70	x,z grows 21.3x; y grows 1.85x | moves 6.8 studs (horizontal)	ring/shockwave
+4849911853	4	StarEagleKick,StarFlash	GShock	MeshPart	3.12,4.41,3.23	Neon:4		StartEnd(tween):2	0.65	x,z grows 8.28x; y shrinks 0.31x | moves 1.5 studs (horizontal)	ring/shockwave
+14425625600	4	WhiteWalker_RockBarrage	Glass	MeshPart	0.00,0.00,0.00	Glass:4		StartEnd(curve attrs):2	0.60	x,y,z grows 2.45e+04x | moves 0.3 studs (down)	sphere/dome
+4933939180	4	WhiteWalker_RockBarrage,ArrancarAwaken	a	MeshPart	16.84,2.96,17.04	Neon:4		StartEnd(tween):1, StartEnd(curve attrs):1	1.80	x grows 1.79x; y grows 11.6x; z grows 1.77x | turns ~100 deg about Y, moves 5.8 studs (up)	ring/shockwave
+120122174162771	4	WhitewalkerSlam,PenguinFX,IceFreeze,(ClientEffects)	IcePart, IceSheet	MeshPart	8.95,1.47,9.95	Neon:4		script or static:4			spikes/shards
+12771419678	4	GranReyCero	Ring, Ring2	MeshPart	15.40,25.99,15.40	Neon:4		StartEnd(curve attrs):1, StartEnd(tween):1	0.25	x,z grows 7.46x; y grows 1.73x | moves 87.3 studs (horizontal)	ring/shockwave
+5774635802	4	GranReyCero	Shock, Shockwave	MeshPart	19.76,5.30,19.74	Neon:4		StartEnd(tween):2	0.26	x,z grows 17.3x; y grows 17.2x | moves 4.9 studs (none)	ring/shockwave
+4316118084	4	GranReyCero,Ressureccion	IceShi, wind2	MeshPart	25.28,193.13,25.28	Neon:4		StartEnd(tween):1, StartEnd(curve attrs):1	0.34	x,z grows 9.15x; y collapses to ~0 | moves 91.2 studs (down)	wind swirl
+120381169720201	4	GranReyCero	M6, Mesh	SpecialMesh	126.84,-9.07,127.02	Plastic:4	16892231149,13877773941	StartEnd(tween):2	0.43	x,z grows 1.72x; y grows 2.09x | turns ~22 deg about Y, moves 102.9 studs (down)	decal sheet (textured mesh)
+15992361409	4	ParasiteFX,BossSummon,(ClientEffects)	Blitz, MeshImage, WindReverse	SpecialMesh	0.67,0.10,0.67	Neon:4	15900785401	script or static:2, StartEnd(curve attrs):1	1.12	x,z shrinks 0.86x; y grows 1.82x | turns ~180 deg about X, moves 19.6 studs (horizontal)	wind swirl
+15093843406	4	ParasiteFX,FinalBreath	Wave	SpecialMesh	0.67,0.67,0.67	Plastic:4	140362134524123	StartEnd(curve attrs):2	0.35	x grows 20.1x; y,z grows 10x | turns ~15 deg about Y, moves 2.0 studs (horizontal)	ring/shockwave
+14656986640	4	ParasiteFX,FinalBreath	Shockwave	MeshPart	14.12,0.56,0.56	Neon:4		StartEnd(curve attrs):2	0.15	x shrinks 0.26x; y,z grows 23.5x | turns ~45 deg about X, moves 12.7 studs (horizontal)	ring/shockwave
+15400721273	4	DragonFist_Part2,FinalBreath	ColorMesh, Model	SpecialMesh	-3.80,-3.80,-2.39	Plastic:4	13575244871	StartEnd(tween):1, StartEnd(curve attrs):1	0.70	x,y grows 1.27x; z flat | turns ~121 deg about Z, moves 11.3 studs (down)	decal sheet (textured mesh)
+71480905683012	4	SwingingThrow_OnGrab	Mesh	SpecialMesh	8.06,8.33,8.06	Plastic:4	18653673741	StartEnd(tween):2	0.50	x,y,z shrinks 0.78x | turns ~44 deg about Y, moves 3.1 studs (up)	decal sheet (textured mesh)
+76778499745845	4	FourthBurnerFinger,Ressureccion	Wind3, wind1	MeshPart	18.04,6.54,18.04	Neon:4		StartEnd(tween):1, StartEnd(curve attrs):1	1.04	x,z grows 3.65x; y collapses to ~0 | moves 16.7 studs (horizontal)	wind swirl
+489415286	4	HeiligVerbegun,UpwardsKick	Shockwave	SpecialMesh	15.38,197.47,9.32	1536:4	18857903685	StartEnd(curve attrs):2	0.12	x grows 1.48x; y grows 6.53x; z grows 7.89x | moves 36.4 studs (horizontal)	ring/shockwave
+6582567291	4	BloodTax	maorwoa	SpecialMesh	16.97,88.83,16.19	Plastic:4	15797026410	StartEnd(curve attrs):2	0.38	x,y,z flat | turns ~145 deg about Y	decal sheet (textured mesh)
+15499321195	4	BloodTax	thing	SpecialMesh	-16.89,-16.89,-16.89	SmoothPlastic:4	13575244746	StartEnd(curve attrs):2	0.70	x,y,z flat | turns ~74 deg about Y	decal sheet (textured mesh)
+13977609871	4	BloodTax	Slash	SpecialMesh	-14.49,-7.24,-14.49	Neon:4	13977582544	StartEnd(curve attrs):2	0.34	x,y,z flat | turns ~41 deg about Y	crescent/slash
+74866045971507	4	MuayThaiCrit2	Model, Model1	MeshPart	4.98,4.80,0.09	Neon:4		StartEnd(curve attrs):2	0.18	x grows 3.32x; y collapses to ~0; z grows 2.53x | moves 9.6 studs (horizontal)	ring/shockwave
+14254104486	3	Cero	FF, Red, White	MeshPart	25.44,25.44,98.71	Neon:2,ForceField:1		legacy-attr/hand tween:3			cylinder/pillar
+5922651859	3	GranReyCero,Cero	Wind, Shock	MeshPart	51.62,20.07,20.07	Neon:3		script or static:1, StartEnd(tween):1	1.25	x,z shrinks 0.45x; y grows 2.04x | turns ~75 deg about Y, moves 115.4 studs (horizontal)	ring/shockwave
+5946435396	3	GranReyCero,Cero	Wind2, Shock	MeshPart	45.12,34.89,45.12	Neon:3		script or static:1, StartEnd(tween):1	0.55	x,y,z grows 7.39x | moves 36.9 studs (horizontal)	ring/shockwave
+5926607506	3	GranReyCero,Cero	Shock2, ColorPart	MeshPart	71.50,21.76,21.76	Neon:3		script or static:1, StartEnd(tween):1	0.55	x,y,z grows 6.88x | moves 82.0 studs (horizontal)	ring/shockwave
+15686256212	3	ColmilloEffect	b	MeshPart	5.00,2.65,5.00	Neon:3		script or static:3			unclassified
+79093649282943	3	ColmilloEffect	c	MeshPart	7.00,7.89,7.00	Neon:3		script or static:3			unclassified
+3454554153	3	ColmilloEffect,FellCrescent	e, d, Circle	MeshPart	1.60,1.23,1.60	Neon:3		script or static:3			ring/shockwave
+81201759750966	3	ELOGainEffect,LetztStil,BowChargeVisuals	Orb / Trail	MeshPart	0.39,0.39,0.39	Neon:3		legacy-attr/hand tween:3			sphere/dome
+103303353189974	3	(ClientEffects)	Plane.001	MeshPart	1.88,0.54,4.99	Plastic:3		script or static:3			cylinder/pillar
+86127234895616	3	(ClientEffects)	Plane.002	MeshPart	1.88,0.54,4.99	Plastic:3		script or static:3			cylinder/pillar
+15288629614	2	DistortionBubble,CeroMetralleta	NewInversion	MeshPart	117.76,117.21,117.69	Glass:1,Neon:1		legacy-attr/hand tween:2			unclassified
+5644846238	2	WhiteWalker_RockBarrage,RockCharm	Rock	MeshPart	4.99,2.60,5.33	800:2		script or static:2			spikes/shards
+7167100055	2	WhiteWalker_RockBarrage	Model	MeshPart	1.22,1.22,35.16	Neon:2		StartEnd(curve attrs):1	0.10	x,y grows 23x; z collapses to ~0 | moves 7.1 studs (down)	cylinder/pillar
+5704434847	2	GranReyCero	Wave	MeshPart	14.76,6.10,14.76	Neon:2		StartEnd(tween):1	0.65	x,y,z grows 8.53x | moves 88.3 studs (horizontal)	ring/shockwave
+94345505910150	2	GranReyCero	M5	MeshPart	104.40,21.34,97.68	Neon:2		StartEnd(tween):1	0.55	x,z grows 2.91x; y grows 3.69x | moves 108.8 studs (up)	ring/shockwave
+79301798897773	2	GranReyCero	Mesh	SpecialMesh	312.89,72.56,312.89	Neon:2	125106721159374,86209946558702,123821778505623	StartEnd(tween):1	0.58	x,z grows 1.87x; y grows 3.56x | turns ~45 deg about Y, moves 92.8 studs (up)	decal sheet (textured mesh)
+133837435927928	2	GranReyCero	Model	MeshPart	121.01,8.63,110.63	Neon:2		StartEnd(tween):1	0.42	x,z grows 5.87x; y grows 16.1x | moves 38.9 studs (up)	ring/shockwave
+89036317027705	2	ArmadilloFX	ImpactMesh2	SpecialMesh	-0.03,-0.16,-0.03	Plastic:2	92607871685254	StartEnd(tween):1	0.35	x,z grows 4.53x; y grows 1.68x | turns ~90 deg about Y, moves 0.9 studs (diag-up)	decal sheet (textured mesh)
+116910731309687	2	ELOGainEffect,LetztStil	Middle	MeshPart	0.37,0.37,0.37	Plastic:2		legacy-attr/hand tween:2			unclassified
+15551223919	2	PiercingDraw	Tornado	SpecialMesh	0.20,0.14,0.20	Neon:2	138115543262741	StartEnd(tween):1	0.79	x,z grows 1.96x; y grows 1.27x | turns ~180 deg about X, moves 3.9 studs (down)	wind swirl
+5638740836	2	ParasiteFX	Glass	MeshPart	0.00,0.00,11.16	Neon:2		StartEnd(tween):1	0.42	x grows 3e+04x; y grows 2.88e+04x; z shrinks 0.61x | turns ~45 deg about Z, moves 5.6 studs (down)	sphere/dome
+110109841010559	2	ParasiteFX	Wind	MeshPart	0.80,32.15,0.81	Neon:2		StartEnd(curve attrs):1	1.30	x,z grows 35.3x; y collapses to ~0 | turns ~155 deg about Y, moves 27.0 studs (horizontal)	wind swirl
+117822161592368	2	JunichiroIntroCam	1	MeshPart	2.84,1.79,2.84	Neon:2		StartEnd(curve attrs):1	0.30	x,z grows 2.14x; y shrinks 0.26x | turns ~180 deg about X	unclassified
+95495228642245	2	IcePillar	IcePillar, IcePillarStartup	MeshPart	23.62,27.75,23.90	Neon:2		script or static:2			cylinder/pillar
+7183193422	2	DragonFist	Forward	MeshPart	5.19,4.79,5.15	Neon:2		StartEnd(tween):1	0.22	x,z collapses to ~0; y grows 2.01x | moves 7.9 studs (up)	unclassified
+16018479316	2	SwingingThrow_OnGrab	ehe9	SpecialMesh	0.64,1.47,0.64	Plastic:2	8114032502	StartEnd(tween):1	0.55	x,z grows 13.9x; y grows 2.4x | turns ~56 deg about Y	decal sheet (textured mesh)
+16400873344	2	FirstBurnerFinger	Mesh4	SpecialMesh	0.12,1.24,0.12	Neon:2	119777942303338	StartEnd(tween):1	0.90	x,z grows 27.9x; y grows 2.57x | turns ~158 deg about Y, moves 2.4 studs (up)	decal sheet (textured mesh)
+15751865424	2	FourthBurnerFinger	1	SpecialMesh	-0.01,-0.02,-0.01	Plastic:2	15752000979	StartEnd(tween):1	0.60	x,z grows 8.19x; y grows 12.8x | moves 28.7 studs (horizontal)	decal sheet (textured mesh)
+12205636999	2	StarFlash	SphereModel	MeshPart	0.10,0.10,0.10	Glass:1,Neon:1		StartEnd(tween):1	0.10	x,y,z grows 100x	sphere/dome
+6351288657	2	StarLariat	SlashWind4	MeshPart	9.37,5.27,9.76	Neon:2		StartEnd(tween):1	1.00	x grows 4.05x; y grows 5.26x; z grows 3.88x | turns ~180 deg about X, moves 3.1 studs (up)	wind swirl
+101026750100280	2	SuperstarCheer	Tornado	MeshPart	5.90,1.95,6.01	Neon:2		StartEnd(tween):1	0.15	x,z grows 2.87x; y grows 8.58x | turns ~145 deg about Y, moves 3.0 studs (down)	wind swirl
+5697180531	2	FinalBreath	WindL	MeshPart	8.24,4.29,1.29	Neon:2		StartEnd(curve attrs):1	0.30	x grows 2.46x; y grows 1.65x; z flat | moves 8.3 studs (horizontal)	wind swirl
+5697180112	2	FinalBreath	WindR	MeshPart	8.24,4.29,1.29	Neon:2		StartEnd(curve attrs):1	0.30	x grows 2.46x; y grows 1.65x; z flat | moves 8.8 studs (horizontal)	wind swirl
+1668442348	2	HeiligVerbegun	Model	SpecialMesh	25.34,101.35,25.34	SmoothPlastic:2	14974940502	StartEnd(curve attrs):1	0.60	x,z grows 2.75x; y grows 6.06x | turns ~158 deg about Y, moves 21.5 studs (diag-up)	decal sheet (textured mesh)
+11067917371	2	HeiligVerbegun	mesher	SpecialMesh	40.60,40.60,93.58	Neon:2		StartEnd(curve attrs):1	0.52	x,y collapses to ~0; z shrinks 0.75x | moves 10.4 studs (horizontal)	cylinder/pillar
+7225571664	2	UpwardsKick	Wave	SpecialMesh	5.87,16.86,5.87	Plastic:2	17495697964	StartEnd(curve attrs):1	0.20	x,z grows 1.84x; y shrinks 0.57x | turns ~106 deg about Y, moves 5.9 studs (down)	ring/shockwave
+96424733832109	2	UpwardsKick	Model	MeshPart	5.36,5.60,4.97	Neon:2		StartEnd(curve attrs):1	0.10	x grows 6.99x; y,z shrinks 0.39x | moves 5.4 studs (diag-up)	unclassified
+117701979506507	2	360Slash	meshModel2	MeshPart	9.59,3.67,9.66	Neon:2		StartEnd(curve attrs):1		x,z shrinks 0.5x; y grows 2.62x | moves 1.5 studs (up)	unclassified
+84247499246332	2	DefaultBladeSnap	Shockwave	SpecialMesh	0.00,0.00,0.00	Plastic:2	91371025265797	StartEnd(curve attrs):1			ring/shockwave
+7471918216	2	Tenran	BackWind2	MeshPart	9.67,1.63,2.05	Neon:2		StartEnd(curve attrs):1		x grows 2.07x; y flat; z grows 5.34x | moves 6.7 studs (horizontal)	wind swirl
+7183193419	2	Tenran	FloorWind	MeshPart	3.11,0.62,3.07	Neon:2		StartEnd(curve attrs):1		x,y,z grows 5.39x | turns ~115 deg about Y	wind swirl
+3641410933	2	Tenran	JetBack	MeshPart	5.09,2.29,5.57	Neon:2		StartEnd(curve attrs):1		x grows 3.57x; y grows 11.2x; z grows 3.48x | moves 9.1 studs (horizontal)	unclassified
+12626696970	2	Tenran	Windy	MeshPart	23.54,6.53,22.47	Neon:2		StartEnd(curve attrs):1		x,z shrinks 0.39x; y grows 2.79x | moves 11.8 studs (horizontal)	wind swirl
+7337203849	2	BossZoneIndicator_Circle	Light, Fill	MeshPart	32.50,1.42,32.50	ForceField:1,Neon:1		script or static:2			ring/shockwave
+93431986665839	2	RoarLoop	Model	SpecialMesh	20.18,9.39,20.18	Plastic:2	10337734028	StartEnd(tween):1	0.20	x,z grows 2.34x; y grows 2.79x | moves 20.7 studs (down)	decal sheet (textured mesh)
+9692213763	1	LavaParts	Part_old	SpecialMesh	4.42,1.33,4.42	Neon:1	9691918583	script or static:1			decal sheet (textured mesh)
+94265884837681	1	LavaParts	Part	MeshPart	9.60,1.47,9.69	Neon:1		script or static:1			ring/shockwave
+9645431458	1	Beurteilung	Blade	SpecialMesh	12.25,5.86,7.56	Neon:1	9645434864	script or static:1			crescent/slash
+6553284529	1	Cero	Swirl	MeshPart	27.00,90.00,27.00	Neon:1		script or static:1			wind swirl
+4729380505	1	ColmilloEffect	a	MeshPart	17.00,17.00,17.00	Glass:1		script or static:1			unclassified
+128776190160271	1	RadiantEdge	SpiritGreatsword	SpecialMesh	1.72,1.72,1.72	Plastic:1	115683223348859	script or static:1			decal sheet (textured mesh)
+85444982723134	1	Kurohitsugi	Cube_cell.006	MeshPart	20.41,30.46,15.20	Glass:1		script or static:1			spikes/shards
+93443947534188	1	Kurohitsugi	Cube_cell.005	MeshPart	24.65,29.80,23.81	Glass:1		script or static:1			spikes/shards
+91114139645824	1	Kurohitsugi	Cube_cell.004	MeshPart	18.92,18.57,13.39	Glass:1		script or static:1			spikes/shards
+104889698305014	1	Kurohitsugi	Cube_cell.003	MeshPart	10.27,28.33,24.65	Glass:1		script or static:1			spikes/shards
+107783352227651	1	Kurohitsugi	Cube_cell.002	MeshPart	24.65,21.22,24.65	Glass:1		script or static:1			spikes/shards
+135670208594936	1	Kurohitsugi	Cube_cell.001	MeshPart	23.27,17.73,18.02	Glass:1		script or static:1			spikes/shards
+105592683841604	1	Kurohitsugi	Cube_cell	MeshPart	13.77,17.08,24.65	Glass:1		script or static:1			spikes/shards
+117014412246977	1	Kurohitsugi	InnerPart	MeshPart	24.92,11.68,24.92	Neon:1	16756014301,104671022258114	script or static:1			unclassified
+85376455649217	1	Kurohitsugi	OuterMesh	MeshPart	47.75,105.85,47.75	Plastic:1		script or static:1			sphere/dome
+482906818	1	GranReyCero	Drop	MeshPart	0.25,0.25,0.25	Glass:1		script or static:1			unclassified
+847989174	1	GranReyCero	Puddle1	MeshPart	2.93,0.02,3.21	Glass:1		script or static:1			ground crack/puddle
+9896474690	1	GranReyCero	Puddle2	MeshPart	2.93,0.07,2.90	Glass:1		script or static:1			ground crack/puddle
+4743523462	1	GranReyCero	Puddle3	MeshPart	2.93,0.02,3.21	Glass:1		script or static:1			ground crack/puddle
+563974169	1	PenguinFX	IceTrail	MeshPart	13.70,0.05,13.70	1552:1		script or static:1			spikes/shards
+121121847676577	1	MagmaPool	LavaMesh	SpecialMesh	0.54,0.25,0.54	Plastic:1	131302769730124	script or static:1			ground crack/puddle
+87365706955067	1	IcePillar	IceCluster.087	MeshPart	20.58,36.83,19.96	Neon:1		script or static:1			spikes/shards
+79244754730187	1	IcePillar	IceCluster.089	MeshPart	16.95,44.29,17.88	Neon:1		script or static:1			spikes/shards
+72314089817203	1	IcePillar	IceCluster.090	MeshPart	22.79,51.14,17.58	Neon:1		script or static:1			spikes/shards
+127824204528401	1	IcePillar	IceCluster.091	MeshPart	13.32,36.23,17.81	Neon:1		script or static:1			spikes/shards
+133914059679750	1	IcePillar	IceCluster.092	MeshPart	12.60,40.04,17.08	Neon:1		script or static:1			spikes/shards
+18264658702	1	IcePillar	IcePillarBig	MeshPart	24.15,55.80,24.11	Glass:1		script or static:1			cylinder/pillar
+72586399956368	1	Sokatsui	Beam	MeshPart	12.84,12.84,65.06	Neon:1		script or static:1			cylinder/pillar
+137425180738001	1	FlawlessCharm	FlameHalo	MeshPart	2.53,0.12,2.35	Neon:1		script or static:1			ring/shockwave
+133743230147441	1	IceFreeze	IcePartHighlight	MeshPart	5.92,1.30,6.05	Neon:1		script or static:1			spikes/shards
+13131329161	1	FourthBurnerFinger	FireFloor	MeshPart	17.37,0.00,18.25	Plastic:1		script or static:1			ground crack/puddle
+17298932627	1	LetztStil	MAINBEAM	MeshPart	13.50,72.11,13.50	Neon:1		legacy-attr/hand tween:1			cylinder/pillar
+6192559867	1	Ressureccion	Fake_Blade	MeshPart	4.14,0.35,0.06	SmoothPlastic:1		script or static:1			crescent/slash
+10849341506	1	OLDSokatsui	Cone	MeshPart	6.00,48.10,6.00	Neon:1		script or static:1			cylinder/pillar
+12640007832	1	BossZoneIndicator_Circle	OuterRing	MeshPart	40.00,2.00,40.00	ForceField:1		script or static:1			ring/shockwave
+14025642983	1	NotMyType	Upper	MeshPart	0.68,0.71,1.09	Plastic:1		script or static:1			unclassified
+14076147659	1	NotMyType	Eyes	MeshPart	0.06,0.12,0.50	Neon:1		script or static:1			cylinder/pillar
+14025642829	1	NotMyType	Lower	MeshPart	0.64,0.66,0.86	Plastic:1		script or static:1			unclassified
+14356646609	1	NotMyType	Limb1	MeshPart	1.13,0.83,0.73	Plastic:1		script or static:1			unclassified
+14356646459	1	NotMyType	Tail	MeshPart	1.04,1.06,1.33	Plastic:1		script or static:1			unclassified
+14356646458	1	NotMyType	Head	MeshPart	0.82,0.56,0.52	Plastic:1		script or static:1			unclassified
+14356646577	1	NotMyType	Limb3	MeshPart	1.13,0.83,0.73	Plastic:1		script or static:1			unclassified
+14356646461	1	NotMyType	LeftAntenna	MeshPart	0.45,0.65,1.04	Plastic:1		script or static:1			unclassified
+14356646460	1	NotMyType	UpperMiddle	MeshPart	1.18,0.80,0.85	Plastic:1		script or static:1			unclassified
+14356646462	1	NotMyType	RightAntenna	MeshPart	0.39,0.66,1.06	Plastic:1		script or static:1			unclassified
+14356646454	1	NotMyType	LowerMiddle	MeshPart	1.13,0.83,0.73	Plastic:1		script or static:1			unclassified
+14356646608	1	NotMyType	Limb2	MeshPart	1.13,0.83,0.73	Plastic:1		script or static:1			unclassified
+14356646486	1	NotMyType	Limb4	MeshPart	1.13,0.83,0.69	Plastic:1		script or static:1			unclassified
+typeNone	1	(ClientEffects)	Head	SpecialMesh	1.25,1.25,1.25	Plastic:1		script or static:1			unclassified
+11470920170	1	(ClientEffects)	Bone.L	MeshPart	0.82,9.69,0.05	SmoothPlastic:1		script or static:1			cylinder/pillar
+11470920011	1	(ClientEffects)	Bone.R	MeshPart	0.82,9.69,0.05	SmoothPlastic:1		script or static:1			cylinder/pillar
+11470920001	1	(ClientEffects)	Bone	MeshPart	2.00,0.67,2.00	SmoothPlastic:1		script or static:1			unclassified
+11470919993	1	(ClientEffects)	001	MeshPart	5.20,0.82,0.05	SmoothPlastic:1		script or static:1			cylinder/pillar
+11470919968	1	(ClientEffects)	002	MeshPart	5.20,0.82,0.05	SmoothPlastic:1		script or static:1			cylinder/pillar
+13343604529	1	(ClientEffects)	letterboxbot	MeshPart	3.20,0.40,0.20	Neon:1		script or static:1			cylinder/pillar
+13343604538	1	(ClientEffects)	camera	MeshPart	0.96,0.56,0.40	Plastic:1	15431991	script or static:1			unclassified
+13343604539	1	(ClientEffects)	letterboxtop.Top.L	MeshPart	0.40,0.40,0.40	Plastic:1		script or static:1			unclassified
+13343604555	1	(ClientEffects)	Top.L	MeshPart	0.40,0.40,0.40	Plastic:1		script or static:1			unclassified
+13343604559	1	(ClientEffects)	letterboxtop.Bot.L	MeshPart	0.40,0.40,0.40	Plastic:1		script or static:1			unclassified
+13343604588	1	(ClientEffects)	Bot.L	MeshPart	0.40,0.40,0.40	Plastic:1		script or static:1			unclassified
+13343604547	1	(ClientEffects)	letterboxtop.Top.R	MeshPart	0.40,0.40,0.40	Plastic:1		script or static:1			unclassified
+13343604571	1	(ClientEffects)	Top.R	MeshPart	0.40,0.40,0.40	Plastic:1		script or static:1			unclassified
+13343604603	1	(ClientEffects)	letterboxtop.Bot.R	MeshPart	0.40,0.40,0.40	Plastic:1		script or static:1			unclassified
+13343604616	1	(ClientEffects)	Bot.R	MeshPart	0.40,0.40,0.40	Plastic:1		script or static:1			unclassified
+13343604651	1	(ClientEffects)	letterboxtop	MeshPart	3.20,0.40,0.20	Neon:1		script or static:1			cylinder/pillar
+643098245	1	(ClientEffects)	Shockwave	MeshPart	14.00,1.20,14.00	Plastic:1	643064975	script or static:1			ring/shockwave
+757168289	1	(ClientEffects)	Line	MeshPart	0.20,4.90,0.20	Neon:1		script or static:1			cylinder/pillar
+991968698	1	(ClientEffects)	SlashEffect	MeshPart	2.00,0.50,10.00	Neon:1		script or static:1			crescent/slash
+7001758539	1	(ClientEffects)	IceSheet2	MeshPart	9.70,0.67,9.27	1536:1		script or static:1			spikes/shards

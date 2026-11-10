@@ -1,0 +1,865 @@
+id	name	look	tags	role
+134323380005873	pe_ring_soft_radial_fibres	Soft glowing ring with fine radial fibres streaking inward from a bright rim, a few hot spots on the rim, hollow centre; the default flat shockwave for hits and landings.	ring,shockwave,soft,radial,fibres,hollow,glow	shockwave ring
+10859315454	pe_wind_ring_thin_twin_arcs	Two very thin opposing crescent arcs, one dark and one light edged, that together outline an open circle; a light wind ring spun flat around a move.	wind,ring,thin,arcs,crescent,open,spin	wind swirl
+10213978205	pe_speck_lumpy_corner	Single tiny lumpy white blob sitting in the top left corner of an otherwise empty image, hard edged; a fast flying spec or spark bit.	speck,spark,tiny,hard,blob,bit	sparks
+119469865097672	pe_ring_soft_radial_fibres_b	Soft glowing ring with radial fibres inside a bright rim and scattered hot spots, hollow centre, near twin of the main shockwave ring; flat blurry impact ring.	ring,shockwave,soft,radial,blurry,hollow	shockwave ring
+132035136984347	pe_smoke_puff_round_fluffy	Round fluffy smoke puff with lumpy cauliflower edge and a soft swirled middle, medium density; general impact and trail smoke.	smoke,puff,fluffy,round,soft,cloud	smoke
+13802408466	flip_petals_white_4x4	Sixteen frames of small solid white petals and curled flakes, each a different tumble angle, hard clean edges; drifting petals or light debris flecks.	petals,flakes,white,tumble,hard,drift	debris
+15866433884	flip_specks_leaf_shrinking_4x4	Sixteen frames of a tiny pixelated leaf speck that shrinks to nothing across the sheet; small specs that die out by getting smaller.	specks,tiny,leaf,shrink,pixel,fade	sparks
+9572542664	pe_impact_star_jagged_shards	Jagged starburst of long sharp white shards exploding from a dark hollow centre, uneven lengths, very hard edges; a punchy anime hit flash.	star,burst,jagged,shards,sharp,hit,impact	impact star
+104366780293196	flip_rocks_grey_2x2_colored	Four different grey faceted rock chunks with baked shading, hard edges; flying stone debris and pebbles.	rocks,debris,grey,faceted,chunks,pebbles	debris
+11820076505	pe_ring_soft_radial_fibres_c	Soft glowing ring with radial fibres and bright rim hot spots, hollow centre, slightly thinner band; expanding shock ring layered with wind.	ring,shockwave,soft,radial,glow,expanding	shockwave ring
+17202494311	flip_crescent_arcs_small_4x4	Sixteen frames, mostly empty, of small thin crescent arcs that appear, curl and fade, hard bright edge; little wind flicks on top of an effect.	crescent,arcs,small,thin,flick,fade	crescent arc
+1075864321	pe_glow_soft_radial_dot	Soft round radial glow, brightest at a small core and fading smoothly to nothing; the standard coloured glow behind any effect.	glow,soft,radial,round,core,flare	glow
+129479417003210	pe_smoke_dark_detailed_billow	Dense dark grey smoke billow with crisp lumpy detail and ragged lower edge; heavy explosion or ground smoke.	smoke,dark,dense,billow,detailed,explosion	smoke
+17717027574	pe_crescent_thin_bright_arc	Single short thin bright crescent arc near the top of the frame, sharp tapered ends, rest empty; a quick wind or slash crescent thrown outward.	crescent,arc,thin,bright,sharp,wind	crescent arc
+95143770508905	pe_ring_thin_inward_fringe	Thin bright ring lined with short fine hairs pointing inward all the way round, clean hollow centre; a crisp shockwave with a fibrous inner edge.	ring,thin,fringe,inward,crisp,shockwave	shockwave ring
+74406026456360	pe_ring_radial_shards_sparse	Loose ring of separate sharp shards radiating outward around an empty centre, uneven and gappy; a broken shock burst.	ring,shards,radial,broken,sharp,burst	shockwave ring
+123667589944968	pe_ring_faint_hairline	Extremely faint hairline circle with no fill; a barely visible clean shock outline.	ring,hairline,faint,thin,clean,outline	shockwave ring
+10149702982	pe_ring_smoky_swirl_wisps	Blurry smoky ring made of soft overlapping wisps with brighter curled streaks on the lower left, hollow centre; a soft wind shockwave.	ring,smoky,swirl,wisps,soft,blurry,wind	shockwave ring
+77024587778878	pe_glow_big_soft_blob	Large very bright soft blob with a wide white core and feathered edge; big flash glow behind an impact.	glow,big,soft,bright,blob,flash	glow
+12385813444	pe_burst_ring_short_spikes	Hollow centred burst of short sharp radial spikes of mixed length, denser than the shard ring; small hit burst.	burst,spikes,radial,hollow,sharp,hit	impact star
+7216848307	pe_streak_single_thin_sliver	One short thin vertical sliver with tapered ends, bright and hard, rest empty; a deflect spark line or speed streak.	streak,line,thin,sliver,sharp,deflect	speed lines
+114681073274543	pe_ring_wide_soft_band	Large ring with a wide soft band that is bright at the outer rim and fades inward through radial streaks; a big full shockwave.	ring,wide,soft,band,radial,big,shockwave	shockwave ring
+18527700887	pe_wind_ring_thin_twin_arcs_b	Two thin opposing crescent arcs, dark and light edged, outlining an open circle, heavier on the right; thin wind ring.	wind,ring,thin,arcs,crescent,open	wind swirl
+17409991165	pe_wind_ring_thin_twin_arcs_c	Two thin opposing crescent arcs with dark shading outlining an open circle, twin of the others; thin wind ring or crescent pair.	wind,ring,thin,arcs,crescent,pair	wind swirl
+105224678084304	pe_smoke_puff_light_swirled	Light grey fluffy smoke puff with a swirled centre and lumpy rim, a little brighter and larger than the round puff; soft dust smoke.	smoke,puff,light,swirled,fluffy,dust	smoke
+80722718541686	pe_glow_bright_disc_soft_edge	Solid bright white disc with a short soft falloff at the edge; used tiny and stretched as glowing lines and specs.	glow,disc,bright,solid,soft,spec	glow
+131121980015337	pe_ring_smoky_swirl_wisps_b	Blurry smoky ring of soft overlapping wisps with brighter curls, hollow centre, twin of the smoky ring; soft wind ring.	ring,smoky,swirl,wisps,soft,wind	shockwave ring
+12318427672	pe_ring_smoky_swirl_wisps_c	Blurry smoky ring of soft wisps with a few brighter curled streaks, hollow centre; smoky shockwave, also used as a decal.	ring,smoky,swirl,wisps,soft,shockwave	shockwave ring
+17848837505	pe_ring_soft_radial_fibres_d	Soft glowing ring with radial fibres and a bright rim, hollow centre, another copy of the main shockwave ring; flat ring facing the camera.	ring,shockwave,soft,radial,fibres,glow	shockwave ring
+137236768020095	flip_petals_dark_outlined_4x4_dark	Sixteen frames of small black petals and curled flakes with a thin white outline, each at a different tumble angle; dark glowing leaves or cursed flecks.	petals,flakes,black,outlined,tumble,dark	debris
+15740276373	flip_rocks_grey_2x2_colored_b	Four grey faceted rock chunks with baked shading and darker undersides, hard edges; dust bits and stone debris.	rocks,debris,grey,faceted,chunks,bits	debris
+125292877384397	decal_ring_faint_broken_wisps	Very faint soft ring broken into a few blurry wisps with gaps, low contrast; a subtle wind ring image on a mesh.	ring,faint,broken,wisps,soft,wind	decal image
+13712002093	pe_dot_tiny_single	One tiny white dot near the top of an empty image; pinpoint spark or spec.	dot,tiny,spark,spec,point,white	sparks
+12444217105	pe_ring_soft_radial_fibres_e	Soft glowing ring with radial fibres and rim hot spots, hollow centre, another copy of the main shockwave ring; coloured impact wave.	ring,shockwave,soft,radial,impact,wave	shockwave ring
+13280251453	pe_ring_smoky_swirl_wisps_d	Blurry smoky ring of soft wisps with bright curled streaks low on the left, hollow centre; colour changing impact ring.	ring,smoky,swirl,wisps,blurry,impact	shockwave ring
+14329791140	flip_wind_ring_thin_dissolve_4x4	Sixteen frames of a thin circle outline that breaks into arcs and then into tiny fragments, hard thin lines; a wind ring that dissolves as it plays.	wind,ring,thin,dissolve,arcs,fragments	wind swirl
+140362134524123	pe_ring_soft_radial_fibres_f	Soft glowing ring with radial fibres and bright rim hot spots, hollow centre, another copy of the main shockwave ring; shock layer also used as a decal.	ring,shockwave,soft,radial,shock,decal	shockwave ring
+11037291253	pe_ring_thin_uneven_black_bg_dark	Thin bright ring with uneven brightness, glowing on the lower left and upper right, on a solid black background; additive shock ring.	ring,thin,uneven,black,additive,shockwave	shockwave ring
+13911306541	pe_ring_smoky_swirl_wisps_e	Blurry smoky ring of soft wisps, slightly smaller with a bright curl on the lower left, hollow centre; soft impact ring.	ring,smoky,swirl,wisps,soft,small	shockwave ring
+10529371971	pe_ring_soft_radial_fibres_bold	Bold soft ring with a thick bright band, radial fibres and hot spots, hollow centre; a full strong shockwave.	ring,shockwave,bold,thick,radial,strong	shockwave ring
+79011503859879	flip_ring_spiky_fading_4x4	Sixteen faint frames of a small spiky ring that expands and breaks up into noise, low contrast; a quick animated shock pop.	ring,spiky,animated,fading,faint,pop	shockwave ring
+94660750010418	pe_wisps_nearly_blank	Almost empty image with only a few barely visible soft wisps; ghost faint wind.	wisps,faint,blank,soft,wind,subtle	wind swirl
+12923251942	pe_ring_corona_needles	Ring of dense long needles radiating outward like a sun corona with a dark hollow centre, sharp tips; an energetic spiky shockwave.	ring,corona,needles,spiky,radial,shockwave	shockwave ring
+95747341673881	flip_spark_blobs_2x2	Four frames of small glowing blobs and a short streak of different sizes, soft edged; hot line specs and ember dots.	sparks,blobs,dots,embers,soft,small	sparks
+70839003017395	pe_ring_thin_inward_fringe_b	Thin bright ring lined with short fine inward hairs, clean hollow centre, twin of the fringed ring; crisp shock ring.	ring,thin,fringe,inward,crisp,shock	shockwave ring
+126755071876766	pe_ring_radial_shards_faint	Faint loose ring of sharp radial shards around an empty centre, gappy and uneven; soft broken shock burst.	ring,shards,radial,faint,broken,burst	shockwave ring
+85563186076856	pe_wind_ring_brush_segments	Thin broken circle drawn as sharp hand painted brush segments of varying thickness with gaps; stylised wind ring.	wind,ring,brush,broken,thin,stylised	wind swirl
+17257674193	pe_dot_solid_round	Small solid white round dot with a hard edge; simple spec or dash dot.	dot,solid,round,hard,spec,small	sparks
+13712000835	flip_fire_puff_small_8x8	Sixty four small low contrast frames of a round fire puff that curls, darkens and breaks down into scattered dots; the workhorse animated fire and explosion sprite.	fire,puff,explosion,animated,dissolve,small	fire
+72939281433366	pe_smoke_soft_blurry_cloud	Soft out of focus smoke cloud with darker shaded underside and a pointed upper right lobe, no crisp detail; background haze smoke.	smoke,soft,blurry,cloud,haze,shaded	smoke
+110895518751204	pe_smoke_dark_detailed_small	Dark dense smoke clump with crisp lumpy detail and a ragged outline, darker than it is bright; black back smoke behind fire.	smoke,dark,dense,detailed,ragged,back	smoke
+129636738423942	pe_smoke_puff_fluffy_light	Light fluffy smoke puff with cauliflower lumps and a swirled core, bright and airy; clean white impact smoke.	smoke,puff,fluffy,light,cauliflower,airy	smoke
+12697203738	flip_slash_crescents_dark_edge_4x4	Sixteen frames of a hooked crescent slash, dark body with a thin white leading edge, turning and thinning until it vanishes; animated sword slash arc.	slash,crescent,animated,hooked,thin,sword	slash arc
+17721874069	pe_bubble_thin_circle	Thin clean circle outline with a faint glassy fill and a slightly brighter lower rim, like a soap bubble; expanding bubble or impact circle.	bubble,circle,thin,glassy,outline,impact	shockwave ring
+107890696006145	flip_splatter_white_ragged_2x2	Four frames of thick white liquid splatters with torn edges, holes and flung droplets; blood or liquid splash chunks.	splatter,liquid,blood,ragged,droplets,thick	blood/liquid
+95752524558827	flip_ring_spiky_fading_4x4_b	Sixteen faint frames of a small spiky ring that grows and falls apart into speckle, very low contrast; animated wind shock pop.	ring,spiky,animated,fading,faint,speckle	shockwave ring
+8048608283	pe_ring_radial_shards_faint_b	Faint loose ring of sharp radial shards around an empty centre, brightest at the upper right; large soft roar burst.	ring,shards,radial,faint,roar,burst	shockwave ring
+14973797453	flip_crescent_moons_cartoon_2x2_colored	Four thick hand drawn crescent moons with cream shading and a dark outline, two large and two thinner; cartoon wind crescents.	crescent,moon,cartoon,thick,drawn,wind	crescent arc
+15811890822	pe_wind_ring_thin_twin_arcs_dark	Two thin opposing crescent arcs drawn mostly dark with a light inner edge, outlining an open circle; dark wind ring.	wind,ring,thin,arcs,dark,open	wind swirl
+115729846840872	pe_liquid_glob_brushy_dark	Dark grey glob with torn brushy streaks pulled downward and small white highlights, heavy and wet looking; thick blood or ink blob that also works on a trail.	liquid,blood,glob,brushy,dark,wet	blood/liquid
+7216855914	pe_ball_soft_fuzzy	Small soft round fuzzy ball, evenly bright with a blurred edge; tiny glowing bits and embers.	ball,soft,fuzzy,round,ember,bit	sparks
+136186507178613	pe_wind_crescent_double_left	Thin bright double crescent hugging the left side of a faint circle with a wispy tail over the top; fast spin wind arc.	wind,crescent,thin,double,spin,arc	wind swirl
+8527116276	pe_smoke_puff_large_fluffy	Large fluffy smoke puff with a swirled core and lumpy rim, mid grey; big rolling smoke for explosions.	smoke,puff,large,fluffy,swirled,rolling	smoke
+97642476138458	pe_ring_smoky_swirl_bold	Bold blurry smoky ring with strong bright curls along the bottom and right, hollow centre; a heavy wind shockwave.	ring,smoky,swirl,bold,blurry,wind	shockwave ring
+99188828191044	pe_wind_ring_brush_segments_b	Broken circle of sharp hand painted brush strokes of uneven thickness with wide gaps, heaviest at the top right; stylised crescent wind ring.	wind,ring,brush,broken,sharp,stylised	wind swirl
+115170437214409	pe_dust_cloud_mottled_faint	Faint mottled dust cloud with soft holes and no clear outline, low density; thin haze of particles.	dust,cloud,faint,mottled,haze,soft	smoke
+6741906057	pe_dust_cloud_soft_low	Faint soft dust cloud, a little denser in the middle, blurry edges; ground dust kicked up by steps and slams.	dust,ground,soft,faint,cloud,kick	ground dust
+18914193507	pe_wind_ring_thin_twin_arcs_d	Two thin opposing crescent arcs with dark shading outlining an open circle, slightly taller than wide; thin crescent wind ring.	wind,ring,thin,arcs,crescent,open	wind swirl
+10077113527	pe_smoke_hazy_peak	Blurry hazy smoke mass, wide at the base with a soft pointed peak, no crisp detail; drifting mist smoke.	smoke,hazy,blurry,peak,mist,drift	smoke
+140112533856157	pe_smoke_puff_fluffy_mid	Fluffy mid grey smoke puff with cauliflower lumps and a swirled centre; general purpose smoke.	smoke,puff,fluffy,grey,swirled,general	smoke
+16734954586	flip_crescent_moons_dark_rim_4x4	Sixteen frames of a thick dark crescent with a white rim that rotates and thins out to nothing; animated top crescent wind.	crescent,moon,animated,dark,rim,rotate	crescent arc
+133691891926583	flip_flame_wisps_small_4x4	Sixteen frames of small ragged flame wisps with stringy torn tips that shrink and break up; flickering flames and after flames.	fire,flame,wisps,ragged,flicker,small	fire
+111453160791180	pe_ring_radial_shards_faint_c	Faint loose ring of sharp radial shards around an empty centre, soft and gappy; wind burst ring.	ring,shards,radial,faint,gappy,wind	shockwave ring
+8511527728	pe_speck_lumpy_corner_b	Small lumpy white blob in the top left corner of an empty image, hard edged; free flying spark dot.	speck,spark,lumpy,hard,dot,small	sparks
+10495041768	pe_spark_pinpoint_star	Tiny bright pinpoint with a faint four point twinkle in the exact centre; small glinting spec.	spark,pinpoint,twinkle,tiny,glint,spec	sparks
+86909596823538	pe_ring_scribble_lines_dark	Circle scribbled from many thin dark sketchy pen lines with stray strokes flying off, hollow centre; rough hand drawn shock ring.	ring,scribble,sketch,dark,lines,rough	shockwave ring
+16879797476	pe_dot_tiny_single_b	One tiny white dot near the top of an empty image; pinpoint spec.	dot,tiny,spec,point,white,spark	sparks
+70574682513107	pe_shard_splash_slanted_colored	Low slanted cluster of pale cream crystal shards fanning out to the right like a splash seen at an angle, hard edges; ground shard burst.	shards,splash,slanted,crystal,hard,ground	impact star
+11799607237	flip_smoke_puff_dissolve_8x8	Sixty four faint frames of a small smoke puff that swells and dissolves into thin haze; smooth animated smoke.	smoke,puff,animated,dissolve,faint,smooth	smoke
+14919880888	flip_mist_blobs_faint_4x4	Sixteen very faint frames of soft mist blobs changing shape, low contrast; drifting mist.	mist,smoke,faint,soft,blobs,drift	smoke
+15423959208	flip_specks_sprinkle_4x4	Sixteen frames of tiny scattered dots like sprinkled grit, sparse and hard; fine debris or ice dust.	specks,dots,grit,scattered,tiny,ice	debris
+1053548563	pe_ray_needle_black_bg	Single thin white needle that fades toward its base on a solid black background; one ray of an additive star flare.	ray,needle,thin,spike,additive,flare	impact star
+11871320339	flip_dust_flame_puffs_4x4	Sixteen frames of a white tufted puff that stretches, thins and shreds into wisps; white dust burst or after fire.	dust,puff,tufted,shred,wisps,burst	ground dust
+14045123768	pe_glow_soft_radial_mid	Soft round radial glow with a bright core and smooth falloff, medium size; coloured glow behind effects.	glow,soft,radial,round,core,colour	glow
+867619398	pe_glow_big_bright_core	Large very bright glow with a wide white core and soft feathered edge filling most of the frame; core flash or death glow.	glow,big,bright,core,soft,flash	glow
+104565188420017	pe_smoke_puff_fluffy_swirl	Fluffy smoke puff with a clear swirl in the core and lumpy cauliflower edge, mid grey; rolling smoke.	smoke,puff,fluffy,swirl,cauliflower,rolling	smoke
+101697937379717	pe_bubble_thin_circle_b	Thin clean circle outline with faint glassy fill and a brighter lower rim, twin of the bubble; big expanding wave bubble.	bubble,circle,thin,glassy,wave,expanding	shockwave ring
+9622368924	decal_burst_radial_rays_soft	Soft blurry burst of radial rays around a dark hollow centre, uneven ray lengths; glowing impact burst laid on a surface.	burst,rays,radial,soft,hollow,impact	decal image
+15642850379	flip_wind_ring_thin_dissolve_4x4_b	Sixteen frames of thin crescent ring lines that break into arcs and fade to specks; dissolving wind ring.	wind,ring,thin,dissolve,arcs,animated	wind swirl
+134884555599758	pe_ring_smoky_swirl_wisps_f	Blurry smoky ring of soft wisps with bright curls on the lower left, hollow centre; soft dark wind ring.	ring,smoky,swirl,wisps,soft,blurry	shockwave ring
+17848614566	pe_ring_smoky_swirl_wisps_g	Blurry smoky ring of soft wisps with bright curled streaks, hollow centre, twin of the smoky ring; soft coloured ring.	ring,smoky,swirl,wisps,soft,colour	shockwave ring
+85239189459475	flip_splash_white_spray_4x4	Sixteen frames of a white splash that starts as chunky blobs and breaks into a fine spray of droplets; liquid or blood splash.	splash,liquid,spray,droplets,blood,animated	blood/liquid
+10039693328	pe_ring_blurry_zoom_streaks	Thick very blurry ring made of soft radial streaks like a zoom blur, hollow centre; fast roar or impact wave.	ring,blurry,zoom,streaks,radial,roar	shockwave ring
+91230378159183	flip_crescent_slivers_white_edge_4x4	Sixteen frames of thin dark crescent slivers with a white edge that shrink to flecks; small animated crescent flicks.	crescent,slivers,thin,animated,flick,edge	crescent arc
+134331135780741	pe_wind_wisps_soft_blurry_pair	Two soft blurry curved wisps on opposite corners of an empty centre, no hard edge; gentle wind curl.	wind,wisps,soft,blurry,curved,gentle	wind swirl
+102133554299530	pe_ring_soft_radial_fibres_bold_b	Bold soft ring with a thick bright band and radial fibres, hollow centre, strong and clean; main shockwave ring.	ring,shockwave,bold,thick,radial,clean	shockwave ring
+78592280941627	pe_wind_ring_thin_twin_arcs_e	Two thin opposing crescent arcs, dark with a pale edge, outlining an open circle with the heavier arc on the left; wind crescent ring.	wind,ring,thin,arcs,crescent,dark	wind swirl
+15380148205	pe_crescent_bright_bottom_arc	Bright tapered crescent sitting at the bottom of a faint ghost circle, sharp ends and soft glow; a swirl crescent that sweeps round.	crescent,arc,bright,tapered,swirl,sweep	crescent arc
+11762072190	pe_speedlines_vertical_blur_cluster	Cluster of vertical motion blurred bars of uneven height, tallest in the middle, soft sides and jagged tips; speed lines for dashes and rushes.	speedlines,streaks,vertical,blur,dash,cluster	speed lines
+13634052022	flip_impact_pop_star_to_ring_4x4	Sixteen small frames that go from a four point star to a spiky ring and then to fading speckle, hard edged; quick animated impact pop.	impact,pop,star,ring,animated,spiky	shockwave ring
+13751934467	pe_aura_jagged_wedge_streak	Horizontal stack of jagged zigzag wedges all pointing right with soft grey shading, like a torn flame tongue; rough aura flicker stretched along velocity.	aura,jagged,zigzag,wedge,rough,flicker	aura
+18562662708	flip_ring_donut_thinning_4x4	Sixteen frames of a thick solid donut ring that thins into a fine circle line and fades out, clean edges; animated expanding circle.	ring,donut,thinning,animated,clean,circle	shockwave ring
+103517272574292	flip_arc_cups_soft_4x4	Sixteen frames of soft glowing U shaped half rings that widen and fade, blurry edges; animated half shockwave or wave cup.	arc,half,ring,soft,animated,wave	crescent arc
+13821134435	pe_ellipse_solid_tall	Solid white tall narrow ellipse with a hard clean edge; stretched spec ball or bullet streak.	ellipse,solid,tall,hard,spec,streak	sparks
+135430052658408	flip_liquid_scraps_ragged_4x4	Sixteen frames of small ragged liquid scraps with stringy tails and holes, grey and white; flying blood or goo bits.	liquid,blood,scraps,ragged,stringy,bits	blood/liquid
+137171041731390	beam_web_thick_branches	Bold white web of thick branching bands around rounded holes, like stretched cells or tearing goo, hard edges; energy web beam.	beam,web,cells,branching,thick,energy	beam texture
+14945509165	flip_smoke_puffs_growing_4x4	Sixteen frames of a lumpy smoke puff that grows from a small clump into a wide billow, crisp detail; rising dust and lingering smoke.	smoke,puff,growing,animated,lumpy,rise	smoke
+17388366135	pe_crescent_brush_dark_core	Single arched brush stroke crescent, dark body with a white core and frayed ends, in the upper half of the frame; inked wind crescent.	crescent,brush,arched,dark,inked,wind	crescent arc
+13780268621	flip_crescent_arcs_thin_rotating_4x4	Sixteen frames of a thin bright crescent arc that turns and thins until only a hairline is left; animated slash or top wind arc.	crescent,arc,thin,animated,rotate,slash	crescent arc
+98230357792436	flip_glitch_blocks_4x4_dark	Sixteen frames of black rectangular blocks and bars scattered at random like digital glitch pixels, hard square edges; glitch or card flicker.	glitch,blocks,pixels,square,digital,black	other
+17826438728	flip_crescent_arcs_faint_4x4	Sixteen faint frames of thin crescent arcs that curl and vanish, mostly empty; light spin flicks.	crescent,arcs,faint,thin,animated,spin	crescent arc
+12900945158	flip_crescent_moons_bright_4x4	Sixteen frames of a bright thick crescent moon that thins into a sliver and disappears, clean edges; animated crescent wind.	crescent,moon,bright,animated,thick,wind	crescent arc
+108159585520170	pe_wind_arc_thin_wispy_single	Single thin wispy arc on the upper right with faint broken traces of the rest of the circle; light wind streak.	wind,arc,thin,wispy,faint,single	wind swirl
+71503848625809	pe_impact_bolts_four_jagged	Four separate jagged zigzag bolts thrown outward in an X from an empty centre, hard edges and soft shading; cartoon impact burst.	impact,bolts,jagged,zigzag,burst,cartoon	impact star
+17604029439	pe_burst_ring_fuzzy_spikes	Blurry ring of soft radial spikes around a hollow centre, even all round; soft shock burst.	burst,ring,fuzzy,spikes,radial,soft	shockwave ring
+10017776684	beam_caustic_wavy_streaks	Tall wavy white streaks that branch and rejoin like water caustics or flowing energy, soft glow edges; scrolling beam body.	beam,caustic,wavy,streaks,flow,energy	beam texture
+10180479311	pe_smoke_soft_blur_blobs	Very soft out of focus cluster of pale blobs with no edges; cold mist or heat haze.	smoke,soft,blur,mist,haze,blobs	smoke
+7216856402	pe_bubble_thin_circle_c	Thin clean circle outline with faint glassy fill, twin of the bubble; circle shockwave, also used as a decal.	bubble,circle,thin,glassy,shockwave,decal	shockwave ring
+12738486019	pe_wind_ring_thin_twin_arcs_f	Two thin opposing crescent arcs with dark shading outlining an open circle, heavier on the right; extra thin shockwave or dash wind.	wind,ring,thin,arcs,crescent,dash	wind swirl
+18143597709	flip_impact_star_burst_black_bg_4x4	Sixteen frames on black of a white star flash that spreads into a spiky burst and then a ring of broken fragments; additive animated hit burst.	impact,star,burst,animated,additive,fragments	impact star
+14355738489	flip_spiky_pops_tiny_4x4	Sixteen frames, mostly empty, with a few tiny spiky pops in the top row that shrink away; small air spike flickers.	spikes,pops,tiny,animated,air,flicker	impact star
+117426125902934	flip_rocks_grey_2x2_colored_c	Four grey faceted rock chunks with baked shading, hard edges, another copy of the rock set; ground coloured debris.	rocks,debris,grey,faceted,chunks,ground	debris
+15556583761	pe_glow_wide_faint	Wide faint soft glow with a gentle brighter middle, very low contrast; large ambient glow sphere.	glow,wide,faint,soft,ambient,sphere	glow
+11841348746	flip_flame_tufts_white_4x4	Sixteen frames of small white flame tufts with pointed licks that shrink and break into flecks; small fire and after fire.	fire,flame,tufts,licks,animated,small	fire
+16892258895	decal_burst_radial_rays_soft_b	Soft blurry burst of radial rays around a hollow centre, slightly lopsided; glowing impact burst on a surface.	burst,rays,radial,soft,hollow,glow	decal image
+134776069006661	pe_smoke_explosion_mottled	Dense explosion smoke with crisp bright lumps over dark patches and ragged edges, high contrast; heavy smoke for blasts and ice bursts.	smoke,explosion,mottled,dense,contrast,ragged	smoke
+8904012224	pe_ring_thin_inward_fringe_c	Thin bright ring lined with short fine inward hairs and a clean hollow centre; crisp shockwave.	ring,thin,fringe,inward,crisp,shockwave	shockwave ring
+16121920335	flip_crescent_moons_thin_fading_4x4	Sixteen frames of a slim crescent moon facing right that thins to a hairline and fades; animated crescent shock.	crescent,moon,slim,animated,fading,shock	crescent arc
+15314587909	pe_burst_radial_blur_hollow	Blurry burst of soft radial streaks of mixed length around a hollow centre; zoom style shockwave.	burst,radial,blur,streaks,hollow,zoom	shockwave ring
+116535655897049	pe_smoke_dense_soft_grey	Dense soft grey smoke cloud with smooth shaded lumps and a blurred edge; thick body smoke.	smoke,dense,soft,grey,thick,cloud	smoke
+10556525755	pe_flare_star_four_point_black_bg	Thin four point star flare with long vertical and horizontal needles and a small bright core on solid black; additive glint or flash star.	flare,star,cross,glint,additive,needles	impact star
+16879789169	pe_glow_small_soft_dot	Small soft radial glow dot with smooth falloff, lots of empty margin; glow scaled up very large behind effects.	glow,small,soft,dot,radial,smooth	glow
+14939399803	pe_ring_crisp_outward_hairs	Crisp thin ring with very fine short hairs on the outer and inner edge, perfectly round, hollow; sharp energy shockwave.	ring,crisp,thin,hairs,sharp,energy	shockwave ring
+16216750064	pe_wind_swirl_multi_arc_circle	Circle built from several thin bright sweeping arcs that overlap like a hand drawn spiral, thicker on the left; spinning wind swirl.	wind,swirl,arcs,spiral,drawn,spin	wind swirl
+128308390985581	flip_wind_ring_lumpy_outline_2x2	Four frames of a thin wobbly ring outline with small bumps and spikes that breaks up and fades; wavering wind ring.	wind,ring,lumpy,wobbly,outline,fade	wind swirl
+14902601560	pe_crescent_pair_bold_brush	Two bold white brush crescents on the left and right edges with frayed tips, open in the middle; strong crescent pair for smooth impact circles.	crescent,pair,bold,brush,white,impact	crescent arc
+12396278345	pe_vortex_thin_double_ring	Thin bright ring with a second smaller offset ring inside it, both fading along part of their length; vortex swirl.	vortex,ring,double,thin,offset,swirl	wind swirl
+101885835391776	pe_smoke_puff_donut_hole	Fluffy smoke puff with a darker hollow in the middle like a rough donut, lumpy rim; rolling smoke ring.	smoke,puff,donut,hollow,fluffy,rolling	smoke
+114820271432757	beam_web_cells_horizontal	White network of thick wavy bands around stretched dark cells, like lava cracks or caustics, hard edges; energy beam body.	beam,web,cells,cracks,caustic,energy	beam texture
+14005903992	flip_flame_tufts_fading_4x4	Sixteen frames with small white flame tufts in the first rows that quickly fade to faint flecks; short lived fire lick.	fire,flame,tufts,fading,animated,short	fire
+90005435621636	pe_streak_burst_vertical_jagged	Dense vertical bundle of jagged dark and white slivers, tallest in the centre and frayed at both ends; ray streak that also works on a trail.	streak,vertical,jagged,slivers,ray,dense	speed lines
+84050605709216	flip_blank_8x8	no thumbnail	blank,flipbook,empty,unseen,shockwave	shockwave ring
+126986688735060	pe_ink_grit_splatter_dark	Loose splatter of small dark gritty flecks and crumbs with a denser middle, hard edged; fast ink or soot spray.	ink,grit,splatter,flecks,dark,spray	debris
+1084962479	pe_glow_disc_solid_black_bg	Large solid white disc with a soft glowing halo on a solid black background; additive glowing orb or bit.	glow,disc,solid,halo,additive,orb	glow
+1084982817	pe_disc_solid_full_frame	Solid white disc with a hard edge filling the whole frame; used tiny and squashed as lines, bits and deflect specs.	disc,solid,white,hard,spec,bit	sparks
+87860081484419	pe_ring_rainbow_prism_spiky_colored	Blurry spiky ring coloured in rainbow bands like light through a prism, soft hollow centre; chromatic shock ring.	ring,rainbow,prism,spiky,chromatic,blurry	shockwave ring
+74149687949243	flip_smoke_puff_white_shred_4x4	Sixteen frames of a bright white lumpy puff that tears open and shreds into thin wisps; animated smoke burst.	smoke,puff,white,shred,animated,wisps	smoke
+15602659755	pe_wind_ring_brush_sparse_arcs	Sparse circle of a few sharp brush strokes, thick on the lower left and right with thin lines elsewhere and wide gaps; stylised wind.	wind,ring,brush,sparse,sharp,stylised	wind swirl
+16659993490	flip_wind_puff_clover_4x4	Sixteen frames of a four lobed clover shaped puff that hollows into a thin outline and fades; wind shock puff.	wind,puff,clover,lobed,outline,animated	wind swirl
+127940423551603	flip_crescent_flicks_tiny_4x4	Sixteen frames of tiny thin crescent flicks, a few per frame, that thin out and vanish; small spin accents.	crescent,flicks,tiny,thin,animated,spin	crescent arc
+71539114081580	pe_wind_wisps_tiny_corner	Nearly empty image with a couple of tiny sharp wisps low on the right and a short flick at the top; minimal wind crescent.	wind,wisps,tiny,sparse,sharp,minimal	wind swirl
+18766556311	decal_burst_radial_rays_dense	Dense soft burst of many radial rays filling the frame, brighter toward the lower right, small hollow centre; impact burst on a surface.	burst,rays,radial,dense,soft,impact	decal image
+13276318464	pe_burst_blur_cross_streaks	Very blurry burst of soft radial streaks grouped roughly into an X with an empty centre; fast impact blur, also used as a decal.	burst,blur,streaks,cross,radial,impact	shockwave ring
+98612397494241	flip_wind_swirl_bold_brush_4x4	Sixteen frames of a bold white brush swirl ring with holes that thins, breaks into arcs and scatters; animated wind swirl.	wind,swirl,bold,brush,animated,ring	wind swirl
+17069521113	flip_slash_fangs_solid_4x4	Sixteen frames of solid white fang shaped crescents at different rotations and widths, hard clean edges; sharp animated slashes.	slash,fang,crescent,solid,sharp,animated	slash arc
+623219622	beam_glow_soft_ellipse	Soft wide ellipse of light, brightest at the lower middle and fading smoothly upward and sideways; soft glowing beam body.	beam,glow,soft,ellipse,gradient,smooth	beam texture
+119215073696165	trail_ink_plume_marbled	Tall turbulent plume of white smoke marbled with black ink curls and ragged edges; smoky ink trail.	trail,ink,plume,marbled,turbulent,smoke	trail texture
+91842381194398	flip_slash_arcs_thin_faint_4x4	Sixteen frames of thin pale crescent arcs, bright in the first row and fading to hairlines; light animated slash.	slash,arcs,thin,faint,animated,crescent	slash arc
+4581839269	pe_cloud_soft_magenta_colored	Soft blurry cloud blob coloured bright magenta with a slightly brighter lower middle; coloured mist or liquid haze.	cloud,soft,magenta,blurry,mist,haze	smoke
+97463521190262	pe_bubble_big_glassy_sphere	Large glassy bubble with a bright thin rim and a pale translucent fill; big impact bubble or dome flash.	bubble,sphere,glassy,large,rim,impact	shockwave ring
+128598236397646	decal_swirl_cartoon_cloud_curls_colored	Cartoon swirl of chunky cloud curls in white with grey shading forming an open C shaped ring; stylised smoke swirl.	swirl,cartoon,cloud,curls,stylised,ring	decal image
+12046719785	beam_waveform_jagged_spikes	Horizontal band of tall thin jagged white spikes like an audio waveform or grass, hard tips; crackling energy beam.	beam,waveform,jagged,spikes,crackle,energy	beam texture
+1084970835	pe_star_four_point_soft_black_bg	Fat four point star with concave sides and a soft glow on solid black; additive shine or hit sparkle.	star,four,point,shine,additive,sparkle	impact star
+13386858482	pe_diamond_solid_tall	Solid white tall diamond with hard straight edges; sharp spec or glint.	diamond,solid,tall,hard,spec,glint	sparks
+18738249123	pe_burst_blur_sparse_shards	Blurry sparse burst of soft radial shards around an empty centre, brighter on the right; fast outward streak burst.	burst,blur,shards,radial,sparse,outward	shockwave ring
+8047533775	pe_crescent_large_left_thin	Large thin bright crescent along the left side with a hairline tail curling under, clean and sharp; circling slash or swirl.	crescent,large,thin,bright,slash,swirl	crescent arc
+102567538643487	pe_ring_radial_shards_soft	Soft ring of radial shards of mixed size around an empty centre, slightly blurred; shard burst ring.	ring,shards,radial,soft,burst,blurred	shockwave ring
+14005262616	pe_bubble_big_glassy_sphere_b	Large glassy bubble with a bright thin rim and pale translucent fill, twin of the big bubble; impact bubble.	bubble,sphere,glassy,large,rim,flash	shockwave ring
+9515524899	pe_glow_small_star_core	Small soft glow with a tight bright core and a faint cross glint; scaled up as a big coloured glow.	glow,small,core,soft,glint,cross	glow
+133861825046365	pe_smoke_explosion_mottled_b	Mottled explosion smoke with bright crisp lumps, dark gaps and a ragged outline; dense blast smoke.	smoke,explosion,mottled,dense,ragged,blast	smoke
+72044701323550	pe_ring_radial_shards_faint_d	Faint ring of thin radial shards around an empty centre, sparse and soft; light wind burst.	ring,shards,radial,faint,sparse,wind	shockwave ring
+15687178002	pe_shard_flat_jagged_blade	Solid white flat horizontal shard with a jagged saw toothed outline and pointed ends, hard edges; fiery shard or flying splinter.	shard,jagged,flat,solid,splinter,sharp	debris
+9163249315	pe_ring_ghost_soft	Very faint soft ring with no detail, barely visible; transparent shockwave.	ring,ghost,faint,soft,transparent,subtle	shockwave ring
+14827671171	pe_glow_soft_bright_core_halo	Soft round glow with a bright compact core and a wide gentle halo; flare glow.	glow,soft,bright,core,halo,flare	glow
+103161208163139	pe_wind_brush_arcs_dry_pair	Two dry brush strokes curving on the left and right with visible bristle streaks in dark and white; painted wind or slash wave.	wind,brush,dry,arcs,painted,bristle	wind swirl
+97676719837723	flip_slash_scratches_thin_2x2	Four frames of thin white scratch lines with splintered jagged bits along them; quick cut marks.	slash,scratch,thin,splinter,cut,lines	slash arc
+102750580429031	pe_wind_arcs_thin_dark_offset	Two thin dark arcs with pale edges forming a loose off centre circle; dark wind ring or haze.	wind,arcs,thin,dark,offset,ring	wind swirl
+123331711329790	flip_needles_vertical_short_4x4	Sixteen frames of short thin vertical needles, a few per frame with small flickers; quick spark lines.	needles,lines,vertical,thin,animated,flicker	speed lines
+10176632695	pe_ring_soft_arc_segments	Ring made of four soft bright arc segments at the top, bottom and sides with a hazy fill between; soft impact ring.	ring,soft,arcs,segments,hazy,impact	shockwave ring
+17524077902	pe_burst_blur_lopsided_right	Blurry burst of soft radial streaks pulled toward the right side around an empty centre; fast impact streak.	burst,blur,streaks,radial,lopsided,fast	shockwave ring
+106324357388744	flip_ring_bold_to_outline_4x4	Sixteen frames of a bold thick ring that thins to a fine circle and breaks into faint outlines; animated shockwave.	ring,bold,thinning,animated,outline,shockwave	shockwave ring
+111372328934818	flip_slash_hooks_dark_tails_4x4	Sixteen frames of hooked dark slashes with white edges and long trailing tails that thin out; animated curved slash.	slash,hooked,dark,tails,animated,curved	slash arc
+96507975999098	pe_bubble_soft_circle	Soft translucent bubble with a thin rim and an even faint fill, slightly smaller in frame; shock bubble.	bubble,soft,circle,translucent,rim,shock	shockwave ring
+17627858096	flip_streak_slivers_top_4x4	Sixteen frames of short vertical streak slivers hanging from the top of each cell and fading; impact jump lines.	streaks,slivers,vertical,short,animated,lines	speed lines
+81647741642420	pe_ring_smoke_wisps_scattered	Faint scattered soft smoke wisps placed loosely around an empty centre; ghostly smoke ring.	ring,smoke,wisps,scattered,faint,soft	shockwave ring
+139946503438976	pe_crescent_bottom_bowl_thin	Thin bright crescent curving along the bottom like a shallow bowl with sharp tapered ends, rest empty; small wind crescent.	crescent,bottom,thin,bowl,sharp,wind	crescent arc
+86131384216074	decal_streaks_vertical_soft_shafts	Soft vertical blurred streaks of uneven height and brightness like light shafts or rain; streak layer on a mesh.	streaks,vertical,soft,shafts,blurred,light	decal image
+17440856011	pe_crescent_bottom_bowl_thin_b	Thin bright crescent curving along the bottom with sharp tapered ends, twin of the bowl crescent; crescent wind.	crescent,bottom,thin,sharp,wind,arc	crescent arc
+15883550458	pe_impact_splat_blotchy_blue_colored	Pale blue blotchy splat with four ragged lobes, holes in the middle and frayed spiky tips; soft impact flare.	impact,splat,blotchy,blue,lobes,flare	impact star
+17388026649	pe_ring_thin_inward_fringe_d	Thin bright ring lined with short fine inward hairs and a clean hollow centre; crisp wave ring.	ring,thin,fringe,inward,crisp,wave	shockwave ring
+10240434007	beam_liquid_web_thick	Thick white branching liquid shapes joined by thin necks like melting drips, hard edges; smoky drag beam.	beam,liquid,web,drips,thick,branching	beam texture
+86803938979691	flip_specs_blank_4x4	no thumbnail	blank,flipbook,specs,unseen,empty	sparks
+89625316523590	beam_ink_ribbon_outlined	Wavy vertical white ribbons with a heavy black ink outline that split and rejoin like cartoon flame or lightning; inked energy beam.	beam,ink,ribbon,outlined,cartoon,wavy	beam texture
+15612970009	pe_dust_puff_fluffy_round	Round fluffy dust puff with a swirled middle and soft lumpy rim, light grey; ground dust for steps and landings.	dust,puff,fluffy,round,ground,soft	ground dust
+16892453445	beam_flame_streaks_soft_wavy	Soft blurry vertical flame like streaks that waver and merge, bright with no hard edges; flowing energy beam or trail.	beam,flame,streaks,soft,wavy,flow	beam texture
+16867356453	flip_smoke_cartoon_puffs_4x4	Sixteen frames of solid white cartoon cloud puffs that crack apart and crumble into small bits; stylised smoke pop.	smoke,cartoon,puff,crumble,animated,stylised	smoke
+13712001094	flip_slash_arcs_bowl_thin_4x4	Sixteen frames of thin bright crescent arcs curving like bowls that rotate and thin to hairlines; white slash edge.	slash,arcs,thin,crescent,animated,edge	slash arc
+13778611432	flip_twinkle_cross_tiny_4x4	Sixteen frames, mostly empty, of a tiny cross shaped twinkle that flares and shrinks in the top row; quick hit glint.	twinkle,cross,tiny,glint,animated,hit	impact star
+14962423612	pe_orbs_scattered_soft	Seven or so small soft glowing dots of different sizes scattered across the frame; floating spec orbs.	orbs,dots,scattered,soft,specs,float	sparks
+13387960381	pe_dot_solid_round_b	Small solid white round dot with a hard edge, off centre to the upper right; plain spec.	dot,solid,round,hard,spec,plain	sparks
+12713735498	pe_crescent_wisps_soft_pair	Two soft blurry curved wisps on opposite sides of an empty centre, thicker in the middle and fading at the tips; gentle crescent wind.	crescent,wisps,soft,blurry,pair,wind	crescent arc
+72558801694475	pe_wind_ring_thin_twin_arcs_g	Two thin opposing crescent arcs with dark shading outlining an open circle, heavier on the right; very large wind ring.	wind,ring,thin,arcs,crescent,large	wind swirl
+13413826512	flip_glass_shards_tumbling_8x8	Sixty four frames of small thin glass slivers tumbling and turning with pale highlights, hard edges; shattered glass debris.	glass,shards,slivers,tumbling,animated,shatter	debris
+84251750889260	pe_wind_ring_brush_sparse_arcs_b	Sparse circle of a few sharp brush strokes with thick marks on the lower left and right and wide gaps; stylised wind ring.	wind,ring,brush,sparse,sharp,gaps	wind swirl
+111198654916397	flip_dust_cartoon_puffs_to_streaks_4x4	Sixteen frames of grey cartoon dust puffs that flatten and stretch into streaky wisps; stylised dust that blows away.	dust,cartoon,puff,streaks,animated,blow	smoke
+87502307350831	pe_crescent_bottom_bold	Bold bright crescent along the bottom with a thick middle, sharp tapered ends and a faint trailing line; strong wind crescent.	crescent,bottom,bold,bright,sharp,wind	crescent arc
+97882896302924	pe_smoke_tufts_wispy_torn	Two bright torn smoke tufts joined by thin trailing wisps, crisp lumps and stringy edges; wispy smoke or blood mist.	smoke,tufts,wispy,torn,stringy,mist	smoke
+106217475479092	pe_ring_soft_radial_fibres_bold_c	Bold soft ring with a thick bright band, radial fibres and rim hot spots, hollow centre; main shockwave ring.	ring,shockwave,bold,radial,fibres,thick	shockwave ring
+7250560778	pe_dirt_chunks_spray_colored	Photo like spray of brown and grey dirt clods and gravel of mixed sizes, hard edges, scattered across the frame; ground rock burst.	dirt,rocks,gravel,spray,debris,ground	debris
+12993580758	pe_flash_starburst_blurred_spikes	Bright starburst with long motion blurred spikes of mixed length and a dark notch in the core; main impact flash.	flash,starburst,spikes,blurred,impact,bright	impact flash
+12374646972	pe_flash_starburst_blurred_spikes_b	Bright starburst with long blurred spikes, heavier toward the right, small dark notch in the core; impact flash.	flash,starburst,spikes,blurred,impact,hit	impact flash
+124692159307028	flip_ring_spiky_pop_faint_4x4	Sixteen frames with a small spiky ring in the first row that expands and fades to almost nothing; quick shock pop.	ring,spiky,pop,animated,faint,quick	shockwave ring
+125086710725926	pe_flare_horizontal_thin_glint	Thin horizontal line of light with a small bright starry knot in the middle; lens streak glint.	flare,horizontal,thin,glint,streak,lens	glow
+15526320791	pe_spark_blob_four_lobed_soft	Soft blurry blob pulled into four blunt points like a rough crown or bat shape; fat glowing spark.	spark,blob,lobed,soft,blurry,fat	sparks
+82623418759453	pe_impact_bolts_four_thin	Four thin jagged zigzag bolts thrown outward in an X from an empty centre, sharp tips; quick impact burst.	impact,bolts,jagged,thin,burst,zigzag	impact star
+83265785432908	flip_scraps_torn_flying_4x4	Sixteen frames of small torn scraps and shreds with stringy tails at different angles; flying shredded debris.	scraps,torn,shreds,flying,animated,debris	debris
+11372187376	flip_lightning_squiggles_thin_4x4	Sixteen frames of small thin lightning squiggles with short forks, a different shape each frame; flickering electric arcs.	lightning,squiggles,thin,forks,electric,flicker	lightning
+15011468690	flip_arc_cups_soft_4x4_b	Sixteen frames of soft glowing U shaped half rings that widen and thin out, blurry; windy crescent animation.	arc,half,ring,soft,animated,wind	crescent arc
+135535427438365	pe_ring_hairline_clean	Clean thin hairline circle, slightly brighter at the bottom, no fill; minimal shock outline.	ring,hairline,clean,thin,outline,minimal	shockwave ring
+9181472195	flip_crescent_moons_fat_4x4	Sixteen frames of fat bright crescent moons that turn and slim down to slivers; animated slash or wind crescent.	crescent,moon,fat,animated,slash,wind	crescent arc
+17795740957	pe_ring_smoky_broken_wisps	Blurry smoky ring broken into soft wisps with dark shading and gaps; dark soft wind ring.	ring,smoky,broken,wisps,dark,soft	shockwave ring
+119610264801902	pe_smoke_soft_blurry_lump	Soft blurry smoke lump with smooth shading and no crisp edge; background smoke.	smoke,soft,blurry,lump,smooth,background	smoke
+125085407527682	flip_smoke_detailed_puffs_4x4	Sixteen frames of a detailed lumpy smoke puff that slowly churns and thins, crisp shading; front layer smoke.	smoke,detailed,puff,animated,churn,lumpy	smoke
+12160798454	pe_glow_big_soft_white	Big soft white glow with a wide bright middle and feathered edge; background glow.	glow,big,soft,white,feathered,background	glow
+84134303851807	flip_specks_sparse_tiny_4x4	Sixteen frames of very sparse tiny specks, barely visible; fine rock dust.	specks,tiny,sparse,dust,rock,fine	debris
+104441171017200	pe_rock_single_crumpled_colored	Single elongated grey rock with crumpled creased faces and soft shading, tilted; one tumbling stone.	rock,single,crumpled,grey,stone,tumble	debris
+100431709055551	beam_flame_spikes_scribbled	Dense row of tall scribbly white flame spikes rising from the bottom with thin stray strokes, hard edges; burning energy beam edge.	beam,flame,spikes,scribble,jagged,burning	beam texture
+70818276561887	beam_liquid_web_thick_b	Thick white branching liquid shapes with rounded holes and pointed drips, hard edges; goo or lava beam.	beam,liquid,web,drips,thick,goo	beam texture
+11793797420	flip_impact_bolts_zigzag_2x2	Four frames of thin zigzag bolt shards with barbed edges flying outward, hard and sharp; comic impact sparks.	impact,bolts,zigzag,barbed,comic,sharp	impact star
+81677905571632	pe_ink_claw_arcs_dark	Two dark inky claw like arcs on the left and right with scratchy brush hairs and small white flecks; inked wind flash.	ink,claw,arcs,dark,brush,scratchy	wind swirl
+126278446906335	flip_lightning_arcs_horizontal_2x2	Four frames of thin horizontal lightning arcs with small forks, bright in the top row and fainter below; spec lightning.	lightning,arcs,horizontal,thin,forks,electric	lightning
+11547159458	trail_band_solid_wavy_edge_black_bg	Solid white vertical band with slightly wavy soft edges on a black background; simple solid trail.	trail,band,solid,wavy,white,simple	trail texture
+111412742399906	decal_ring_smoky_swirl	Blurry smoky ring of soft wisps with a bright curl on the lower left, hollow centre; impact ring laid on a surface.	ring,smoky,swirl,wisps,soft,impact	decal image
+8214517543	pe_flash_radial_blur_black_bg	Soft radial burst of blurred streaks around a dark pinched core on solid black; additive zoom flash.	flash,radial,blur,additive,zoom,burst	impact flash
+105427977618886	flip_flare_lines_blurred_4x4	Sixteen faint frames of a thin horizontal flare line with small bright beads that fades; blurred flare flicker.	flare,lines,horizontal,blurred,animated,faint	glow
+14850595833	pe_wind_swirl_brush_arcs_haze	Spinning circle of thin sharp brush arcs over a faint haze, heavier on the right; spin swirl.	wind,swirl,brush,arcs,spin,haze	wind swirl
+15860138158	pe_flare_horizontal_bright_lens	Bright horizontal lens flare, a glowing oval core with a long thin line through it; impact flare.	flare,horizontal,lens,bright,oval,impact	impact flash
+92949373282527	pe_vortex_motion_blur_curls	Dense vortex of dark and light curls smeared by spin blur with a busy centre; whirling shock.	vortex,swirl,blur,curls,dense,spin	wind swirl
+70395408679231	pe_ring_wispy_curls_faint	Faint ring of soft wisps and thin curls, open at the bottom; light shock ring.	ring,wispy,curls,faint,soft,light	shockwave ring
+12043778355	pe_ring_streak_shards_sparse_sharp	Sparse sharp streak shards flung outward around a large empty centre, strongest at the upper left; thin shock burst.	ring,streaks,shards,sparse,sharp,burst	shockwave ring
+114606219066118	pe_flare_oval_warm_colored	Flat horizontal oval of light with a warm cream core and a faint purple haze around it, soft edges; hot spark streak or tiny lens flare.	flare,oval,horizontal,warm,soft,spark	sparks
+122083349842646	pe_wind_ring_thin_twin_arcs_h	Two thin opposing crescent arcs with dark shading outlining an open circle, heavier on the right; small thin wind ring.	wind,ring,thin,arcs,crescent,small	wind swirl
+94706740613946	beam_web_cells_bold	Bold white network of wavy bands around dark rounded cells with pointed joins, hard edges; energy web beam.	beam,web,cells,bold,network,energy	beam texture
+18227138407	flip_spark_unseen_4x4	no thumbnail	spark,flipbook,unseen,missing,specs	sparks
+13580353396	decal_swirl_pinwheel_four_arm	Soft blurry pinwheel with four curved arms spiralling out of a bright centre; spinning swirl on a mesh or ground.	swirl,pinwheel,spiral,arms,soft,spin	decal image
+16879949189	flip_impact_star_pops_4x4	Sixteen frames of small sharp star pops that open into spiky bursts and shrink to flecks; animated hit sparks.	impact,star,pops,spiky,animated,hit	impact star
+132411764553415	beam_unseen_red	no thumbnail	beam,unseen,missing,red,texture	beam texture
+113976364584353	beam_flame_spikes_scribbled_b	Dense row of tall scribbly white flame spikes with thin sketch lines over them, ragged top edge; burning energy beam.	beam,flame,spikes,scribble,ragged,burning	beam texture
+123323384976032	flip_flecks_tiny_faint_4x4	Sixteen frames of very small faint flecks and hairline bits, almost empty; fine ash or grit.	flecks,tiny,faint,ash,grit,sparse	debris
+92739127994935	flip_splash_blobs_to_curls_4x4	Sixteen frames of white ragged splash blobs with holes that thin into stringy curls and vanish; liquid burst streaks.	splash,blobs,ragged,curls,liquid,animated	blood/liquid
+126890051112534	flip_wisps_vertical_threads_4x4	Sixteen frames of thin vertical thread like wisps with small barbs that fray and fade; streaky line flickers.	wisps,threads,vertical,thin,animated,fray	speed lines
+10205180639	pe_speck_lumpy_corner_c	Small lumpy white blob in the top left corner of an empty image, hard edge; after fire dot or charge spec.	speck,lumpy,spark,dot,hard,charge	sparks
+10034873151	flip_dust_puffs_small_8x8	Sixty four frames of small soft dust puffs, evenly lit, that slowly change shape and thin; smooth dust and smoke.	dust,smoke,puffs,small,animated,soft	smoke
+4704486269	pe_speedlines_thin_barcode	Bundle of many thin parallel vertical lines of uneven length, longest in the middle like a diamond shaped barcode, hard and crisp; flash step speed lines.	speedlines,lines,thin,parallel,crisp,dash	speed lines
+91317851614358	flip_sparkle_frame_corners_4x4	Sixteen frames of a four point sparkle that opens into a square frame with spiky corners and fades; animated shock sparkle.	sparkle,frame,square,corners,animated,spiky	impact star
+15072761142	flip_smoke_tufts_faint_4x4	Sixteen frames of soft pale smoke tufts that sink into faint haze; dark smoke and small flames.	smoke,tufts,faint,soft,animated,haze	smoke
+107716282452847	flip_glitch_blocks_4x4_dark_b	Sixteen frames of black rectangular blocks and broken bars scattered like corrupted pixels, hard square edges; glitch flicker.	glitch,blocks,pixels,square,black,corrupt	other
+15269685466	pe_wind_ring_thin_twin_arcs_i	Two thin opposing crescent arcs with dark shading outlining an open circle; large spin wind.	wind,ring,thin,arcs,spin,large	wind swirl
+17613711860	pe_arc_top_thin_glow	Thin soft glowing arc across the top half of a circle, brightest in the middle and fading at both ends; huge wind arc.	arc,top,thin,glow,soft,wind	crescent arc
+91485173614603	pe_ring_smoky_spin_blur	Smoky ring smeared by spin blur with bright streaks on the left and soft haze inside; spinning shockwave.	ring,smoky,spin,blur,streaks,shockwave	shockwave ring
+8512404223	pe_ring_soft_two_arcs_fuzzy	Soft blurry ring that is only solid at the top and bottom, with fuzzy radial fibres and faint sides; soft broken shock ring.	ring,soft,arcs,fuzzy,broken,blurry	shockwave ring
+18465146997	pe_speedlines_band_blurred_jagged	Wide horizontal band of blurred jagged vertical streaks like a noisy waveform, bright and dense; speed line stripes.	speedlines,band,streaks,blurred,jagged,dense	speed lines
+130169879143278	pe_crescent_bottom_bold_b	Bold bright crescent along the bottom with thick middle, sharp ends and a thin trailing line; slash wind crescent.	crescent,bottom,bold,sharp,slash,wind	crescent arc
+9710916533	pe_flare_horizontal_thin_glint_b	Thin horizontal line of light with a small starry knot at the centre; flash glint.	flare,horizontal,thin,glint,line,flash	glow
+15347951850	flip_wind_chips_jagged_4x4	Sixteen frames of small solid white jagged chips and fang shapes that shrink away; sharp wind or aura flicks.	wind,chips,jagged,fang,small,animated	wind swirl
+80666333023927	pe_smoke_soft_lump_shaded	Soft smoke lump with smooth light and shadow and a slightly pointed right side, blurred edge; irregular cloud.	smoke,soft,lump,shaded,cloud,blurred	smoke
+101864038723314	flip_lightning_torn_tendrils_4x4	Sixteen frames of ragged torn shapes with thin branching tendrils, a different silhouette each frame; chunky crackling lightning.	lightning,torn,tendrils,ragged,crackle,animated	lightning
+113824402329464	flip_hit_splash_tufts_solid_4x4	Sixteen frames of solid white tufted splash shapes with pointed tips that shrink to small flicks, hard edges; cartoon hit burst.	hit,splash,tufts,solid,cartoon,animated	impact flash
+18118762332	pe_flash_starburst_sharp_long	Sharp starburst with a few very long thin spikes and many short ones around a small dark core; big impact flash.	flash,starburst,sharp,spikes,long,impact	impact flash
+18350947061	flip_ring_spiky_cartoon_2x2	Four frames of a solid white cartoon ring with spikes on both the inner and outer edge, whole in the top row and broken into pieces below; round spiky impact ring.	ring,spiky,cartoon,solid,impact,broken	shockwave ring
+16877947889	pe_ring_thin_dark_eclipse	Thin dark ring line with a faint soft glow just outside it, like an eclipse edge; dark glow circle.	ring,thin,dark,eclipse,glow,circle	shockwave ring
+130316879750562	pe_ring_radial_shards_bold	Bold ring of thick radial shards with sharp tips around an empty centre, uneven sizes; transparent blast burst, also used as a decal.	ring,shards,radial,bold,blast,burst	shockwave ring
+11845281419	flip_blast_toon_blobs_4x4	Sixteen frames of rounded toon blobs with holes like flowers that break up into crumbs; cartoon liquid blast or flat dust pop.	blast,toon,blobs,holes,liquid,animated	blood/liquid
+107290544126158	flip_lightning_wisps_thin_4x4	Sixteen frames of small thin lightning wisps with short spurs, faint in the lower rows; light electric flicker.	lightning,wisps,thin,spurs,electric,flicker	lightning
+139438232152559	pe_crescent_brush_dark_core_b	Single arched brush stroke crescent with a dark body, white core and frayed ends in the upper half of the frame; inked wind crescent.	crescent,brush,arched,dark,inked,frayed	crescent arc
+133793860760571	pe_wind_ring_thin_twin_arcs_j	Two thin opposing crescent arcs with dark shading outlining an open circle, heavier lower left; small wind ring.	wind,ring,thin,arcs,dark,open	wind swirl
+14066311352	flip_smoke_ash_tiny_8x8	Sixty four very small faint frames of ash like smoke puffs, low contrast; realistic dark smoke played large.	smoke,ash,tiny,faint,animated,realistic	smoke
+17069522501	flip_slash_crescents_grey_body_4x4	Sixteen frames of crescent slashes with a grey body and bright edge that turn and thin out; animated slash.	slash,crescent,grey,edge,animated,turn	slash arc
+108886089477305	decal_vortex_streak_arcs	Vortex of many curved streak arcs circling a small empty centre, brighter on the left and bottom; spinning swirl on a mesh.	vortex,streaks,arcs,spin,swirl,curved	decal image
+99600387348429	pe_smoke_billow_large_light	Large light billowing smoke with a swirled core and lumpy cauliflower rim; big billowing smoke.	smoke,billow,large,light,cauliflower,swirled	smoke
+17875722355	pe_ring_soft_blurry_donut	Soft blurry donut of light with no detail and a dim hollow centre; glowing halo ring.	ring,soft,blurry,donut,halo,glow	shockwave ring
+12105193694	pe_halo_rainbow_soft_colored	Soft circular rainbow halo, brightest along the bottom arc, with a clear centre; lens halo around a big flare.	halo,rainbow,soft,lens,ring,flare	glow
+108461569595357	flip_smoke_scraps_wispy_2x2	Four frames of faint wispy smoke scraps with speckled edges and gaps; thin breaking smoke.	smoke,scraps,wispy,faint,speckled,thin	smoke
+17844277603	pe_glow_soft_radial_small_core	Soft radial glow with a small bright core and a wide dim halo; general glow.	glow,soft,radial,core,halo,general	glow
+113398526623218	pe_speckle_fine_dust	Loose field of fine specks and tiny crumbs with no clear shape; energy dust or sparkle haze.	speckle,fine,dust,crumbs,scattered,sparkle	debris
+17069520876	flip_slash_crescents_dark_small_4x4	Sixteen frames of small dark crescents with a white edge in the middle rows that thin away; small animated slashes.	slash,crescent,dark,small,animated,edge	slash arc
+99672079048888	beam_bolt_zigzag_blurred	Thick zigzag bolt smeared with motion blur, bright with soft streaky edges, running corner to corner; fast lightning beam.	beam,bolt,zigzag,blurred,lightning,fast	beam texture
+74154593356933	flip_splash_droplets_thin_4x4	Sixteen frames, mostly empty, of thin tiny droplet streaks and flecks in the top rows; fine liquid spray.	splash,droplets,thin,tiny,spray,liquid	blood/liquid
+131591580008225	flip_lightning_squiggles_sparse_4x4	Sixteen frames of small thin lightning squiggles with right angle kinks, one per frame and well spaced; lingering electric crackle.	lightning,squiggles,thin,kinked,electric,linger	lightning
+15292526242	pe_star_four_point_glint_soft	Small sharp four point star with long thin vertical and horizontal rays and a soft halo; flash glint.	star,four,point,glint,rays,flash	impact star
+10196107097	flip_wind_swirl_bold_brush_4x4_b	Sixteen frames of a bold white brush swirl ring with a hollow middle that thins into arcs and scattered ticks; wind shock swirl.	wind,swirl,bold,brush,animated,shock	wind swirl
+138949781338061	flip_wind_swirl_dark_faint_4x4	Sixteen frames with a dark sketchy swirl ring in the first row that breaks up quickly, the rest nearly empty; quick dark wind swirl.	wind,swirl,dark,faint,animated,quick	wind swirl
+95444149177305	flip_ring_spiky_faint_rows_4x4	Sixteen faint frames of a small spiky ring that widens and fades over the first two rows; light shock pop.	ring,spiky,faint,animated,pop,light	shockwave ring
+115277291970389	pe_ring_wispy_four_curls	Soft ring of four blurry wisps that curl into each other like a loose knot, hollow centre; gentle wind shock.	ring,wispy,curls,soft,blurry,gentle	shockwave ring
+89721091901462	flip_slash_drawn_brush_fans_4x4	Sixteen frames of hand drawn slash strokes, solid chips first and then fanned bristle strokes that thin out; drawn slash.	slash,drawn,brush,bristle,fan,animated	slash arc
+89987616093488	flip_wind_swirl_grey_brush_4x4	Sixteen frames of a grey brush swirl ring with a hollow middle that thins and breaks into ticks; swirling shockwave.	wind,swirl,grey,brush,animated,ring	wind swirl
+109440284900004	flip_wind_swirl_white_brush_4x4	Sixteen frames of a bright white brush swirl ring that opens, thins into arcs and scatters; travelling wind swirl.	wind,swirl,white,brush,animated,travel	wind swirl
+14522579307	pe_ring_soft_blurry_large_thin	Large soft blurry ring with a thin even band and empty centre, no detail; smooth wide shockwave.	ring,soft,blurry,large,thin,smooth	shockwave ring
+13348146849	pe_ring_soft_blurry_donut_thick	Thick soft blurry donut of light, bright band and dim hollow centre; glow ring, also used as a decal.	ring,donut,thick,soft,blurry,glow	shockwave ring
+12848554034	flip_lightning_ring_boxy_4x4	Sixteen frames of thin lightning lines bent into a rough boxy loop that opens and breaks apart; lightning ring.	lightning,ring,boxy,thin,loop,animated	lightning
+124027613616091	flip_lightning_faint_threads_4x4	Sixteen nearly empty frames with a few very faint hair thin threads; subtle electric flicker played very large.	lightning,faint,threads,thin,subtle,electric	lightning
+98810796648814	pe_ring_hairline_bright_bottom	Hairline circle with a slightly brighter lower right edge and a faint haze inside; thin spin detail ring.	ring,hairline,thin,bright,spin,detail	shockwave ring
+11455217219	pe_ring_soft_blurry_medium	Medium soft blurry ring with an even band and empty centre; smooth shockwave.	ring,soft,blurry,medium,smooth,even	shockwave ring
+109202189790588	pe_smoke_dense_shaded_cloud	Dense smoke cloud with strong light and shadow, smooth lumps and a blurred edge; dark back smoke.	smoke,dense,shaded,cloud,back,smooth	smoke
+79034116104407	flip_smoke_white_puffs_short_4x4	Sixteen frames with bright white lumpy puffs in the first row that shred to wisps and vanish; short smoke pop.	smoke,white,puffs,short,animated,pop	smoke
+16756014301	decal_gradient_vignette_white_corners	White square that fades to fully clear in a round soft hole in the middle, an inverted vignette; gradient mask.	gradient,vignette,mask,white,soft,round	noise/gradient
+119303887930651	pe_wind_ring_thin_twin_arcs_k	Two thin opposing crescent arcs with dark shading outlining an open circle, drawn as a single image although it is played as a 4x4 flipbook; wind ring.	wind,ring,thin,arcs,dark,open	wind swirl
+16892268625	pe_impact_needles_dark_white	Burst of sharp thin needles and shards in black and white flying out from the centre, long ones to the lower right; hard impact burst.	impact,needles,shards,sharp,burst,contrast	impact star
+16278603934	flip_burst_stars_spiky_4x4	Sixteen frames of small puffy stars that grow into spiky stars and then break into flecks; animated burst.	burst,stars,spiky,animated,grow,flecks	impact star
+78812417752389	flip_smoke_cartoon_puffs_streaks_custom	Many small frames of grey cartoon smoke puffs that swell and then stretch into streaky wisps, custom grid; stylised smoke that blows away.	smoke,cartoon,puffs,streaks,animated,stylised	smoke
+129168684324286	pe_ring_radial_shards_big_blurred	Big burst of thick white radial shards with blurred tips around an empty centre; heavy impact burst.	ring,shards,radial,big,blurred,impact	shockwave ring
+140424072665073	pe_smoke_puff_fluffy_pale	Pale fluffy smoke puff with a swirled core and soft lumpy rim; light smoke.	smoke,puff,fluffy,pale,swirled,light	smoke
+10365553480	pe_ring_glint_spikes_black_bg	Glowing ring on solid black with sharp bright spikes pointing inward and outward from the rim and small glints; additive hollow circular impact.	ring,glints,spikes,additive,hollow,impact	shockwave ring
+83840274526878	pe_ring_wispy_three_wisps	Soft broken ring of three blurry wisps with gaps, hollow centre; faint wave or wind.	ring,wispy,broken,soft,blurry,wave	shockwave ring
+14316341188	pe_dot_faint_tiny	Almost empty image with one very faint tiny dot near the upper left; subtle spec.	dot,faint,tiny,spec,subtle,speck	sparks
+15878619597	pe_glow_soft_radial_bright	Soft radial glow with a bright core and smooth wide halo; glare glow.	glow,soft,radial,bright,halo,glare	glow
+17771408658	pe_ring_smoky_swirl_wisps_h	Blurry smoky ring of soft wisps with bright curls on the left and bottom, hollow centre; big wind wave.	ring,smoky,swirl,wisps,soft,wave	shockwave ring
+98123739622251	flip_lightning_vertical_squiggles_4x4	Sixteen frames of short vertical lightning squiggles arranged in two columns; small upright electric arcs.	lightning,vertical,squiggles,short,electric,arcs	lightning
+18280512172	decal_ring_streak_arcs_thin	Circle of thin sweeping streak arcs, strongest at the top and right, with a clear centre; speed swirl on a mesh.	ring,streaks,arcs,thin,swirl,speed	decal image
+97793708029625	flip_feather_blades_4x4_dark	Sixteen frames of small black curved feather or blade shapes with white highlights, tumbling at different angles; dark flying feathers or shards.	feathers,blades,black,curved,tumble,shards	debris
+131811029570995	pe_ring_dark_smoky_streaks	Dark smoky ring with brighter streak arcs along the lower left, blurry and dim; dark energy ring.	ring,dark,smoky,streaks,blurry,dim	shockwave ring
+76182805072112	pe_bar_small_rounded_corner	Small white rounded vertical bar in the top left corner of an empty image; short spec streak.	bar,small,rounded,spec,streak,white	sparks
+13261053113	flip_fire_blobs_dark_smoke_4x4	Sixteen frames of white hot three lobed blobs fringed with black smoke that cool into dark sooty crumbs; fireball burning out.	fire,explosion,blobs,smoke,soot,animated	fire
+16026345008	flip_wind_ring_to_crescent_4x4	Sixteen frames of a thick ring with a gap that turns into a crescent and then small flecks; quick wind ring.	wind,ring,crescent,thick,animated,quick	wind swirl
+85647077653207	beam_liquid_web_thick_c	Thick white branching liquid shapes with pointed drips and rounded gaps, hard edges; smoke drag beam.	beam,liquid,web,drips,thick,branching	beam texture
+130675085265285	beam_flame_crown_solid	Solid white crown of tall jagged flame spikes leaning outward, hard edges; burning beam base.	beam,flame,crown,jagged,solid,burning	beam texture
+115333221294793	pe_aura_four_hooked_thorns	Four separate solid white hooked thorns placed around an empty centre, each with a curled tip; charge hold flash.	aura,thorns,hooked,four,charge,solid	aura
+17849514750	flip_glass_shards_cyan_8x8_colored	Sixty four frames of small cyan glass shards tumbling, bright and translucent; shattering ice or glass.	glass,shards,cyan,ice,tumbling,shatter	debris
+6763679282	pe_streak_single_thin_sliver_b	Single thin vertical sliver with tapered ends, hard and bright; stripe streak.	streak,sliver,thin,vertical,stripe,sharp	speed lines
+13712004045	pe_glow_big_soft_wide_core	Big soft glow with a wide bright core and feathered edge; warm background glow.	glow,big,soft,wide,core,feathered	glow
+75145936198301	beam_ink_plume_marbled	Tall turbulent plume marbled in black ink and white smoke with ragged curling edges; inky smoke beam.	beam,ink,plume,marbled,turbulent,smoke	beam texture
+16467645316	flip_impact_stars_solid_to_rings_4x4	Sixteen frames of solid white jagged stars that hollow into spiky rings and fade; cartoon impact burst.	impact,stars,solid,spiky,rings,cartoon	impact star
+87647898976812	pe_smoke_puff_fluffy_dense	Dense fluffy smoke puff with a swirled core and cauliflower rim, mid grey; large rolling smoke.	smoke,puff,fluffy,dense,swirled,rolling	smoke
+5076152048	pe_glow_dot_soft_small	Small soft glow dot with a bright core and wide dim halo; used tiny as a spark.	glow,dot,soft,small,spark,halo	sparks
+12396156913	pe_dot_bright_haloed	Small bright dot with a tight glow, placed low and right in the frame; spec ball.	dot,bright,halo,spec,small,ball	sparks
+74966623400152	flip_fire_tongues_solid_4x4	Sixteen frames of solid white flame tongues with forked tips that shrink to thin licks, hard edges; stylised fireball flame.	fire,flame,tongues,solid,stylised,animated	fire
+12865605173	flip_fire_wisps_pale_4x4	Sixteen frames of pale soft flame wisps with pointed tips that fade to faint smoke; gentle fireball flame.	fire,flame,wisps,pale,soft,animated	fire
+140554910231840	flip_fire_blobs_solid_4x4	Sixteen frames of solid white ragged blobs that shrink into small chips and dots, hard edges; chunky stylised fireball.	fire,blobs,solid,ragged,stylised,animated	fire
+11844017484	flip_fire_scraps_solid_4x4	Sixteen frames of solid white flame scraps that curl, thin into S shaped licks and vanish, hard edges; stylised flame flick.	fire,scraps,solid,licks,stylised,animated	fire
+125392484648382	flip_slash_crescents_chromatic_4x4_colored	Sixteen frames of crescent slashes with an orange and blue chromatic fringe along a white edge, turning and thinning; main coloured slash.	slash,crescent,chromatic,fringe,animated,edge	slash arc
+14121731676	flip_slash_flicks_dark_thin_4x4	Sixteen frames, mostly empty, of small thin dark slash flicks in the second row that fade fast; slash impact remains.	slash,flicks,dark,thin,small,animated	slash arc
+14251744066	decal_swoosh_soft_multi_arcs	Several soft concentric arcs sweeping down the left side like a blurred quarter circle swoosh; main swing smear on a mesh.	swoosh,arcs,soft,concentric,smear,swing	decal image
+14251973169	decal_arc_bottom_thin_glow	Thin bright arc cupping the bottom of the frame with soft glow and fading upward ends; accent line for a swing smear.	arc,bottom,thin,glow,accent,swing	decal image
+77084003646182	pe_ring_big_soft_inward_rays	Large soft ring with many fine rays pointing inward from a blurry rim, hazy and wide; big wind shockwave.	ring,large,soft,rays,inward,hazy	shockwave ring
+129240015273477	pe_smoke_puff_fluffy_bright	Bright fluffy smoke puff with a swirled core and soft lumpy rim; back smoke.	smoke,puff,fluffy,bright,swirled,back	smoke
+15797026410	decal_scribble_faint_corner	Faint thin white sketch scribbles clustered in the lower left corner, the rest empty; scratch detail on a surface.	scribble,sketch,faint,thin,scratch,corner	decal image
+86416426159474	pe_ink_blob_grey_white_bg	Flat grey paint blob with a ragged leaf like outline on a solid white background; ink splat that needs the white keyed out.	ink,blob,grey,splat,ragged,paint	blood/liquid
+86702035192688	trail_ink_ribbons_twin_dark	Two vertical wavy ribbons of black ink with thin white highlights and frayed edges; dark ink trail.	trail,ink,ribbons,wavy,dark,twin	trail texture
+135648138924396	trail_ink_plume_marbled_dark	Tall turbulent plume of black ink splatter with a white marbled core and ragged spray edges; heavy ink trail.	trail,ink,plume,marbled,dark,splatter	trail texture
+4231233461	pe_smoke_tendrils_delicate	Delicate thin smoke tendrils curling and looping like incense smoke, fine lines; mist or squirt wisp.	smoke,tendrils,thin,delicate,curl,mist	smoke
+140717343980870	pe_ring_thin_inward_fringe_e	Thin bright ring lined with short fine inward hairs and a clean hollow centre; very large circle shockwave.	ring,thin,fringe,inward,crisp,large	shockwave ring
+15834519803	beam_crack_sliver_black_outlined_dark	Tall thin jagged black sliver with a white outline, like a crack or tear; dark energy beam core.	beam,crack,sliver,black,outlined,jagged	beam texture
+14897910514	pe_wind_ring_sparse_thin_streaks	Sparse circle of thin faint arc streaks with a few brighter strokes at the upper left and right; light wind.	wind,ring,sparse,thin,streaks,light	wind swirl
+17110279814	pe_ring_arc_wisps_ghost	Barely visible soft arc wisps tracing part of a circle; ghost outer ring.	ring,arcs,ghost,faint,soft,outer	shockwave ring
+16028033353	flip_impact_pop_dot_to_ring_4x4	Sixteen small frames that go from a dot to a four point star to a spiky ring and then faint broken circles; quick shock flip.	impact,pop,star,ring,animated,quick	shockwave ring
+93033686703960	flip_specks_leaf_dark_4x4	Sixteen frames of small dark specks and leaf like flecks scattered loosely; air debris.	specks,flecks,dark,scattered,air,small	debris
+17085222506	flip_crescent_slivers_thin_4x4	Sixteen frames of thin pale crescent slivers in the first two rows that fade to nothing; light crescent wind.	crescent,slivers,thin,pale,animated,wind	crescent arc
+9556807995	pe_ring_streak_shards_sparse_sharp_b	Sparse sharp streak shards flung outward around a large empty centre, strongest at the top; thin wave burst.	ring,streaks,shards,sparse,sharp,wave	shockwave ring
+11644211384	pe_flash_radial_blur_soft	Soft blurred burst of radial streaks around a dim centre, no hard edges; soft flare flash.	flash,radial,blur,soft,burst,flare	impact flash
+8030760338	pe_orb_dot_glowing	Small solid bright dot with a soft glow around it; orb.	orb,dot,glow,small,bright,soft	glow
+132618291249051	decal_ring_glow_flare_rays	Glowing ring with soft flare rays leaking outward and a few bright spokes, hollow centre; energy ring on a surface.	ring,glow,flare,rays,hollow,energy	decal image
+85826647132789	beam_tear_white_hot_black_edges	Vertical ragged tear with a white hot centre and torn black flame like edges; slash rift beam.	beam,tear,rift,ragged,black,white	beam texture
+84011486103950	flip_pixel_specks_tiny_4x4	Sixteen frames of tiny pixel like speck clusters that thin out; small extra bits.	pixels,specks,tiny,clusters,bits,animated	debris
+89499126269426	pe_glow_big_soft_bright	Big soft bright glow with a wide white core and feathered edge; glow behind a shockwave.	glow,big,soft,bright,core,feathered	glow
+128859179370323	pe_burst_blur_sparse_shards_b	Blurry sparse burst of soft radial shards around an empty centre, brighter to the right; shock streak burst.	burst,blur,shards,radial,sparse,shock	shockwave ring
+17410548229	flip_fire_licks_small_vertical_4x4	Sixteen frames of small upright white flame licks, one per frame, that flicker and shrink; after fire embers.	fire,licks,small,vertical,flicker,embers	fire
+13805841956	flip_slash_crescents_dark_edge_4x4_b	Sixteen frames of crescent slashes with a dark body and white edge that rotate and thin away; main animated slash.	slash,crescent,dark,edge,animated,rotate	slash arc
+15803527444	pe_ring_thin_inward_fringe_uneven	Thin bright ring with uneven inward hairs, longer at the bottom, hollow centre; crisp shock ring.	ring,thin,fringe,inward,uneven,crisp	shockwave ring
+15601489180	pe_glow_soft_radial_plain	Soft radial glow with a compact bright core and smooth halo; plain glow.	glow,soft,radial,plain,core,halo	glow
+7216847656	pe_arc_soft_layered_upper_right	Soft blurry layered arc in the upper right corner, several faint bands inside each other; moving shock arc.	arc,soft,layered,blurry,corner,shock	crescent arc
+1084996536	pe_arc_top_thin_black_bg	Thin white arc at the top of a solid black image with tapered ends; additive crescent.	arc,top,thin,additive,crescent,white	crescent arc
+78765314552810	pe_smoke_explosion_dark_mottled	Darker mottled explosion smoke with crisp pale lumps and ragged edges; thick dirty smoke.	smoke,explosion,dark,mottled,ragged,dirty	smoke
+140624716594147	pe_smoke_mottled_faint_dark	Faint mottled smoke with fine grain and a ragged outline, low contrast; thin dark smoke.	smoke,mottled,faint,grain,dark,thin	smoke
+17062451932	pe_star_four_point_bold	Bold four point star with long thin rays, a fat bright core and soft glow; star flare.	star,four,point,bold,rays,flare	impact star
+102162913631048	pe_wind_ring_thin_twin_arcs_l	Two thin opposing crescent arcs with dark shading outlining an open circle; large wind ring.	wind,ring,thin,arcs,crescent,dark	wind swirl
+110119932167752	pe_ring_clean_inner_glow	Clean bright ring with a smooth soft glow fading inward from the rim, empty middle; smooth shockwave.	ring,clean,glow,smooth,rim,shockwave	shockwave ring
+106601009593513	flip_slash_crescents_chromatic_4x4_colored_b	Sixteen frames of crescent slashes with a blue and orange chromatic fringe along a white edge, thinning out; coloured slash.	slash,crescent,chromatic,fringe,animated,colour	slash arc
+126415992922420	pe_burst_blur_faint_shards	Faint blurry burst of thin radial shards around an empty centre; subtle shock burst.	burst,blur,faint,shards,radial,subtle	shockwave ring
+72835570049188	flip_sparkle_clouds_faint_2x2	Four frames of faint speckled sparkle clouds with small bright grains; glittery shock dust.	sparkle,speckle,faint,grains,glitter,dust	sparks
+16349972603	flip_specks_sparse_tiny_2x2	Four frames of very sparse tiny specks; small glittering specs.	specks,tiny,sparse,glitter,specs,small	sparks
+74764595506045	pe_ring_soft_radial_fibres_huge	Bold soft ring with radial fibres, bright rim and hot spots, hollow centre; huge dark impact wave.	ring,shockwave,bold,radial,fibres,huge	shockwave ring
+103672747859271	pe_smoke_mottled_faint_large	Faint large mottled smoke with fine grain and no strong highlights; wide thin smoke.	smoke,mottled,faint,large,grain,thin	smoke
+86412025622401	pe_wind_ring_ink_bold_outlined	Heavy brush ring in white with a thick black ink outline, broken into three thick strokes; bold inked wind ring.	wind,ring,ink,bold,outlined,brush	wind swirl
+80216495702435	pe_ring_thin_inward_fringe_f	Thin bright ring lined with fine inward hairs, hollow centre, facing the camera; crisp shockwave.	ring,thin,fringe,inward,crisp,hairs	shockwave ring
+139301047238085	flip_ring_outlines_tiny_faint_4x4	Sixteen frames with tiny faint dots and wobbly ring outlines in the first row and almost nothing after; quick small wave pop.	ring,outline,tiny,faint,animated,pop	shockwave ring
+101256209538318	pe_ring_smoke_wisps_ghost	Very faint soft smoke wisps loosely tracing a ring with a hazy centre; ghost wave.	ring,smoke,wisps,ghost,faint,hazy	shockwave ring
+99893018273288	pe_ring_smoky_swirl_defined	Smoky swirl ring with a clearer bright band, curled streaks on the left and soft haze around it; defined soft shock.	ring,smoky,swirl,defined,soft,shock	shockwave ring
+108683847219084	flip_droplets_tiny_sparse_2x2	Four nearly empty frames with a few tiny droplets near the top; fine blood spatter.	droplets,tiny,sparse,blood,spatter,fine	blood/liquid
+18457400581	flip_impact_stars_needle_2x2	Four frames of sharp jagged star shards with long thin needles shooting out, hard white edges; air impact spikes.	impact,star,needles,jagged,sharp,spikes	impact star
+12780347743	flip_flame_chips_ragged_4x4	Sixteen frames of small solid white ragged chips and flame scraps that break into dots; flame stripes or hot shards.	flame,chips,ragged,solid,shards,animated	fire
+110685543677898	pe_arc_top_thin_half_circle	Thin clean arc covering the top half of a circle with faint ends, the rest empty; lingering slash arc.	arc,top,thin,half,clean,linger	crescent arc
+123377072448937	pe_wind_brush_fans_tan_colored	Two dry brush fan strokes at the upper left and lower right in tan and brown with bristle streaks, open centre; painted dusty wind.	wind,brush,fans,tan,bristle,painted	wind swirl
+116550191623840	pe_ring_blur_ghost	Extremely faint blurry wisps around a circle, nearly invisible; blurred shock hint.	ring,blur,ghost,faint,wisps,subtle	shockwave ring
+130395220843022	pe_starburst_thin_rays_glint	Small starburst of many thin rays of mixed length around a tiny bright core; sharp glint.	starburst,rays,thin,glint,sharp,small	impact star
+96753220091910	pe_star_four_point_chromatic_colored	Bright four point star with long rays, rainbow fringes along the edges and a soft blue halo; main impact glint.	star,four,point,chromatic,rainbow,glint	impact star
+124752080511673	pe_smoke_mottled_ragged	Mottled smoke with crisp pale lumps, dark gaps and a ragged outline; gritty smoke.	smoke,mottled,ragged,crisp,gritty,dark	smoke
+83415822432501	pe_crescent_bright_jagged_tail	Bright crescent along the lower left with a jagged torn tail and a thin line completing the circle; fast crescent.	crescent,bright,jagged,tail,fast,circle	crescent arc
+86416894761655	pe_burst_needles_sparse_thin	Small sparse burst of thin needles and slivers around a centre, uneven and wiry; sharp flame or wave burst played large.	burst,needles,thin,sparse,wiry,sharp	impact star
+12406709969	flip_explosion_puff_black_bg_8x8	Sixty four frames on black of a white explosion puff that swells, breaks into chunks and scatters into specks; additive animated fire burst.	explosion,fire,puff,animated,additive,chunks	fire
+16879806460	pe_speck_tiny_corner	Very small white blob in the top left corner of an empty image; small spec.	speck,tiny,corner,spec,white,dot	sparks
+127186152406798	pe_dot_faint_centre	One faint tiny dot near the centre of an empty image; forward spark played large.	dot,faint,tiny,spark,centre,subtle	sparks
+133894362733937	pe_smoke_explosion_dense_crisp	Dense explosion smoke with crisp bright lumps, dark cracks and a ragged outline; heavy blast smoke.	smoke,explosion,dense,crisp,ragged,blast	smoke
+9841260857	pe_flame_plume_soft_blurry	Soft blurry plume of rising flame wisps, brighter at the base and fading upward; soft fire glow, also used as a decal.	flame,plume,soft,blurry,rising,fire	fire
+17657522953	flip_speedlines_dashes_horizontal_4x4	Sixteen frames of stacked short horizontal dashes like scan lines that thin out in later frames; flickering speed lines.	speedlines,dashes,horizontal,scanlines,animated,flicker	speed lines
+10278362571	pe_wind_crescent_streaked_right	Streaky crescent on the right side with fine brushed lines and a thin line closing the circle; wind swirl.	wind,crescent,streaked,brushed,swirl,thin	wind swirl
+9372531580	pe_bubble_thin_bright_rim	Clean thin circle with a bright crisp rim and almost no fill; energy circle.	bubble,circle,thin,bright,rim,energy	shockwave ring
+15343221274	flip_impact_chips_jagged_4x4	Sixteen frames of solid white jagged chips and bent shards in the first two rows that flicker out; flickering impact.	impact,chips,jagged,solid,flicker,animated	impact star
+118174545279505	flip_wisps_torn_grey_4x4	Sixteen frames of small torn grey wisps with pointed tips, a few per frame, fading; streaky smoke flicks.	wisps,torn,grey,small,animated,flicks	smoke
+74682825679124	pe_ring_blur_shards_sparse	Blurry sparse ring of soft radial shards around an empty centre, brighter on the right; charge hold burst.	ring,blur,shards,sparse,radial,charge	shockwave ring
+134451276344348	pe_ring_smoky_swirl_wisps_i	Blurry smoky ring of soft wisps with a bright curl along the bottom, hollow centre; dark wind ring.	ring,smoky,swirl,wisps,soft,dark	shockwave ring
+17576286921	flip_impact_speckle_star_rings_4x4	Sixteen frames, mostly empty, with speckle bursts and two spiky star rings in the top row; short impact pop.	impact,speckle,star,rings,animated,pop	impact star
+17093828340	pe_speedlines_jagged_peaks_soft	Wide band of jagged peaks like a mountain ridge with soft grey fill and blurred tips; static impact streaks.	speedlines,peaks,jagged,soft,band,streaks	speed lines
+14915920641	pe_wind_ring_thin_twin_arcs_m	Two thin opposing crescent arcs with dark shading outlining an open circle; crescent wind ring.	wind,ring,thin,arcs,crescent,open	wind swirl
+17582247573	flip_spark_blobs_black_bg_2x2	Four frames on black of soft white blobs of different sizes, one large and three small; additive curve sparks.	sparks,blobs,soft,additive,dots,small	sparks
+16192772255	flip_flame_chips_solid_4x4	Sixteen frames of solid white ragged flame chips that shrink into small licks, hard edges; after fire shards.	flame,chips,solid,ragged,animated,shards	fire
+82491966155708	beam_flame_tongues_tall_wavy	Tall wavy white flame tongues that weave over each other with soft grey inner shading; fire beam.	beam,flame,tongues,wavy,tall,fire	beam texture
+13911378268	pe_streaks_vertical_soft_cluster	Cluster of soft blurred vertical streaks of uneven length; streak flicker.	streaks,vertical,soft,blurred,cluster,flicker	speed lines
+75697811762087	beam_ink_flame_mound_dark	Mound of bristly flame licks drawn in black ink with white highlights, pointed top; inked dark flame beam.	beam,ink,flame,mound,dark,bristly	beam texture
+104038402269768	beam_ink_blob_white_fringe_dark	Black blob wrapped in a wavy white flame like fringe with thin stray lines; inked dark energy beam.	beam,ink,blob,black,fringe,flame	beam texture
+15733361026	pe_sphere_shaded_grey_colored	Grey shaded ball with a soft highlight at the top, like a rendered sphere; blood drop.	sphere,ball,shaded,drop,blood,grey	blood/liquid
+13388193136	pe_dust_puff_fluffy_swirl	Fluffy dust puff with a swirled core and lumpy rim, mid grey; ground dust.	dust,puff,fluffy,swirl,ground,grey	ground dust
+117494970359197	beam_helix_twisted_ribbons	Several translucent grey ribbons twisting round each other like a braided helix; twisting energy beam detail.	beam,helix,twisted,ribbons,braid,translucent	beam texture
+112694300264541	flip_spike_slivers_thin_4x4	Sixteen frames, mostly empty, of small thin spike slivers in the top row that fade; spark spikes.	spikes,slivers,thin,small,sparks,animated	sparks
+18542137316	flip_crescents_bright_few_4x4	Sixteen frames, mostly empty, with a few bright crescents in the second row that thin and vanish; wind crescent flick.	crescent,bright,few,animated,flick,wind	crescent arc
+122619665539388	pe_splat_chip_ragged_small	Small solid white ragged splat with a few flying specks on the right side of the frame; torn chip.	splat,chip,ragged,small,specks,torn	debris
+1274378728	beam_chevron_soft_gradient	Soft glowing chevron, an upside down V band that is bright along its spine and fades on both sides; pulse beam.	beam,chevron,soft,gradient,pulse,band	beam texture
+128459376848699	flip_thorn_slivers_vertical_2x2	Four frames of solid white jagged vertical thorn slivers with barbs, hard edges; sharp line shards.	thorns,slivers,vertical,jagged,sharp,lines	speed lines
+16001877312	beam_zigzag_soft_thick	Thick soft white zigzag with blurred edges and darker gaps, like out of focus lightning; glowing zigzag beam.	beam,zigzag,soft,thick,lightning,blurred	beam texture
+16001866725	beam_bolt_zigzag_blurred_b	Zigzag bolt smeared with motion blur and soft streaky edges, running corner to corner; fast lightning beam.	beam,bolt,zigzag,blurred,lightning,streaky	beam texture
+14364671068	beam_fan_burst_soft_bottom	Soft blurry fan of rays spreading upward from the bottom centre; support glow beam.	beam,fan,rays,soft,blurry,glow	beam texture
+12281772313	beam_waveform_jagged_blurred	Horizontal band of jagged blurred spikes like a noisy waveform, bright and dense; line energy beam.	beam,waveform,jagged,blurred,spikes,dense	beam texture
+14744893403	beam_flame_leaf_solid	Solid white flame shaped like a pointed leaf with paler grey side lobes, hard edges; cartoon flame glow beam.	beam,flame,leaf,solid,cartoon,pointed	beam texture
+75499158209761	flip_arc_cups_soft_fading_4x4	Sixteen frames of soft glowing U shaped half rings in the first row that thin and fade to nothing; half wave flick.	arc,half,ring,soft,animated,fade	crescent arc
+12398274584	flip_ring_dotted_sparkle_black_bg_4x4	Sixteen frames on black of a ring made of small sparkling dots that dims and scatters; additive shimmer ring.	ring,dotted,sparkle,shimmer,additive,animated	shockwave ring
+13894730107	pe_aura_arrow_wedge_spiky	Soft arrow shaped wedge pointing left, built from layered jagged spikes with a bright spine and a blurred tail; spiky aura streak.	aura,arrow,wedge,spiky,jagged,streak	aura
+106946065236083	pe_star_four_point_fat_bokeh	Fat four point star with concave sides, long thin tips and soft round bokeh blobs around the core; sparkle star.	star,four,point,fat,bokeh,sparkle	impact star
+109939570909864	flip_roar_scraps_jagged_4x4	Sixteen frames of small white jagged scraps and streaky shreds in the first two rows; roar lines.	scraps,jagged,streaks,shreds,animated,roar	speed lines
+16009847884	pe_star_cross_thin_plain	Thin plain four point cross star with long vertical and horizontal rays and a tiny core; simple glint.	star,cross,thin,plain,glint,rays	impact star
+15021706755	pe_wind_ring_brush_thick_strokes	Nearly closed circle of thick tapered brush strokes with small breaks and stray flicks outside; crescent wind ring.	wind,ring,brush,thick,tapered,strokes	wind swirl
+11037528577	pe_flash_radial_rays_thick_black_bg	Burst of thick soft rays radiating from a dark centre on solid black; additive main impact flash.	flash,rays,radial,thick,additive,impact	impact flash
+10598374841	pe_star_four_point_small_glint	Small sharp four point star with a bright core and thin rays; quick hit flare.	star,four,point,small,glint,hit	impact star
+7016382152	pe_diamond_needle_thin_tall	Solid white very thin tall diamond with needle points, hard edges; front shard or streak.	diamond,needle,thin,tall,solid,shard	speed lines
+16878181512	pe_dot_solid_small_centre	Small solid white dot near the centre with a faint soft edge; spec.	dot,solid,small,centre,spec,white	sparks
+10672228547	pe_glow_soft_wide_even	Wide soft glow with a gentle bright middle and no sharp core; soft spec glow.	glow,soft,wide,even,gentle,spec	glow
+138889574626806	pe_wind_arcs_partial_spiral	A few thin faint arcs, one bright stroke at the upper right and a small spiral near the centre; light swirl.	wind,arcs,thin,spiral,faint,light	wind swirl
+13464599286	flip_smoke_curls_hooked_4x4	Sixteen frames of soft white smoke curls with hooked tips, each a slightly different swirl; curling smoke.	smoke,curls,hooked,soft,animated,swirl	smoke
+11503727043	pe_glow_faint_soft_plain	Faint soft glow with low contrast and wide falloff; subtle coloured glow.	glow,faint,soft,plain,subtle,wide	glow
+16777577977	flip_wind_ring_lumpy_outline_2x2_b	Four frames of a thin wobbly ring outline with small bumps and spikes, sharp in the top row and faded below; wavering wind shock.	wind,ring,lumpy,wobbly,outline,animated	wind swirl
+15574235597	flip_ring_outlines_tiny_faint_4x4_b	Sixteen frames with tiny faint ring outlines in the first row and almost nothing after; small wind ring pop.	ring,outline,tiny,faint,animated,wind	shockwave ring
+74525657508213	pe_rock_single_crumpled_colored_b	Single elongated grey rock with crumpled creased faces, tilted, drawn as one image although it is played as a 2x2 flipbook; small stone.	rock,single,crumpled,grey,stone,small	debris
+16892233716	pe_burst_blur_cross_streaks_b	Blurry burst of soft radial streaks grouped into a rough X around a dark centre; fast shock blur.	burst,blur,streaks,cross,radial,fast	shockwave ring
+16177865281	flip_dust_cartoon_puffs_4x4	Sixteen frames of solid white cartoon puffs that crack and crumble into bits by the third row; stylised dust pop.	dust,cartoon,puffs,crumble,animated,stylised	ground dust
+99376117551803	decal_streak_wedge_horizontal_blur	Horizontal jagged wedge of motion blurred streaks pointing left with a long thin tail; speed streak on a mesh.	streak,wedge,horizontal,blur,speed,jagged	decal image
+104218984555791	pe_wind_ring_brush_sparse_arcs_c	Sparse circle of a few sharp brush strokes with gaps, heavier on the lower left and right; very large stylised wind.	wind,ring,brush,sparse,sharp,large	wind swirl
+116210118270349	pe_wind_ring_thin_streak_arcs	Circle of thin faint streak arcs with brighter strokes at the upper left and lower right; small wind wave.	wind,ring,thin,streaks,arcs,faint	wind swirl
+117869062503783	pe_rock_cartoon_beige_colored	Cartoon boulder in beige and tan with flat shading and darker facets, hard outline; stylised rock chunk.	rock,cartoon,beige,boulder,stylised,chunk	debris
+15288826534	pe_orbs_scattered_soft_b	Five or six small soft glowing dots scattered across the frame; floating specs.	orbs,dots,scattered,soft,specs,float	sparks
+134250707463922	flip_wind_ring_lumpy_outline_2x2_c	Four frames of a thin wobbly ring outline with bumps and small spikes that fades in the lower row; wavering shockwave.	wind,ring,lumpy,wobbly,outline,fade	wind swirl
+17121172366	beam_lightning_streak_cream_colored	Single jagged lightning streak in cream yellow with an orange edge, running diagonally with a thick kinked head; coloured bolt beam.	beam,lightning,streak,yellow,jagged,bolt	beam texture
+104671022258114	decal_glitch_blocks_purple_colored	Dense pattern of dark purple and black rectangular glitch blocks on a grey ground; corrupted surface texture.	glitch,blocks,purple,pattern,corrupt,digital	decal image
+18717051505	flip_ring_outlines_thin_faint_4x4	Sixteen faint frames of thin ring outlines that widen and fade over the first two rows; soft wave played very large.	ring,outline,thin,faint,animated,wave	shockwave ring
+127670412975280	pe_wind_ring_thin_glossy_streaks	Thin ring with glossy bright streak segments at the lower left and right and fainter line elsewhere; small wind ring.	wind,ring,thin,glossy,streaks,small	wind swirl
+74174863626781	pe_wind_arcs_sparse_thin	Sparse thin arcs, one bright stroke at the upper right and a few faint lines, mostly empty; swirl accents.	wind,arcs,sparse,thin,swirl,accent	wind swirl
+15446757636	pe_star_four_point_glint_soft_b	Sharp four point star with long thin rays and a soft glowing core; big flash glint.	star,four,point,glint,rays,flash	impact star
+81348561347595	pe_wind_ring_thin_twin_arcs_n	Two thin opposing crescent arcs with dark shading forming an off centre open circle; dark wind ring.	wind,ring,thin,arcs,dark,offset	wind swirl
+122550818235400	pe_rays_fan_upward_black_bg	Fan of soft rays shooting upward from the bottom centre on solid black, longest in the middle; additive ground impact rays.	rays,fan,upward,additive,impact,ground	impact flash
+108187380266607	flip_splatter_blots_spray_2x2	Four frames of white splatter blots with fine spray specks around them, ragged edges; blood splat.	splatter,blots,spray,ragged,blood,specks	blood/liquid
+114528796951522	flip_splatter_flecks_faint_4x4	Sixteen frames, mostly faint, of small splatter flecks and thin smears in the top row; light blood spray.	splatter,flecks,faint,small,blood,spray	blood/liquid
+18560112342	decal_starburst_glint_soft	Soft starburst glint with several long thin rays and a bright core; flare on a surface.	starburst,glint,rays,soft,flare,core	decal image
+118544890847568	beam_spot_dark_red_rimmed_colored	Small dark red oval spot with a thin pale rim in the middle of an empty image; odd dark core beam.	beam,spot,dark,red,oval,rim	beam texture
+116686317011720	flip_smoke_dark_puffs_small_4x4	Sixteen frames of small dark grey smoke puffs with soft lumps that slowly thin; dark smoke.	smoke,dark,puffs,small,animated,soft	smoke
+73708280456601	pe_ring_soft_arc_segments_b	Ring made of soft bright arc segments at the top, bottom and sides with radial fuzz and hazy gaps; large soft shock ring.	ring,soft,arcs,segments,fuzzy,large	shockwave ring
+108484710586973	pe_ring_petal_smoke_lobes	Ring whose rim is made of soft petal like smoke lobes with a hazy fill inside, like a flower; billowy shock ring.	ring,petals,smoke,lobes,billowy,soft	shockwave ring
+101114862189447	pe_ring_thin_clean_outer_glow	Thin clean circle with a soft glow just outside the line and an empty centre; neat energy ring.	ring,thin,clean,glow,energy,neat	shockwave ring
+16010204912	pe_spike_cluster_solid_upright	Solid white upright cluster of jagged spikes with one tall central point, hard edges; sharp upward streak.	spikes,cluster,solid,upright,jagged,sharp	speed lines
+14505776454	pe_wind_wisps_soft_blurry_pair_b	Two soft blurry curved wisps at the upper right and lower left of an empty centre; gentle wind curl.	wind,wisps,soft,blurry,pair,gentle	wind swirl
+16210396279	flip_lightning_wisps_vertical_4x4	Sixteen frames of thin vertical lightning wisps with curls and forks that fade in the lower rows; rising electric flicker.	lightning,wisps,vertical,thin,forks,animated	lightning
+114592278634521	flip_smoke_cartoon_puffs_4x4_b	Sixteen frames of solid white cartoon puffs that crack and crumble into bits; stylised shock smoke.	smoke,cartoon,puffs,crumble,animated,shock	smoke
+112183634792924	pe_ring_soft_blurry_thick	Soft blurry ring with a thick dim band and empty centre; smooth wave.	ring,soft,blurry,thick,smooth,wave	shockwave ring
+92648906578804	pe_impact_scratch_burst_dense	Dense burst of many thin sharp scratch lines exploding from a white core, longer to the right; violent shock burst.	impact,scratch,burst,dense,sharp,lines	impact star
+12911962998	pe_ring_spiky_sun_bold	Bold glowing ring with dense sharp spikes pointing outward all the way round and a clean dark centre; strong spiky shockwave.	ring,spiky,sun,bold,sharp,shockwave	shockwave ring
+130176459223491	pe_smoke_puff_fluffy_huge	Fluffy smoke puff with a swirled core and lumpy cauliflower rim; used at very large scale for area smoke.	smoke,puff,fluffy,huge,swirled,area	smoke
+132637796987350	pe_smoke_soft_lumpy_faint	Faint soft smoke with gentle lumps and a blurred edge, low contrast; wide thin smoke.	smoke,soft,lumpy,faint,blurred,wide	smoke
+92851540916904	pe_star_four_point_fat_glint	Four point star with a fat bright core and tapered rays, soft glow; big star flare.	star,four,point,fat,glint,flare	impact star
+17448698692	pe_star_four_point_thin_glint	Thin four point star with a small core and slim rays; star impact glint.	star,four,point,thin,glint,impact	impact star
+102767068925994	pe_smoke_puff_fluffy_mid_b	Fluffy mid grey smoke puff with a swirled core and soft cauliflower rim; general large smoke.	smoke,puff,fluffy,grey,swirled,large	smoke
+123465402549596	flip_fire_scraps_faint_4x4	Sixteen frames of small faint wispy fire scraps with ragged edges that scatter and fade; thin fire played large.	fire,scraps,faint,wispy,animated,ragged	fire
+16860419961	flip_fire_flecks_tiny_4x4	Sixteen frames, nearly empty, with a few tiny flame flecks in the top row; sparse fire flicker.	fire,flecks,tiny,sparse,animated,flicker	fire
+129238107177914	pe_flash_comet_blur_left	Soft blurred burst shaped like a comet head pointing left with a fan of radial streaks behind it; directional impact flash.	flash,comet,blur,directional,streaks,impact	impact flash
+119902961527895	decal_burst_spiky_cartoon_ring	Hard edged cartoon burst ring with long jagged spikes pointing outward and short ones inward, hollow centre; comic impact mark.	burst,spiky,cartoon,ring,jagged,comic	decal image
+8133065785	decal_ring_blur_shards	Blurry ring of soft radial shards around an empty centre; soft burst on a surface.	ring,blur,shards,radial,soft,burst	decal image
+86319536088707	pe_smoke_ribbon_wavy_vertical	Soft wavy vertical ribbon of smoke bending in an S with blurred edges; flowing wisp.	smoke,ribbon,wavy,vertical,soft,flow	smoke
+89931356173315	decal_flame_peaks_soft_white	Soft white cluster of jagged flame peaks with one tall central spike and a blurred base; flame burst on a mesh.	flame,peaks,jagged,soft,white,burst	decal image
+133023702740075	pe_crescent_brush_dark_core_c	Single arched brush stroke crescent with a dark body, white core and frayed ends in the upper half; inked wind crescent.	crescent,brush,arched,dark,inked,wind	crescent arc
+84381175292722	beam_liquid_web_strands	White branching liquid strands around large rounded holes with thin pulled necks, hard edges; goo web beam.	beam,liquid,web,strands,holes,goo	beam texture
+18681801468	flip_shard_blades_horizontal_2x2	Four frames of solid white jagged horizontal blades with notched edges and needle tips; sharp streak shards.	shards,blades,horizontal,jagged,solid,streak	speed lines
+17062856988	beam_waveform_jagged_soft	Horizontal band of jagged spikes like a noisy waveform with soft blurred tips; crackling beam.	beam,waveform,jagged,soft,spikes,crackle	beam texture
+17735165323	beam_streak_curtain_vertical	Curtain of pale vertical blurred streaks of uneven length like an aurora or rain; streaky energy beam.	beam,streaks,curtain,vertical,blurred,aurora	beam texture
+13008210057	flip_fang_shards_black_bg_2x2	Four frames on black of white curved fang shaped shards with sharp tips; additive ice or glass shards.	shards,fang,curved,sharp,additive,ice	debris
+95636161015924	pe_smoke_tangle_translucent	Translucent tangle of torn smoke with bubble like outlines and thin strands; wispy dissolving smoke.	smoke,tangle,translucent,wispy,torn,strands	smoke
+12797637625	flip_petals_white_4x4_b	Sixteen frames of solid white petals at different tumble angles with soft shading; drifting petals.	petals,white,tumble,drift,soft,animated	debris
+93675353995344	pe_smoke_wisp_torn_small	Small torn white smoke wisp with a bright head and ragged trailing pieces; back smoke scrap.	smoke,wisp,torn,small,ragged,scrap	smoke
+119874656073545	beam_peaks_jagged_soft_band	Band of soft jagged peaks with a bright body and blurred pointed tips; rough energy beam.	beam,peaks,jagged,soft,band,rough	beam texture
+1084969783	beam_oval_solid_small	Small solid white upright oval near the top of an empty image; dot beam.	beam,oval,solid,small,dot,white	beam texture
+1277456789	beam_lightning_branching_real	Realistic branching lightning bolt running top to bottom with many fine side forks and a soft glow; lightning beam.	beam,lightning,branching,forks,realistic,bolt	beam texture
+85997434362152	beam_unseen_blue_a	no thumbnail	beam,unseen,missing,blue,texture	beam texture
+90032850541023	beam_splat_cross_needles	Flat white splat with long thin needles pointing up, down, left and right and small flecks; flare burst beam.	beam,splat,cross,needles,flare,burst	beam texture
+87104825074461	pe_deflect_lines_unseen_dark	no thumbnail	deflect,lines,unseen,missing,dark	speed lines
+77495526140693	pe_deflect_lines_unseen	no thumbnail	deflect,lines,unseen,missing,streak	speed lines
+97729793247322	beam_unseen_blue_b	no thumbnail	beam,unseen,missing,blue,pair	beam texture
+14364640501	flip_spark_diamonds_vertical_4x4	Sixteen frames of small thin vertical diamond sparks, one per frame, flickering in length; hot sparks.	sparks,diamonds,vertical,thin,flicker,animated	sparks
+14198059051	pe_splatter_paint_drops	White paint splatter with a ragged centre and many round drops flung around it; blood mist burst.	splatter,paint,drops,ragged,blood,burst	blood/liquid
+71888349839446	beam_liquid_web_thick_d	Thick white branching liquid bands around large rounded holes, hard edges; smoke drag beam.	beam,liquid,web,thick,holes,bands	beam texture
+18781673034	pe_slash_sliver_thin_curved	Single thin curved sliver in the upper left with a sharp tapered tip, rest empty; quick wind cut.	slash,sliver,thin,curved,sharp,wind	crescent arc
+132059607447623	flip_rocks_tan_tumbling_8x8_colored	Sixty four frames of a small tan rock tumbling through every angle, baked shading; rotating rock debris.	rocks,tan,tumbling,animated,debris,rotate	debris
+17789643758	beam_blobs_melting_soft	Soft pale blobs that stretch and merge vertically like wax in a lava lamp; viscous energy beam.	beam,blobs,melting,soft,viscous,lava	beam texture
+17789665197	beam_smoke_ribbons_wavy	Translucent smoke ribbons flowing in loose S curves with fine layered lines; wispy smoke beam.	beam,smoke,ribbons,wavy,translucent,wispy	beam texture
+17316354567	flip_splatter_tiny_top_row_4x4	Sixteen frames, mostly empty, with tiny splatter specks in the top row; small blood flecks.	splatter,tiny,specks,blood,sparse,animated	blood/liquid
+79736975209040	beam_web_cells_flat_perspective	White web of wavy bands around dark cells squashed as if seen at an angle, hard edges; energy floor or beam.	beam,web,cells,flat,perspective,energy	beam texture
+16992645874	flip_smoke_puffs_detailed_8x8	Sixty four frames of small detailed smoke puffs that churn and thin toward the last rows; smooth animated smoke.	smoke,puffs,detailed,animated,churn,smooth	smoke
+79939392172048	pe_smoke_painterly_dense	Dense grey smoke with painterly brush strokes, dark streaks and a ragged edge; stylised heavy smoke.	smoke,painterly,dense,brushy,stylised,heavy	smoke
+75737145293655	pe_splatter_grit_spray_diagonal	Gritty spray of grey specks and smears thrown diagonally with denser clumps; blood mist.	splatter,grit,spray,diagonal,blood,mist	blood/liquid
+14971496090	flip_ink_splats_round_drops_4x4	Sixteen frames with bold white ink splats and round drops in the top row that shrink to specks; ink or spark splat.	ink,splats,drops,round,animated,splash	blood/liquid
+93307908514793	flip_slash_slivers_thin_4x4	Sixteen frames of thin pale crescent slivers, a few per frame, that fade out; main thin slash.	slash,slivers,thin,crescent,animated,pale	slash arc
+16090738601	flip_shards_crown_jagged_4x4	Sixteen frames of solid pale jagged shards shaped like small crowns or bats in the first two rows; flying shards.	shards,crown,jagged,solid,flying,animated	debris
+113329659059441	beam_streak_curtain_vertical_b	Curtain of pale vertical blurred streaks of uneven length; streaky energy beam.	beam,streaks,curtain,vertical,blurred,energy	beam texture
+125599432138211	flip_slash_moons_bold_4x4	Sixteen frames of bold crescent moons with a bright edge and dark inner side that thin to slivers; animated slash.	slash,crescent,moon,bold,animated,edge	slash arc
+83262499682019	pe_wind_brush_crescents_small_pair	Two small dark brush crescents with white highlights at the upper left and lower right, open centre; big wind accents.	wind,brush,crescents,pair,dark,small	wind swirl
+130902577312035	beam_ink_ribbon_outlined_b	Wavy vertical white ribbons with a heavy black ink outline that split and rejoin; inked energy beam.	beam,ink,ribbon,outlined,wavy,cartoon	beam texture
+86778366274815	pe_dot_tiny_top	One tiny white dot at the top centre of an empty image; small spec.	dot,tiny,top,spec,white,spark	sparks
+76830121902026	beam_liquid_column_holes	Tall solid white liquid column with rounded holes and pointed drips on the sides, hard edges; thick goo beam.	beam,liquid,column,holes,drips,thick	beam texture
+108230275425176	pe_wind_crescent_unseen	no thumbnail	wind,crescent,unseen,missing,arc	crescent arc
+17248900410	flip_wind_gust_arcs_4x4	Sixteen frames with bowl shaped wind arcs and trailing wisps in the top row that thin away quickly; straight wind gust.	wind,gust,arcs,wisps,animated,quick	wind swirl
+16030531648	flip_impact_stars_solid_black_bg_4x4	Sixteen frames on black of solid white jagged stars that grow, hollow into spiky rings and dim; additive centre impact.	impact,stars,solid,additive,spiky,animated	impact star
+17077942641	flip_wind_puff_clover_4x4_b	Sixteen frames of a four lobed clover puff that swells, hollows into a thin outline and fades; splash or wind puff.	wind,puff,clover,lobed,outline,splash	wind swirl
+16846986401	flip_curl_hooks_small_4x4	Sixteen frames with small grey hooked curls in the top row that fade to faint traces; tiny swirl flicks.	curls,hooks,small,swirl,animated,faint	wind swirl
+12715142246	pe_glow_rainbow_starburst_black_bg_colored	Radial starburst glow in rainbow colours with a bright cyan core on solid black; additive prismatic flare.	glow,rainbow,starburst,prismatic,additive,flare	glow
+14376604973	pe_spikes_small_jagged_upright	Small upright cluster of thin jagged white spikes like a tiny crown, rest empty; little wind or spark spike.	spikes,small,jagged,upright,thin,spark	speed lines
+13603608421	flip_crescent_flicks_sparse_8x8	Sixty four frames, mostly empty, of small thin crescent flicks that appear and fade; swirl and slash accents.	crescent,flicks,thin,sparse,animated,swirl	crescent arc
+16431771159	flip_ring_spiky_pop_top_row_4x4	Sixteen frames with a spiky ring in the top row that opens and thins, then nothing; fast shock pop played large.	ring,spiky,pop,fast,animated,shock	shockwave ring
+113773032724838	flip_crescents_bold_to_thin_4x4	Sixteen frames of bold crescents in the top row that thin to slivers and vanish; crescent wind.	crescent,bold,thin,animated,wind,slivers	crescent arc
+18494961148	pe_burst_blur_shards_four_way	Blurry burst of soft radial shards strongest toward the four corners around an empty centre; shine in burst.	burst,blur,shards,radial,corners,shine	shockwave ring
+16867490141	flip_smoke_tufts_soft_faint_4x4	Sixteen frames of faint soft smoke tufts in the top row that sink into haze; light smoke.	smoke,tufts,soft,faint,animated,haze	smoke
+16659766877	pe_wind_ring_glossy_bottom_arc	Ring that is solid and glossy along the bottom and right and breaks into thin wisps on the left; wind shock.	wind,ring,glossy,bottom,wisps,shock	wind swirl
+11891936366	pe_spray_fine_speckle_cloud	Fine speckle spray concentrated in a loose vertical cloud with scattered outliers; blood mist.	spray,speckle,fine,mist,blood,cloud	blood/liquid
+97130732091369	flip_energy_curls_small_8x8	Sixty four frames of small white wispy energy curls that shrink toward the last rows; animated energy aura.	energy,curls,wispy,small,animated,aura	aura
+14774464220	flip_fire_licks_solid_s_4x4	Sixteen frames of solid white S shaped flame licks with forked tips, hard edges; after fire flicks.	fire,licks,solid,forked,animated,stylised	fire
+14908854320	pe_ring_thin_inward_fringe_g	Thin bright ring lined with short fine inward hairs and a clean hollow centre; crisp shocks.	ring,thin,fringe,inward,crisp,shock	shockwave ring
+12404181199	pe_crescent_bottom_bold_c	Bold bright crescent along the bottom with a thick middle and sharp ends; crescent shock.	crescent,bottom,bold,bright,sharp,shock	crescent arc
+17613731084	pe_star_four_point_solid_bold	Solid white four point star with long tapered rays and concave sides, hard edges; hit star.	star,four,point,solid,bold,hit	impact star
+114190856259163	trail_streak_white_dark_smoke	Bright white vertical streak with frayed edges flanked by dark mottled smoke on both sides; smoky dark trail.	trail,streak,white,smoke,dark,frayed	trail texture
+17110297269	pe_ring_blurry_wisps_ghost	Faint blurry concentric wisps suggesting a ring, nearly invisible; outer ghost ring.	ring,blurry,wisps,ghost,faint,outer	shockwave ring
+107730493714449	decal_dashes_horizontal_white	Four horizontal white dashes of different lengths with soft tapered ends; speed dashes on a surface.	dashes,horizontal,white,speed,tapered,lines	decal image
+100489303589150	pe_dust_speckle_gritty	Faint gritty speckle scattered in loose clumps with small bright grains; dry dust.	dust,speckle,gritty,grains,scattered,dry	ground dust
+17516414086	pe_ring_thin_uneven_black_bg_dark_b	Thin bright ring with uneven brightness on solid black, glowing at the lower left and upper right; additive ring.	ring,thin,uneven,black,additive,glow	shockwave ring
+16833457316	flip_specks_debris_tiny_4x4	Sixteen frames of tiny scattered specks and crumbs; fine debris.	specks,debris,tiny,crumbs,scattered,fine	debris
+123202167367389	pe_crescent_bottom_bold_d	Bold bright crescent along the bottom with thick middle, sharp ends and a thin trailing line; wind crescent.	crescent,bottom,bold,sharp,wind,bright	crescent arc
+125269739475073	pe_smoke_puff_fluffy_soft_grey	Fluffy soft grey smoke puff with a swirled core and lumpy rim; general smoke.	smoke,puff,fluffy,soft,grey,general	smoke
+1084976679	pe_stars_tiny_scattered_black_bg	Scatter of tiny bright dots like a star field on solid black; additive sparkles and bits.	stars,dots,tiny,scattered,additive,sparkles	sparks
+73797719822860	flip_crescent_slivers_thin_4x4_b	Sixteen frames of thin crescent slivers in the first two rows that fade away; large light wind.	crescent,slivers,thin,animated,wind,light	crescent arc
+96081124815628	pe_ring_smoky_swirl_crisp	Smoky swirl ring with crisp bright streaks along the band and soft haze, hollow centre; big shock.	ring,smoky,swirl,crisp,streaks,shock	shockwave ring
+76719524962789	pe_smoke_puff_donut_hole_b	Fluffy smoke puff with a dark hollow in the middle like a rough donut; rolling smoke ring.	smoke,puff,donut,hollow,fluffy,ring	smoke
+82704478244812	pe_crescent_bottom_bold_e	Bold bright crescent along the bottom with thick middle and sharp ends; wind crescent.	crescent,bottom,bold,wind,sharp,arc	crescent arc
+131310346942031	flip_ice_chunks_blue_faceted_2x2_colored	Four frames of blue faceted ice chunks, two large and several small, with baked shading; ice debris.	ice,chunks,blue,faceted,debris,crystal	debris
+6679618752	pe_glow_soft_core_haze	Soft glow with a bright compact core and a faint wide haze; big glow.	glow,soft,core,haze,wide,bright	glow
+12937922388	pe_burst_blur_shards_four_way_b	Blurry burst of soft radial shards strongest toward the corners around an empty centre; impact burst.	burst,blur,shards,radial,impact,corners	shockwave ring
+5755091589	pe_impact_needles_dark_white_b	Burst of sharp thin needles and shards in black and white flying out from the centre, longest to the lower right; very large hard impact.	impact,needles,shards,sharp,burst,contrast	impact star
+125454357295406	pe_smoke_puff_fluffy_impact	Fluffy smoke puff with a swirled core and lumpy rim, mid grey; extra impact smoke.	smoke,puff,fluffy,impact,swirled,extra	smoke
+78043674430474	pe_impact_bolts_four_jagged_b	Four separate jagged zigzag bolts thrown outward in an X from an empty centre, hard edges; huge impact burst.	impact,bolts,jagged,zigzag,burst,huge	impact star
+139257608802602	pe_smoke_soft_lump_dark	Soft dark smoke lump with smooth shading and a blurred edge; used at giant scale as rolling smoke.	smoke,soft,lump,dark,giant,rolling	smoke
+7231210720	pe_noise_grain_patch_faint	Faint square patch of fine grain noise with no shape; dusty debris grit.	noise,grain,fine,faint,grit,dust	debris
+3052949762	pe_flare_horizontal_faint_soft	Faint soft horizontal flare with a small bright centre and a wide dim halo; shimmer flare.	flare,horizontal,faint,soft,shimmer,halo	glow
+84050246974666	flip_glitch_blocks_4x4_dark_c	Sixteen frames of black rectangular blocks and bars scattered like corrupted pixels; ground glitch.	glitch,blocks,pixels,black,corrupt,ground	other
+11455007755	pe_wind_ring_soft_blurry_right	Soft blurry ring that is thicker and brighter on the right and nearly gone on the left; soft wind.	wind,ring,soft,blurry,lopsided,gentle	wind swirl
+99385265241559	pe_streak_spindle_blurred_vertical	Thin vertical spindle of light with blurred sides and tapered ends; spark streak.	streak,spindle,vertical,blurred,thin,spark	speed lines
+120678672944827	pe_ring_smoky_swirl_wisps_j	Blurry smoky ring of soft wisps with bright curls on the lower left, hollow centre; soft shock.	ring,smoky,swirl,wisps,soft,shock	shockwave ring
+12362535518	flip_lightning_squiggles_black_4x4_dark	Sixteen frames of thin black lightning squiggles with kinks and short forks, drawn dark instead of bright; dark lightning.	lightning,squiggles,black,thin,kinked,dark	lightning
+17230437889	pe_flash_starburst_diagonal_rays	Soft starburst with a hot off centre core and long diagonal rays over a hazy glow; lens flare flash, also used as a decal.	flash,starburst,rays,diagonal,flare,soft	impact flash
+119035166260918	pe_wind_ring_thin_glossy	Thin glossy ring with bright highlights along the left and lower edge and a hairline elsewhere; wind ring.	wind,ring,thin,glossy,highlights,hairline	wind swirl
+12878027420	flip_smoke_puffs_tiny_faint_8x8	Sixty four tiny faint smoke puff frames, low contrast; subtle dark smoke.	smoke,puffs,tiny,faint,animated,subtle	smoke
+84248727325765	flip_smoke_detailed_puffs_4x4_b	Sixteen frames of a detailed lumpy smoke puff with crisp shading that slowly churns; rolling smoke.	smoke,detailed,puffs,animated,lumpy,rolling	smoke
+11197617950	pe_wind_arc_soft_glow_knots	Faint soft arc across the top with two brighter glowing knots and blurred tails; smoky wind wisp.	wind,arc,soft,glow,knots,wisp	wind swirl
+126971804362236	pe_glow_small_soft_faint	Small faint soft glow with gentle falloff; lightning glow scaled up large.	glow,small,soft,faint,gentle,lightning	glow
+15319203300	flip_rocks_grey_2x2_colored_d	Four grey faceted rock chunks with baked shading and hard edges; rock debris.	rocks,debris,grey,faceted,chunks,hard	debris
+15370174971	flip_impact_chips_jagged_4x4_b	Sixteen frames with solid white jagged chips and bent shards in the first two rows that flicker out; impact chips.	impact,chips,jagged,solid,flicker,animated	impact star
+12189101933	pe_glow_ball_soft_black_bg	Soft round glow ball with a bright core on solid black; additive glow.	glow,ball,soft,additive,round,core	glow
+1084996976	pe_dot_oval_small_black_bg	Small soft white oval dot low in a solid black image; additive bit or tiny wave.	dot,oval,small,additive,bit,soft	sparks
+73169172315561	pe_wind_crescent_streaked_upper_right	Streaky brushed crescent sweeping across the upper right with fine parallel lines and a thin tail; slash wind.	wind,crescent,streaked,brushed,sweep,slash	wind swirl
+96288653875185	pe_arcs_rainbow_pair_black_bg_colored	Two facing rainbow coloured arcs like brackets on solid black with soft edges; additive prismatic light.	rainbow,arcs,pair,prismatic,additive,light	glow
+14506396096	pe_bubble_big_glassy_sphere_c	Large glassy bubble with a bright thin rim and pale translucent fill; bubble flash.	bubble,sphere,glassy,large,rim,flash	shockwave ring
+108441872075772	pe_diamond_needle_thin_tall_b	Solid white thin tall diamond with needle points; big spark.	diamond,needle,thin,tall,solid,spark	sparks
+125004050174845	pe_specks_sparse_tiny	Sparse tiny white specks scattered in the lower half of the frame; floating embers.	specks,sparse,tiny,scattered,embers,float	sparks
+16877839414	flip_ring_outlines_thin_4x4	Sixteen frames of thin clean circle outlines in the first rows that fade; small ring pulse.	ring,outline,thin,clean,animated,pulse	shockwave ring
+86281698946849	pe_ring_inward_fibres_black_bg	Glowing rim with fine fibres pointing inward to a dark centre on solid black; additive energy ring.	ring,fibres,inward,additive,rim,energy	shockwave ring
+112336978601260	pe_star_four_point_small_thin	Small thin four point star with a tiny core; star glint.	star,four,point,small,thin,glint	impact star
+84853368882512	pe_bubble_soft_circle_b	Soft translucent bubble with a thin rim and faint even fill; impact shock bubble.	bubble,soft,circle,translucent,rim,impact	shockwave ring
+15056677063	pe_burst_blur_sparse_shards_c	Blurry sparse burst of soft radial shards around an empty centre, brighter on the right; outward shock.	burst,blur,shards,radial,sparse,outward	shockwave ring
+118580246332848	flip_flame_scraps_thorny_4x4	Sixteen frames of ragged thorny flame scraps in dark grey and white with stringy points; magic flame played large.	flame,scraps,thorny,ragged,animated,magic	fire
+18411302703	flip_steam_puffs_small_8x8	Sixty four frames of small soft steam puffs that slowly spread and thin; steam or smoke.	steam,smoke,puffs,small,animated,soft	smoke
+140125495254603	pe_crack_network_debris	Network of thin branching cracks in black and white radiating from the middle with small chips along them; ground crack burst.	crack,network,branching,chips,ground,burst	ground crack
+124478322824231	pe_streak_sliver_vertical_thin	Thin bright vertical sliver with tapered ends in the upper middle of the frame; spark streak.	streak,sliver,vertical,thin,spark,tapered	sparks
+16860267787	flip_flame_scraps_wispy_4x4	Sixteen frames of small wispy flame scraps with thin tails, a few per frame; flames and flares.	flame,scraps,wispy,thin,animated,small	fire
+98946301050185	pe_starburst_thin_rays_sharp	Starburst of a few long razor thin rays and several shorter ones crossing at one point, lopsided to the left; sharp flash.	starburst,rays,thin,sharp,flash,lopsided	impact star
+15694384576	pe_ring_blur_fuzz_dim	Dim blurry ring of soft radial fuzz with an empty centre; soft shockwave.	ring,blur,fuzz,dim,soft,radial	shockwave ring
+105620597187485	pe_swirl_tangle_faint	Faint tangled swirl of soft curls gathered toward the lower middle, low contrast; soft swirling shock.	swirl,tangle,faint,curls,soft,shock	shockwave ring
+13518034844	pe_ring_ragged_torn_fragments	Thin ragged ring made of torn fragments, chips and scratchy lines with gaps; cracked explosion ring.	ring,ragged,torn,fragments,cracked,explosion	shockwave ring
+14712560199	flip_blood_streaks_thin_4x4	Sixteen frames of thin short streaks and drips, sparse, fading in the lower rows; blood line spray.	blood,streaks,thin,drips,spray,animated	blood/liquid
+105056145295155	beam_liquid_web_thick_e	Thick white branching liquid bands around large rounded holes; smoke beam.	beam,liquid,web,thick,holes,smoke	beam texture
+16867354344	flip_smoke_white_puffs_short_4x4_b	Sixteen frames with bright white lumpy puffs in the first row that shred into wisps and disappear; basic smoke pop.	smoke,white,puffs,short,animated,basic	smoke
+15415212938	flip_smoke_billow_detailed_4x4	Sixteen frames of a detailed billowing smoke puff with crisp lumps that churns slowly; billowing smoke.	smoke,billow,detailed,animated,lumpy,churn	smoke
+15710960745	flip_wind_scribble_curls_4x4	Sixteen frames of scribbled wind curls with thin sketchy strokes in the first two rows; drawn wind flip.	wind,scribble,curls,sketch,animated,drawn	wind swirl
+102512690051054	pe_ring_radial_shards_hard	Ring of hard white radial shards with sharp tips around an empty centre, uneven lengths; shard burst.	ring,shards,radial,hard,sharp,burst	shockwave ring
+78289336898838	pe_ring_soft_radial_fibres_bold_d	Bold soft ring with radial fibres and rim hot spots, hollow centre; shockwave.	ring,shockwave,bold,radial,fibres,soft	shockwave ring
+130887643105959	pe_flash_starburst_blurred_right	Bright starburst with blurred spikes of mixed length, heavier to the right; charge release flash.	flash,starburst,blurred,spikes,charge,bright	impact flash
+109715168062590	pe_ring_thin_clean_soft_glow	Thin clean ring with a soft inner glow and empty centre; charge ring.	ring,thin,clean,glow,charge,soft	shockwave ring
+15772124548	flip_mist_faint_soft_2x2	Four frames of very faint soft mist with a few tiny grains; drifting sand haze.	mist,faint,soft,sand,haze,drift	ground dust
+71757009749415	trail_peaks_jagged_soft	Band of soft jagged peaks with a bright body and blurred pointed tips; rough energy trail.	trail,peaks,jagged,soft,rough,energy	trail texture
+604055608	pe_petal_large_pink_colored	One large petal in pale pink fading to white with a notched tip, filling the frame; big drifting petal.	petal,pink,large,soft,flower,drift	debris
+11898862963	pe_dot_solid_round_corner	Solid white round dot with a hard edge in the top left corner; plain spec.	dot,solid,round,corner,spec,hard	sparks
+8662188503	pe_dot_soft_round_corner	Small soft round dot with a fuzzy edge in the top left corner; soft spec.	dot,soft,round,corner,spec,fuzzy	sparks
+16879659749	flip_petals_small_sparse_4x4	Sixteen frames of small white petals, a few per frame, at different tumble angles; drifting flower specs.	petals,small,sparse,tumble,flower,drift	debris
+13378639290	flip_chips_ragged_solid_4x4	Sixteen frames with solid white ragged chips in the first two rows that shrink to dots; ground burst chips.	chips,ragged,solid,ground,animated,burst	debris
+12781852969	beam_ribbon_torn_dark_splinters	Vertical white torn ribbon with dark splinters and motion blur along it; rough fire beam.	beam,ribbon,torn,splinters,blurred,rough	beam texture
+15883763954	pe_wind_wisps_soft_blurry_pair_c	Two soft blurry curved wisps at the upper right and lower left of an empty centre; soft wind flare.	wind,wisps,soft,blurry,pair,flare	wind swirl
+17496393760	flip_streak_wedges_left_4x4	Sixteen frames of small soft comet wedges pointing left that shrink and fade; slash splash streaks.	streaks,wedges,comet,small,animated,splash	speed lines
+124031197743663	pe_ring_soft_radial_fibres_bold_e	Bold soft ring with radial fibres, bright rim and hot spots, hollow centre; shockwave.	ring,shockwave,bold,radial,fibres,rim	shockwave ring
+17652972401	flip_spark_streaks_tiny_sparse_4x4	Sixteen frames, mostly empty, with a few tiny streak sparks in the top row; sparse sparks.	sparks,streaks,tiny,sparse,animated,few	sparks
+100503997432266	pe_wind_brush_strokes_thin_pair	Two thin streaky brush strokes curving on the left and lower right with wide gaps; dark wind.	wind,brush,strokes,thin,streaky,pair	wind swirl
+93581869792699	flip_lightning_scribble_ink_4x4_dark	Sixteen frames of scribbled curling squiggles in black ink with thin white lines, messy and looping; dark aura lightning.	lightning,scribble,ink,black,curls,aura	lightning
+16892226410	pe_flash_starburst_blurred_spikes_c	Bright starburst with blurred spikes of mixed length and a small dark notch in the core; impact flash.	flash,starburst,spikes,blurred,impact,bright	impact flash
+74439364108559	flip_energy_curls_ink_4x4_dark	Sixteen frames of swirling curls in black ink with white highlights that shrink toward the last rows; dark energy wisps.	energy,curls,ink,black,swirl,aura	aura
+116291645089590	flip_curl_flicks_tiny_sparse_4x4	Sixteen frames of tiny thin curled flicks, sparse and faint; swirl specs.	curls,flicks,tiny,sparse,swirl,specs	sparks
+80637891776443	flip_lightning_scribbles_white_2x2	Four frames of white jagged lightning scribbles with thick knots and thin forks; chunky lightning.	lightning,scribbles,white,jagged,forks,chunky	lightning
+139572406554811	pe_sphere_glossy_grey_colored	Glossy grey ball with a bright highlight and dark lower edge, like a rendered sphere; blood drop.	sphere,ball,glossy,drop,blood,grey	blood/liquid
+13711999895	pe_glint_star_dot_soft	Small bright dot with a soft glow and a faint four point glint; sparkle.	glint,star,dot,soft,sparkle,small	sparks
+13386835990	flip_rocks_beige_cartoon_2x2_colored	Four cartoon rock chunks in beige and tan with flat shaded facets; stylised rock debris.	rocks,beige,cartoon,chunks,stylised,debris	debris
+13280227271	pe_crescent_top_thin_bright	Thin bright crescent arc near the top with tapered ends, rest empty; top crescent flick.	crescent,top,thin,bright,arc,flick	crescent arc
+109474863702604	pe_wind_ring_thin_twin_arcs_o	Two thin opposing crescent arcs with dark shading outlining an open circle; large wind crescent ring.	wind,ring,thin,arcs,crescent,large	wind swirl
+15380148703	pe_wind_flicks_bright_faint_ring	Two or three small bright crescent flicks at the left and bottom of a faint ring outline; light shockwave wind.	wind,flicks,crescent,faint,ring,light	wind swirl
+15507657570	pe_lightning_bolt_vertical_solid	Solid white vertical lightning bolt with kinks and a few short branches, hard edges; cartoon lightning strike.	lightning,bolt,vertical,solid,branches,strike	lightning
+15008391648	pe_streak_comet_wedge_soft_left	Soft blurred comet wedge pointing left with a bright forked head and a fading tail; shard streak.	streak,comet,wedge,soft,blurred,shard	speed lines
+134531274	pe_spark_sun_yellow_colored	Yellow glowing dot with a white hot core, soft halo and thin rays; hot spark.	spark,sun,yellow,glow,rays,hot	sparks
+135767287933837	pe_spike_crown_tall_solid	Solid white crown of tall sharp spikes with long needle points and barbs, hard edges, drawn as one image although it is played as a 4x4 flipbook; impact spikes.	spikes,crown,tall,solid,sharp,impact	speed lines
+77985811381306	flip_scratch_lines_vertical_faint_2x2	Four frames of faint thin vertical scratch lines, sparse; fine speed lines.	scratches,lines,vertical,faint,thin,speed	speed lines
+16790494145	pe_wind_ring_wispy_curls_faint	Faint ring of small thin wispy curls with gaps; soft wind.	wind,ring,wispy,curls,faint,soft	wind swirl
+7555875456	decal_web_smoky_cells_soft	Soft blurry web of pale smoky bands around dark holes; smoky cell texture on a mesh.	web,smoky,cells,soft,blurry,texture	decal image
+8415143764	pe_speedlines_peak_black_bg	Cluster of blurred vertical streaks rising to a central peak on solid black; additive strike lines.	speedlines,streaks,vertical,peak,additive,strike	speed lines
+16353111554	pe_ring_scratches_star_flecks	Loose ring of thin scratch lines and small star flecks around an empty centre; scratchy shock.	ring,scratches,flecks,thin,sparse,shock	shockwave ring
+6741875983	pe_gravel_chips_cluster	Cluster of pale flat stone chips and gravel of mixed sizes; hit debris.	gravel,chips,stone,cluster,debris,hit	debris
+136883146268201	flip_smoke_tufts_drifting_4x4	Sixteen frames of soft smoke tufts that drift and flatten into streaks; drifting smoke.	smoke,tufts,drifting,soft,animated,streaks	smoke
+97613847488497	pe_smoke_soft_lump_grey	Soft grey smoke lump with smooth shading and a blurred edge; small smoke.	smoke,soft,lump,grey,smooth,small	smoke
+1525327413	pe_glow_misty_mottled	Soft misty glow with a mottled cloudy core and wide falloff; aura glow or ice mist.	glow,misty,mottled,soft,aura,cloudy	glow
+91805742607453	flip_dust_speck_clouds_4x4	Sixteen frames with faint dusty speck clouds in the top row that thin to scattered grains; dusty shock.	dust,specks,clouds,faint,animated,grains	ground dust
+16871608254	flip_dust_dark_small_puffs_4x4	Sixteen faint frames of small dark dust puffs; ground dust.	dust,dark,small,puffs,faint,ground	ground dust
+16659681745	pe_wind_wisps_soft_blurry_pair_d	Two soft blurry curved wisps at the upper right and lower left of an empty centre; soft wind.	wind,wisps,soft,blurry,pair,curved	wind swirl
+12775379815	flip_crescents_thin_sparse_4x4	Sixteen frames of thin crescents in the first two rows that fade to hairlines; crescent flick.	crescent,thin,sparse,animated,flick,hairline	crescent arc
+13584871267	pe_burst_blur_sparse_shards_d	Blurry sparse burst of soft radial shards around an empty centre, brighter on the right; wave burst.	burst,blur,shards,radial,sparse,wave	shockwave ring
+18434854423	pe_wind_brush_crescents_small_pair_b	Two small dark brush crescents with white highlights at the upper left and lower right; circling wind.	wind,brush,crescents,pair,dark,circling	wind swirl
+137408050749149	pe_rock_single_crumpled_colored_c	Single elongated grey rock with crumpled creased faces, tilted; tumbling stone.	rock,single,crumpled,grey,stone,tumble	debris
+129420018700887	flip_smoke_wisps_small_soft_4x4	Sixteen frames of small soft smoke wisps with pointed tips, slowly changing; light smoke.	smoke,wisps,small,soft,animated,light	smoke
+105144298416020	pe_rock_small_grey_top_colored	One small grey rock near the top of an empty image; pebble.	rock,small,grey,pebble,single,debris	debris
+121944251607016	pe_smoke_explosion_mottled_c	Mottled explosion smoke with crisp bright lumps and dark gaps, ragged edge; thick smoke.	smoke,explosion,mottled,crisp,ragged,thick	smoke
+118350692098778	pe_speckle_fine_dust_patch	Loose patch of very fine specks with no clear edge; dust specs played large.	speckle,fine,dust,patch,specs,loose	sparks
+102121110258491	pe_crescent_slash_solid_split_tail	Solid white crescent slash in the upper left with a split forked tail and a sharp point; wave slash.	crescent,slash,solid,forked,sharp,wave	crescent arc
+75764119705673	pe_smoke_mottled_faint_grain	Faint mottled smoke with fine grain and a soft ragged outline; thin smoke.	smoke,mottled,faint,grain,thin,soft	smoke
+107138475066304	decal_flame_crown_cartoon_layered	Cartoon flame crown of jagged spikes in white with a grey inner layer, flat shaded; stylised burst on a mesh.	flame,crown,cartoon,jagged,layered,burst	decal image
+18863726865	decal_vortex_spiral_bold_soft	Bold soft spiral of two or three thick arms winding into a dark centre; vortex swirl on a mesh.	vortex,spiral,bold,soft,arms,swirl	decal image
+109727716842018	trail_cloud_band_blue_shaded_colored	Fluffy white cloud band with blue shading underneath; cloud trail.	trail,cloud,fluffy,blue,band,soft	trail texture
+122878297110914	pe_wind_ring_brush_sparse_arcs_d	Sparse circle of a few sharp brush strokes with wide gaps, heavier on the lower left; large stylised ring.	wind,ring,brush,sparse,sharp,large	wind swirl
+70406282944999	pe_smoke_mottled_faint_grain_b	Faint mottled smoke with fine grain and soft ragged outline; thin wide smoke.	smoke,mottled,faint,grain,wide,soft	smoke
+13365068138	flip_smoke_puffs_tiny_top_8x8	Sixty four frames with tiny faint smoke puffs in the top rows and nothing below; soft cloud played large.	smoke,puffs,tiny,faint,animated,cloud	smoke
+16924687261	pe_glow_soft_faint_plain	Faint soft glow with a gentle brighter middle; plain glow.	glow,soft,faint,plain,gentle,wide	glow
+13877773941	pe_burst_spiked_aura_soft	Dense soft burst of blurred radial spikes around a dim hollow centre, even all round; spiked aura impact, also used as a decal.	burst,spikes,radial,soft,aura,impact	shockwave ring
+18118833929	pe_ring_plasma_wisps_black_bg	Ring of bright smoky plasma wisps with uneven thickness and curled streaks on solid black; additive energy ring.	ring,plasma,wisps,additive,energy,smoky	shockwave ring
+18682826321	pe_ring_clean_soft_medium	Clean soft ring with an even medium band and empty centre; large simple shockwave.	ring,clean,soft,medium,even,simple	shockwave ring
+133387952817030	pe_wind_wisps_soft_blurry_pair_e	Two soft blurry curved wisps at the upper right and lower left of an empty centre; small soft wave.	wind,wisps,soft,blurry,pair,wave	wind swirl
+7153311499	pe_arc_top_thin_faint_large	Thin faint arc across the top of a circle, fading at both ends; large wind arc.	arc,top,thin,faint,wind,large	crescent arc
+85531164199719	pe_wind_ink_crescents_rough_pair	Two white ink brush crescents on the left and right with rough dry edges and small breaks; inked wind.	wind,ink,crescents,rough,pair,brush	wind swirl
+18281363104	pe_rock_cartoon_beige_colored_b	Cartoon boulder in beige and tan with flat shaded facets and a hard outline; small crouch rocks.	rock,cartoon,beige,boulder,stylised,small	debris
+9659008631	pe_ring_radial_fibres_glints	Soft ring with radial fibres, a bright rim and several sharp glints along it, hollow centre; shock ring.	ring,radial,fibres,glints,soft,shock	shockwave ring
+99385499297931	decal_glow_soft_blob	Soft round glow blob with a bright core and smooth falloff; glow patch on a surface.	glow,soft,blob,round,patch,core	decal image
+94127130628036	pe_wind_ring_thin_twin_arcs_p	Two thin opposing crescent arcs with dark shading outlining an open circle; small wind ring.	wind,ring,thin,arcs,dark,small	wind swirl
+16154240736	beam_thorn_column_solid	Solid white column with rounded holes and long thorny side branches, hard edges; bone like energy beam.	beam,column,thorns,solid,branches,holes	beam texture
+83787962352147	pe_splatter_burst_gritty	Gritty splatter burst with a dense pale centre and fine spray thrown outward, strongest up and right; blood burst.	splatter,burst,gritty,spray,blood,dense	blood/liquid
+97538754874316	pe_blot_cloudy_white	White cloudy blot stretched sideways with soft lumps and a few stray drops; blood pool or thick splat.	blot,cloudy,white,lumpy,blood,splat	blood/liquid
+16892231149	pe_burst_spiky_cartoon_ring	Hard edged cartoon burst ring with long jagged spikes outward and short ones inward, hollow centre; comic impact, also used as a decal.	burst,spiky,cartoon,ring,jagged,comic	shockwave ring
+14501897518	pe_star_four_point_black_dark	Solid black four point star with long tapered rays; dark glint that needs normal blending.	star,four,point,black,dark,glint	impact star
+105353648066453	flip_wind_spiky_wisps_4x4	Sixteen frames with small spiky crown shaped wisps in the top row that fade quickly; wind flick played very large.	wind,spiky,wisps,small,animated,flick	wind swirl
+14623318860	flip_lightning_loops_scribbly_4x4	Sixteen frames of thin scribbly lightning lines bent into rough loops that fade in the lower rows; lightning rings played very large.	lightning,loops,scribbly,thin,animated,ring	lightning
+18716593049	flip_impact_pop_dot_to_ring_4x4_b	Sixteen small frames that go from a dot to a four point star to a spiky ring and fade; flipbook impact pop.	impact,pop,star,ring,animated,small	shockwave ring
+96591270925023	pe_smoke_faint_soft_lumps	Faint soft smoke with gentle lumps and no hard edge; light dust smoke.	smoke,faint,soft,lumps,light,dust	smoke
+13801373992	flip_impact_splat_stars_2x2	Four frames of solid white splat stars with long needle rays shooting sideways, hard edges; smack impact.	impact,splat,stars,needles,solid,smack	impact star
+121870028648303	flip_smoke_fire_puffs_4x4	Sixteen frames of puffs with bright hot cores and dark smoky edges that cool to wisps; fire smoke.	smoke,fire,puffs,hot,animated,dark	smoke
+11917388916	flip_smoke_ash_dark_faint_4x4	Sixteen faint frames of small dark ash smoke wisps; ash smoke played large.	smoke,ash,dark,faint,animated,wisps	smoke
+13331248095	beam_peaks_jagged_layered	Band of tall jagged peaks in white with a grey layer behind, flat shaded; line energy beam.	beam,peaks,jagged,layered,flat,energy	beam texture
+110097283034409	beam_flame_blob_soft_vertical	Soft blurry vertical flame blob with a bright core and wavy sides; soft flame beam.	beam,flame,blob,soft,vertical,blurry	beam texture
+13715265777	beam_waveform_solid_white	Horizontal band of solid white jagged spikes like a waveform with a faint grey shadow; dark main beam edge.	beam,waveform,solid,jagged,spikes,band	beam texture
+17526220042	beam_flame_streaks_blurred_wavy	Blurred wavy flame streaks with one bright curling strand on the left; flowing flame beam.	beam,flame,streaks,blurred,wavy,flow	beam texture
+16771141372	beam_flame_wisps_faint_thin	Faint thin vertical flame wisps with a few brighter strands; subtle flame beam.	beam,flame,wisps,faint,thin,subtle	beam texture
+14621031119	flip_wind_ring_crescent_fragments_4x4	Sixteen frames of a dark swirl ring that breaks into crescents and small flecks; wind swirl.	wind,ring,crescent,fragments,animated,dark	wind swirl
+88684701430657	beam_liquid_web_thick_f	Thick white branching liquid bands around large rounded holes, hard edges; goo beam.	beam,liquid,web,thick,holes,goo	beam texture
+10847090006	decal_burst_fuzzy_ring_bright	Bright fuzzy burst ring of soft radial spikes with a hollow centre; impact glow on a surface.	burst,fuzzy,ring,bright,radial,impact	decal image
+15287960804	pe_streak_spindle_bright_vertical	Bright thin vertical spindle with soft glow and tapered ends; long spark.	streak,spindle,vertical,bright,thin,spark	sparks
+72423532765238	trail_flame_tongues_tall_wavy	Tall wavy white flame tongues weaving over each other with grey inner shading; gas flame trail.	trail,flame,tongues,wavy,tall,gas	trail texture
+16120333139	pe_star_four_point_solid_white	Solid white four point star with long tapered rays, hard edges; star.	star,four,point,solid,white,hard	impact star
+75291700184033	pe_arcs_rainbow_pair_black_bg_colored_b	Two facing rainbow coloured arcs like brackets at the edges of a solid black image; additive prismatic flare.	rainbow,arcs,pair,prismatic,additive,flare	glow
+292289455	pe_dust_haze_soft_square	Soft pale dust haze that nearly fills the frame with a faint mottled middle; dust.	dust,haze,soft,pale,mottled,wide	ground dust
+9541055154	trail_smoke_ribbons_grey_black_bg	Grey wavy smoke ribbons flowing vertically on solid black; additive smoky trail or beam.	trail,smoke,ribbons,wavy,additive,grey	trail texture
+137897922754245	flip_slash_bowls_thin_4x4	Sixteen frames of thin crescent bowls with dark shading that rotate and fade; slash played large.	slash,crescent,bowls,thin,animated,dark	slash arc
+118472799477300	flip_smoke_rings_donut_4x4	Sixteen frames of a puffy smoke donut that swells, darkens and breaks up into sooty patches; smoke ring.	smoke,ring,donut,puffy,animated,soot	shockwave ring
+12099390065	flip_ring_donut_thinning_4x4_b	Sixteen frames of a thick soft donut ring that thins into a fine arc and fades; small ring pulse.	ring,donut,thinning,animated,pulse,soft	shockwave ring
+86854159760904	pe_ray_cone_thin_faint	Faint thin vertical cone of light narrowing downward; ray.	ray,cone,thin,faint,vertical,light	speed lines
+87961455027511	flip_orbs_blue_embers_8x8_colored	Sixty four frames of small glowing blue orbs with bright cores that flicker and change shape; blue embers.	orbs,embers,blue,glow,animated,flicker	sparks
+129847091378482	pe_speedlines_blurred_jagged_cluster	Cluster of blurred vertical streaks with jagged tips, tallest left of centre; gradient speed lines.	speedlines,streaks,blurred,jagged,vertical,cluster	speed lines
+91783948251510	flip_smoke_explosion_mottled_2x2	Four frames of mottled explosion smoke with bright lumps and dark holes, ragged; flame smoke played large.	smoke,explosion,mottled,ragged,flame,large	smoke
+127020181721734	flip_spark_blobs_sparse_custom	Sparse small soft blobs and dots scattered over a custom grid; specs played large.	sparks,blobs,sparse,soft,dots,specs	sparks
+12865691168	flip_smoke_puffs_faint_8x8	Sixty four very faint small smoke puff frames; subtle smoke.	smoke,puffs,faint,small,animated,subtle	smoke
+15799956561	flip_smoke_wisps_dark_bits_4x4	Sixteen faint frames of soft smoke wisps with small dark bits; shooting line smoke.	smoke,wisps,faint,dark,bits,animated	smoke
+10198439352	flip_sparkle_shards_small_4x4	Sixteen frames of small sharp four point sparkle shards in the middle rows; small impact particles.	sparkle,shards,small,sharp,impact,animated	sparks
+82960878212619	pe_dot_solid_small_right	Small solid white dot with a hard edge right of centre; spec.	dot,solid,small,hard,spec,right	sparks
+8708637750	pe_glow_big_soft_full_frame	Big soft glow that fills the frame with a wide bright middle; huge camera facing glow.	glow,big,soft,wide,bright,huge	glow
+121678401339567	flip_spark_scratch_bursts_4x4	Sixteen frames of scratchy jagged spark bursts with thin flying lines, each a different shape; crackling sparks.	sparks,scratch,bursts,jagged,crackle,animated	sparks
+18116056206	pe_speedlines_blurred_tufts_scattered	Several separate blurred vertical streak tufts with jagged tips scattered across the frame; scattered speed lines.	speedlines,streaks,tufts,blurred,scattered,vertical	speed lines
+92657622289676	pe_smoke_ring_cloud_puffs	Open loop of chunky cloud puffs, thick on the right and thinning to small crumbs on the left; stylised cloud ring.	smoke,ring,cloud,puffs,stylised,loop	smoke
+7216853032	pe_flame_tuft_small_soft	Small soft white flame tuft with a rounded base and three short points; little flame lick.	flame,tuft,small,soft,lick,points	fire
+81257121138315	pe_smoke_puff_fluffy_classic	Fluffy smoke puff with a swirled core and cauliflower rim, mid grey; classic smoke.	smoke,puff,fluffy,classic,swirled,grey	smoke
+129553614573641	pe_speedlines_blurred_cluster_tall	Cluster of tall blurred vertical streaks of uneven height, densest on the left; speed streaks.	speedlines,streaks,blurred,tall,vertical,dense	speed lines
+17820043242	pe_ring_thin_faint_highlights	Thin faint ring with a few small bright highlights on the upper and right edge; main wave line.	ring,thin,faint,highlights,wave,line	shockwave ring
+12017724587	flip_rocks_grey_2x2_colored_e	Four grey faceted rock chunks with baked shading and hard edges; rocks flying out.	rocks,debris,grey,faceted,chunks,flying	debris
+15314598587	flip_ring_bold_to_thin_4x4	Sixteen frames of a bold solid ring that thins to a fine circle and then a hairline; animated shock ring.	ring,bold,thinning,animated,circle,shock	shockwave ring
+15422304881	pe_ring_wispy_flame_corona	Blurry ring of soft flame like wisps licking outward, hollow centre; flare shock corona.	ring,wispy,flame,corona,blurry,flare	shockwave ring
+17440867886	pe_ring_soft_bright_bottom	Soft ring that is brightest along the bottom arc and fades toward the top; small shock.	ring,soft,bright,bottom,arc,small	shockwave ring
+14378454717	flip_ring_shard_bursts_4x4	Sixteen frames of a small ring of shards that expands and scatters into separate chips; shard shockwave.	ring,shards,burst,scatter,animated,chips	shockwave ring
+88947187173730	pe_smoke_puff_fluffy_classic_b	Fluffy smoke puff with a swirled core and soft lumpy rim; small smoke.	smoke,puff,fluffy,classic,swirled,small	smoke
+72198464154007	pe_flare_star_multi_ray_soft	Soft flare with a bright core, a long horizontal streak and several shorter rays; flare.	flare,star,rays,soft,streak,core	glow
+2286345527	pe_flare_horizontal_soft_core	Soft horizontal flare with a bright core and a short vertical glow; glow fill.	flare,horizontal,soft,core,glow,fill	glow
+71746990601828	flip_smoke_curl_tangles_2x2	Four frames of pale wispy smoke tangles with thin looping strands; curling smoke.	smoke,curls,tangles,wispy,strands,pale	smoke
+17226939594	flip_specs_blank_4x4_b	no thumbnail	blank,flipbook,specs,unseen,empty	sparks
+972187391	pe_rock_cartoon_tan_colored	Cartoon boulder in tan with flat shaded facets and a hard outline, filling the frame; tiny bits.	rock,cartoon,tan,boulder,stylised,bits	debris
+136173686873233	pe_bubble_thin_circle_d	Thin clean circle with a faint glassy fill and a slightly brighter lower rim; impact circle.	bubble,circle,thin,glassy,impact,rim	shockwave ring
+78314159936585	pe_flare_star_soft_cross	Soft flare with a bright core and faint horizontal and vertical streaks; flare.	flare,star,soft,cross,core,streaks	glow
+16177865104	flip_dust_white_puffs_to_wisps_4x4	Sixteen frames of bright white lumpy puffs in the first row that shred into wisps; dust burst.	dust,white,puffs,wisps,animated,burst	ground dust
+11822996479	flip_dust_curls_cartoon_solid_4x4	Sixteen frames of solid white cartoon smoke curls with hooked ends that thin and break up; stylised dust.	dust,curls,cartoon,solid,hooked,animated	ground dust
+10950059184	pe_ring_fuzzy_fringe_soft	Soft blurry ring with a fuzzy fringe of short hairs on both edges, hollow centre; soft wind ring.	ring,fuzzy,fringe,soft,blurry,wind	shockwave ring
+108270101876122	pe_flare_rainbow_rays_black_bg_colored	Starburst of thin rainbow coloured rays from a white core on solid black; additive prismatic flare.	flare,rainbow,rays,prismatic,additive,starburst	glow
+77189927291566	pe_waveform_peaks_blurred	Jagged blurred peaks like a noisy waveform with one tall central spike; smudge streaks.	waveform,peaks,blurred,jagged,streaks,smudge	speed lines
+127504462124204	pe_ring_hairline_clean_b	Clean thin hairline circle, slightly brighter at the bottom; shock outline.	ring,hairline,clean,thin,outline,shock	shockwave ring
+77207280746839	pe_slash_crescent_streaked_right	Streaky brushed crescent sweeping across the upper right with fine parallel lines and a thin tail; slash.	slash,crescent,streaked,brushed,sweep,thin	slash arc
+124528317992705	flip_slash_crescents_chromatic_4x4_colored_c	Sixteen frames of crescent slashes with a chromatic fringe along a white edge in the first two rows; stylised fire slash.	slash,crescent,chromatic,fringe,animated,fire	slash arc
+79391307577356	beam_bolt_zigzag_black_outlined_dark	Thick black zigzag bolt with a white glow outline running top to bottom; dark lightning beam.	beam,bolt,zigzag,black,outlined,lightning	beam texture
+129465670163915	flip_lightning_scribbles_tiny_4x4	Sixteen frames of tiny thin lightning scribbles in dark and white, sparse; small beam lightning.	lightning,scribbles,tiny,thin,sparse,animated	lightning
+13302054445	pe_peaks_soft_grey_mountain	Soft grey jagged peaks like a mountain ridge with a brighter base; rising streaks.	peaks,soft,grey,jagged,ridge,streaks	speed lines
+109567425736652	decal_burst_shards_bold_blurred	Bold burst of thick blurred radial shards around an empty centre; impact burst on a surface.	burst,shards,bold,blurred,radial,impact	decal image
+96882034728592	trail_ink_blob_white_fringe_dark	Black blob wrapped in a wavy white flame like fringe with thin stray lines; inked dark trail or beam.	trail,ink,blob,black,fringe,flame	trail texture
+8811061868	pe_arc_top_thin_soft	Thin soft arc across the top half of a circle, brightest in the middle; dark shock arc.	arc,top,thin,soft,half,shock	crescent arc
+10248578339	decal_ripple_column_faint	Faint column of horizontal wavy ripples like a reflection on water; water ripple layer.	ripple,water,column,faint,wavy,reflection	decal image
+10246449372	decal_lump_white_top_edge	Small white lumpy shape cut off by the top edge of an otherwise empty image; partial cloud decal.	lump,white,top,partial,cloud,small	decal image
+10255728292	decal_ripple_column_faint_b	Faint narrow column of horizontal wavy ripples; water reflection layer.	ripple,water,column,faint,narrow,reflection	decal image
+11325585309	decal_smudge_dark_haze	Faint dark smudgy haze in the lower half with soft vertical streaks; dark stain layer.	smudge,dark,haze,faint,stain,soft	decal image
+11325585920	decal_fragment_pale_corner	Mostly empty image with a small pale shape in the lower left corner; coloured fragment layer.	fragment,pale,corner,small,empty,layer	decal image
+11325585629	decal_scene_lightning_corner_dark	Dark faint scene fragment with a small bright lightning bolt in the lower left; cut out picture layer.	scene,lightning,dark,fragment,picture,corner	decal image
+13350500478	flip_slash_crescents_small_8x8	Sixty four frames of small crescents that turn and thin to nothing by the last rows; slash impact.	slash,crescent,small,animated,turn,impact	slash arc
+97996436088119	pe_ring_wisps_very_faint	Very faint soft ring wisps, almost invisible; subtle wave.	ring,wisps,faint,soft,subtle,wave	shockwave ring
+82187985523942	flip_ink_speckle_spray_4x4	Fine speckle spray scattered along loose curved lines, played as a 4x4 flipbook; ink spatter.	ink,speckle,spray,fine,spatter,scattered	blood/liquid
+74899887803900	pe_crescent_bottom_bold_f	Bold bright crescent along the bottom with thick middle, sharp ends and a thin trailing line; wind crescent.	crescent,bottom,bold,sharp,wind,trail	crescent arc
+91739474345530	decal_burst_shards_bold_blurred_b	Bold burst of thick blurred radial shards around an empty centre, twin of the other burst; impact on a surface.	burst,shards,bold,blurred,radial,surface	decal image
+85273468307244	pe_star_four_point_glint_soft_c	Four point star with long thin rays and a soft glowing core; flashes.	star,four,point,glint,rays,flashes	impact star
+120172990379142	flip_smoke_squiggles_faint_2x2	Four frames of faint curly smoke squiggles with small loops; thin wisp smoke.	smoke,squiggles,faint,curly,loops,wisp	smoke
+137946489850319	flip_wind_swirl_smoky_balls_4x4	Sixteen frames of a grey swirl ring with smoky curls inside that thins to a faint outline; winds.	wind,swirl,smoky,ring,animated,curls	wind swirl
+10423614733	decal_spiral_brush_arcs_bold	Bold spiral of sweeping brush arcs with several arms winding around an open centre; spin swirl on a mesh.	spiral,brush,arcs,bold,swirl,spin	decal image
+83568995817183	pe_streak_plume_soft_vertical	Soft blurred vertical plume of fine streaks, wider in the middle and fading at both ends; brushed streak.	streak,plume,soft,vertical,blurred,brushed	speed lines
+74554761946562	flip_scraps_ragged_tiny_4x4	Sixteen frames, mostly empty, of tiny ragged dark and white scraps in the middle rows; lingering crackle bits.	scraps,ragged,tiny,sparse,crackle,animated	lightning
+13778464872	flip_lightning_toon_angular_4x4	Sixteen frames of small cartoon lightning bolts with angular kinks and thick strokes; toon lightning.	lightning,toon,angular,bolts,thick,animated	lightning
+79731260160008	beam_ribbon_wavy_soft_s	Soft blurred ribbon winding in an S from top to bottom; smooth energy beam or trail.	beam,ribbon,wavy,soft,blurred,smooth	beam texture
+13887267128	beam_liquid_web_blobs	White branching liquid web with a large solid blob at the bottom and thin strands above, hard edges; energy goo beam.	beam,liquid,web,blobs,strands,goo	beam texture
+98926735681695	flip_smoke_cartoon_puffs_curls_4x4	Sixteen frames of solid white cartoon smoke puffs that grow, hollow out and break into curls; cartoony smoke.	smoke,cartoon,puffs,curls,animated,stylised	smoke
+13080042470	pe_disc_solid_irregular	Large solid white disc with a slightly uneven hand cut edge; lightning strike dot used tiny.	disc,solid,white,irregular,dot,strike	sparks
+12262387727	pe_smear_horizontal_brush	Horizontal white brush smear with streaky frayed ends; shadow streak.	smear,horizontal,brush,streaky,frayed,streak	speed lines
+110121077668891	pe_burst_spiky_cartoon_ring_b	Bright cartoon burst ring with long jagged spikes outward and short ones inward, hollow centre; impact.	burst,spiky,cartoon,ring,jagged,impact	shockwave ring
+117030977127874	pe_ring_streak_shards_sparse_sharp_c	Sparse sharp streak shards flung outward around a large empty centre, strongest at the upper left; thin impact burst.	ring,streaks,shards,sparse,sharp,impact	shockwave ring
+16177800441	pe_streak_wedge_horizontal_blur	Horizontal blurred streak wedge with a brighter middle and long thin tails; speed streak.	streak,wedge,horizontal,blurred,speed,tails	speed lines
+12486978769	flip_dots_tiny_sparse_4x4	Sixteen frames of tiny single dots, one per frame, fading in the lower rows; flutter sparks.	dots,tiny,sparse,sparks,flutter,animated	sparks
+16880037488	flip_twinkle_cross_tiny_4x4_b	Sixteen frames, mostly empty, of a tiny cross twinkle that flares in the top row; impact sparks.	twinkle,cross,tiny,glint,animated,impact	impact star
+9660685442	pe_flame_tuft_blurry_vertical	Blurry vertical flame tuft with two bright lobes and faint streaks around it; soft streak.	flame,tuft,blurry,vertical,soft,streak	speed lines
+11755027734	pe_dot_soft_glow_corner	Soft glowing dot in the top left corner with a fuzzy halo; tiny dot.	dot,soft,glow,corner,tiny,halo	sparks
+9413803108	pe_burst_blur_shards_bold	Bold blurry burst of radial shards with bright tips around a dim centre; strong burst.	burst,blur,shards,bold,radial,strong	shockwave ring
+15833134916	pe_ring_radial_shards_thin_soft	Thin soft ring of short radial shards with gaps around an empty centre; wind burst ring.	ring,shards,radial,thin,soft,wind	shockwave ring
+10269759573	pe_ring_radial_shards_faint_e	Faint ring of thin radial shards around an empty centre; small shockwave, also used as a decal.	ring,shards,radial,faint,small,decal	shockwave ring
+15603784204	pe_ring_corona_soft_black_bg	Soft glowing corona of short spikes around a black centre on solid black; additive shock glow.	ring,corona,soft,spikes,additive,glow	shockwave ring
+14851677797	flip_dust_puffs_tiny_8x8	Sixty four frames with tiny dust puffs in the top rows that fade to nothing; small dust pop.	dust,puffs,tiny,animated,fade,pop	ground dust
+97905058601812	pe_spike_crown_w_solid	Solid white jagged crown shaped like a W with one tall central spike and serrated edges; impact spikes.	spikes,crown,solid,jagged,serrated,impact	speed lines
+76134858400570	pe_burst_blur_sparse_shards_e	Blurry sparse burst of soft radial shards around an empty centre; shockwave.	burst,blur,shards,radial,sparse,soft	shockwave ring
+119175605555395	pe_ring_soft_radial_fibres_bold_f	Bold soft ring with radial fibres, bright rim and hot spots, hollow centre; camera facing shockwave.	ring,shockwave,bold,radial,fibres,facing	shockwave ring
+8747784536	pe_streak_sliver_vertical_thin_b	Thin bright vertical sliver with tapered ends; line streak.	streak,sliver,vertical,thin,line,tapered	speed lines
+11448304274	pe_dot_soft_glow_corner_big	Soft glowing dot with a bright core in the top left corner; ember spec.	dot,soft,glow,corner,ember,spec	sparks
+14152783729	flip_crescents_partial_black_bg_4x4	Sixteen cell sheet where only the first rows hold thin white crescents on a black block and the rest is transparent; odd crescent sheet.	crescent,thin,black,partial,animated,odd	crescent arc
+8746844159	trail_explosion_blob_smoke_bubbles	White hot lumpy blob surrounded by round black smoke bubbles with soft edges; explosive trail.	trail,explosion,blob,smoke,bubbles,hot	trail texture
+73380537414131	pe_smoke_mottled_faint_dome	Faint mottled smoke shaped like a low dome with fine grain; thin smoke.	smoke,mottled,faint,dome,grain,thin	smoke
+134710062445961	pe_bokeh_discs_translucent	Scatter of translucent soft discs of different sizes like camera bokeh; floating light specs.	bokeh,discs,translucent,soft,scattered,light	sparks
+16892242416	pe_impact_splat_star_solid	Solid white jagged splat star with long points toward the upper right, hard edges; big impact.	impact,splat,star,solid,jagged,hard	impact star
+116670358763388	pe_crack_lines_polygon	Thin crack lines forming a rough broken polygon with short side cracks; shatter crack.	crack,lines,polygon,thin,shatter,broken	ground crack
+73014404969018	pe_ring_clean_soft_glow	Clean bright ring with a soft glow on both sides and an empty centre; wave.	ring,clean,soft,glow,wave,bright	shockwave ring
+16082257301	pe_ring_blur_four_wisps_faint	Faint blurry wisps at four points around an empty centre; ghost shock ring.	ring,blur,wisps,faint,four,ghost	shockwave ring
+7216851093	pe_smoke_grainy_mottled	Grainy mottled smoke with fine speckle and a ragged outline; rough smoke.	smoke,grainy,mottled,speckle,rough,ragged	smoke
+107010242593227	pe_vortex_soft_arcs_black_bg	Soft glowing arcs curling round a dark centre on solid black; additive vortex wave.	vortex,arcs,soft,additive,swirl,wave	wind swirl
+119354911434411	pe_smudge_dark_wedge_faint	Faint dark wedge shaped smudge fading toward the lower right; subtle dark wind.	smudge,dark,wedge,faint,wind,subtle	wind swirl
+132520323071403	pe_ring_clean_soft_glow_thick	Clean ring with a thicker soft glow and an empty centre; energy ring.	ring,clean,soft,glow,thick,energy	shockwave ring
+11744201766	trail_gradient_corner_fade	Smooth white gradient that is solid in the top left and fades to clear toward the right and bottom; sword trail fade.	trail,gradient,fade,smooth,sword,white	trail texture
+75919569329152	pe_streak_spindle_soft_vertical	Soft thin vertical spindle with blurred edges; shard streak.	streak,spindle,soft,vertical,thin,shard	sparks
+13874342455	flip_aura_dash_arcs_flat_8x8	Sixty four frames of small flat arcs like rings seen edge on that rise and thin out; upward circling aura.	aura,arcs,flat,rings,animated,rising	aura
+243098098	flip_lightning_bolt_faint_thin_4x4	Faint thin vertical lightning bolt with fine forks, played as a 4x4 flipbook; subtle electric strike.	lightning,bolt,faint,thin,forks,vertical	lightning
+18682835879	pe_ring_beaded_glow	Glowing ring with several brighter beads along it and a soft halo, empty centre; energy ring.	ring,beaded,glow,soft,energy,halo	shockwave ring
+138909764951768	pe_blobs_four_black_bg	Four soft white blobs of different sizes in the corners of a solid black image; additive spark blobs.	blobs,four,soft,additive,sparks,dots	sparks
+127900103415485	pe_dust_spikes_cartoon_grey	Flat shaded grey mound of jagged cartoon spikes in the lower right; stylised dust kick.	dust,spikes,cartoon,grey,jagged,stylised	ground dust
+626588936	pe_rock_cartoon_beige_colored_c	Cartoon boulder in beige and tan with flat shaded facets, filling the frame; small rocks.	rock,cartoon,beige,boulder,stylised,rocks	debris
+94202090294356	flip_sparks_tiny_top_row_4x4	Sixteen frames, mostly empty, with a few tiny sparks in the top row; hit sparks.	sparks,tiny,sparse,animated,hit,few	sparks
+122182976797975	flip_glitch_brackets_4x4_dark	Sixteen frames of black blocky bracket and L shapes with thin white edges, hard square corners; glitch shards.	glitch,brackets,blocks,black,square,digital	other
+76529334391528	flip_glitch_blocks_4x4_dark_d	Sixteen frames of black rectangular blocks, bars and specks scattered like corrupted pixels; glitch flicker.	glitch,blocks,pixels,black,corrupt,flicker	other
+128779539270950	pe_wind_ring_thin_glossy_b	Thin glossy ring with bright highlights along the left and lower edge and a hairline elsewhere; wind ring.	wind,ring,thin,glossy,highlights,hairline	wind swirl
+131197606107666	pe_scrape_specks_nearly_blank	Almost empty image with a few very faint specks; subtle scrape dust played large.	specks,faint,blank,scrape,subtle,dust	speed lines
+18140248952	flip_impact_pop_square_to_ring_4x4	Sixteen small frames that go from a square dot to a star to a broken spiky ring; smack pop played large.	impact,pop,star,ring,animated,smack	shockwave ring
+133622703139982	flip_lightning_hairlines_blank_4x4	Sixteen nearly empty frames with a few faint hairlines; subtle lightning flicker.	lightning,hairlines,faint,blank,subtle,flicker	lightning
+17785823287	pe_ring_corona_glints_bright	Bright glowing ring with soft spikes inside and out and several sharp flare glints; flashy shock ring.	ring,corona,glints,bright,spikes,flare	shockwave ring
+118589952908686	pe_smoke_billow_black_dark	Thick black smoke billow with round lumps and a soft fading base; dark smoke that needs normal blending.	smoke,black,billow,thick,dark,lumps	smoke
+120642051941385	flip_impact_shard_chips_4x4	Sixteen frames with solid white jagged shard chips and arrow shapes in the first two rows that scatter to specks; impact chips.	impact,shards,chips,jagged,solid,animated	impact star
+73506891738239	flip_wind_spiky_wisps_4x4_b	Sixteen frames with thin spiky crown shaped wisps in the top row that fade; small wind flick.	wind,spiky,wisps,thin,animated,flick	wind swirl
+96806560443322	pe_glow_soft_core_wide	Soft glow with a bright compact core and wide dim halo; flare glow.	glow,soft,core,wide,halo,flare	glow
+17789739351	flip_smoke_rosettes_to_curls_4x4	Sixteen frames of rosette shaped smoke swirls that open into thin curls and fade; swirling smoke.	smoke,rosettes,swirl,curls,animated,fade	smoke
+17137667240	flip_crack_spiky_blotches_4x4	Sixteen frames of ragged grey spiky blotches with splintered edges that thin out in later rows; crack burst.	crack,spiky,blotches,ragged,splinter,animated	ground crack
+99911247720869	pe_crack_star_branching_white	White crack star with a bright centre and thin jagged branches forking outward in all directions; floor crack.	crack,star,branching,jagged,floor,thin	ground crack
+12999552602	flip_arcs_thin_top_row_4x4	Sixteen frames with thin crescent arcs in the first two rows that fade to hairlines; fading wind rings.	arcs,thin,crescent,animated,fade,wind	crescent arc
+10439119562	pe_spindle_soft_short	Short soft vertical spindle of light with blurred edges; shard glint.	spindle,soft,short,vertical,glint,blurred	sparks
+18786056829	flip_wind_swirl_sketch_dark_4x4	Sixteen frames with a dark sketchy swirl ring in the first row that breaks into flecks; quick swirl played large.	wind,swirl,sketch,dark,animated,quick	wind swirl
+6910301489	pe_orb_small_soft_top	Small soft glowing dot at the top centre of an empty image; side orb.	orb,small,soft,dot,glow,top	glow
+11133563100	pe_dot_solid_round_top_right	Solid white round dot with a hard edge in the top right corner; spec.	dot,solid,round,corner,spec,hard	sparks
+8663278927	pe_glow_big_soft_wide	Big soft glow with a wide bright core and feathered falloff; large background glow.	glow,big,soft,wide,feathered,background	glow
+88443766240406	flip_impact_star_burst_black_bg_4x4_b	Sixteen frames on black of a white star flash that spreads into a spiky burst and a ring of fragments; additive burst played large.	impact,star,burst,animated,additive,fragments	impact star
+128209793618811	flip_impact_glint_tiny_4x4	Sixteen frames, mostly empty, with a tiny star and a thin streak in the top row; quick impact glint played large.	impact,glint,tiny,streak,animated,quick	impact flash
+79477345432715	flip_smoke_puff_faint_single_4x4	Sixteen nearly empty frames with one faint small puff at the top left; tiny flying smoke bits.	smoke,puff,faint,tiny,sparse,bits	smoke
+84105509644548	pe_wind_swirl_dark_smoky_crescent	Dark smoky swirl with a heavy crescent on the right and thin streaks completing the circle; dark wind.	wind,swirl,dark,smoky,crescent,streaks	wind swirl
+84385680611076	pe_wind_ring_brush_open_top	Thin brush circle with a thicker frayed stroke on the left and an opening at the upper right; quick wind ring.	wind,ring,brush,thin,open,frayed	wind swirl
+10147712199	pe_ring_soft_double_halo	Soft ring with a second fainter halo outside it and a hazy fill; glowing shock ring.	ring,soft,double,halo,hazy,glow	shockwave ring
+97090591725724	pe_ring_very_faint_soft	Very faint soft ring with a slightly brighter top, almost invisible; subtle shockwave.	ring,faint,soft,subtle,ghost,thin	shockwave ring
+72992933728177	pe_ring_soft_radial_fibres_bold_g	Bold soft ring with radial fibres, bright rim and hot spots, hollow centre; large shockwave.	ring,shockwave,bold,radial,fibres,large	shockwave ring
+88849651346300	flip_slash_crescents_thin_sparse_4x4	Sixteen frames of thin crescents in the first two rows that fade; small slash flicks.	slash,crescent,thin,sparse,animated,flick	slash arc
+126982940951474	pe_ring_wobbly_lumpy_soft	Soft glowing ring with a wobbly lumpy outline and a dent at the lower right; unstable energy ring.	ring,wobbly,lumpy,soft,glow,unstable	shockwave ring
+7185003058	pe_bubble_big_clear_rim	Large clear bubble with a crisp bright rim and almost no fill; circle flash.	bubble,large,clear,rim,circle,flash	shockwave ring
+86530048445971	pe_smudge_faint_right_edge	Nearly empty image with a faint soft smudge at the right edge; ghost circle.	smudge,faint,blank,soft,ghost,edge	shockwave ring
+107620808130817	pe_ring_soft_two_arcs_fuzzy_b	Soft blurry ring that is solid only at the top and bottom with fuzzy radial fibres; small soft ring.	ring,soft,arcs,fuzzy,blurry,small	shockwave ring
+102252812451827	pe_ring_spiky_chromatic_colored	Blurry ring with soft spikes outward and rainbow fringes on the rim, hazy centre; chromatic impact shock.	ring,spiky,chromatic,rainbow,blurry,impact	shockwave ring
+74218971195811	pe_sparkles_rainbow_flecks_colored	A few tiny rainbow coloured flecks with hair thin rays scattered around the middle; prismatic sparkles.	sparkles,rainbow,flecks,tiny,prismatic,rays	sparks
+130587676771801	pe_wind_swirl_brush_bold_top	Bold multi stroke brush crescent sweeping over the top and down the right with a thin line closing the circle; fast wind.	wind,swirl,brush,bold,crescent,fast	wind swirl
+89556028133835	pe_spindle_soft_vertical_mid	Soft vertical spindle of light with tapered ends, medium width; small streak.	spindle,soft,vertical,tapered,streak,medium	speed lines
+92739826225814	flip_smoke_dark_puffs_sparse_4x4	Sixteen frames of small dark smoke puffs in the first rows, fading; space smoke played large.	smoke,dark,puffs,small,animated,sparse	smoke
+71699981224354	flip_shard_triangles_small_4x4	Sixteen frames with small white triangular shards like paper darts in the top row that scatter to specks; flying chips.	shards,triangles,small,white,scatter,animated	debris
+129831763599539	pe_diamond_needle_thin_tall_c	Solid white thin tall diamond with needle points and a faint glow; big spark.	diamond,needle,thin,tall,solid,spark	sparks
+73884539912486	pe_wind_ring_smoky_wisps_faint	Very faint smoky wisps loosely tracing a ring; ghost wind played large.	wind,ring,smoky,wisps,faint,ghost	wind swirl
+78640699743223	pe_ring_beaded_glow_b	Glowing ring with brighter beads at several points and a soft halo; large energy wind ring.	ring,beaded,glow,soft,energy,halo	shockwave ring
+92650855096680	pe_ring_clean_bright_plain	Clean bright ring with a thin soft edge and empty centre; plain circle.	ring,clean,bright,plain,circle,thin	shockwave ring
+97686541749281	pe_ring_shard_blades_separate	Ring of separate sharp white shard blades of different sizes with wide gaps, some pointing inward; shard burst ring.	ring,shards,blades,separate,sharp,burst	shockwave ring
+115212355971004	pe_glow_big_bright_soft	Big bright soft glow with a wide white core; huge impact glow.	glow,big,bright,soft,core,huge	glow
+92784624481198	pe_smoke_puff_donut_hole_c	Fluffy smoke puff with a dark hollow at the lower right like a rough donut; rolling dust smoke.	smoke,puff,donut,hollow,fluffy,dust	smoke
+15314394993	flip_flame_chips_solid_4x4_b	Sixteen frames of solid white ragged flame chips that grow slightly and then thin to licks; small fire.	flame,chips,solid,ragged,animated,fire	fire
+15306114459	flip_lightning_waveform_lines_4x4	Sixteen frames of thin horizontal jagged lines like an ECG trace, bright in the first rows and fading; inner lightning.	lightning,waveform,horizontal,thin,jagged,animated	lightning
