@@ -3,11 +3,11 @@
 **Read this before designing any hit, slam, charge, pillar, burst or dash.** It overrides the particle-led habits
 of the measured reference game for hero abilities.
 
-Sources: the `vfx-artist` skill (github.com/livingprowess-glitch/vfx-artist): 11 studied modern effects
-(StarStruck, MeshFlipSUCCESS, Startup, ShapeAndValue2, ShapeAndValuePractice, Water, Dash, arrow, spin, Up_Down,
-Wind_Smoke_OS), its principles C18-C28 and its Crimson Eclipse showcase. Per-layer numbers for every one of those
-mesh layers are in `vfx_artist_mesh_layers.md`. The measured game behind the rest of this skill is the contrast
-case (see "Two styles" below).
+Source: the `vfx-artist` repo (github.com/livingprowess-glitch/vfx-artist), its 11 breakdowns: StarStruck [SS],
+MeshFlipSUCCESS [MF], Startup [St], ShapeAndValue2 [SV2], ShapeAndValuePractice [SVP], Water [W], Dash [Da],
+arrow [Ar], spin [Sp], Up_Down, Wind_Smoke_OS. Every number below comes from a breakdown and is tagged with it.
+The repo's Crimson Eclipse showcase is **not** a source here: the repo marks it as never reviewed by the user.
+Per-layer data for every studied mesh: `vfx_artist_mesh_layers.md`. Runtime: `runtime/MeshLayers.lua`.
 
 ---
 
@@ -15,317 +15,146 @@ case (see "Two styles" below).
 
 | | Measured reference game (`mesh_vfx.md`) | House style (vfx-artist) |
 |---|---|---|
-| Mesh layers per effect group | median 4 (3 meshes, 3 durations) | **12-16 per hero hit** (StarStruck ~16 per stroke, Crimson Eclipse 14) |
-| What carries the read | particle stacks; meshes add a ring or two | **meshes carry shape, silhouette, direction, push-pull and residue**; particles carry the impact frame, hue sparkle, sparks, smoke |
-| Time structure | lifetimes ladder | **three mesh bands: hot 0.1-0.2 s, body 0.3-0.7 s, residue 1-2 s** |
+| Mesh layers per effect group | median 4 | about 16 per hit [SS], 7 per beat set [MF] |
+| What carries the read | particle stacks | meshes carry shape, direction, push-pull and residue; particles carry the impact frame, hue, sparkle, smoke |
+| Time structure | lifetimes ladder | three mesh bands: hot ≈ 0.2 s, body 0.4-0.7 s, residue 1-2 s [SS] |
 
-**Build the house style.** A hero ability (any hit you would put on a skill bar, any slam, charge, pillar or
-ultimate) is designed mesh stack first. Particles are added afterwards as accents to that stack. A design whose
-main shape is a particle card has failed this rule.
+Build the house style for hero abilities. Exceptions the references make themselves: projectile bodies are trails
+plus a head flare, not a mesh [Ar]; Up_Down and Wind_Smoke_OS use no meshes at all (hand-drawn particle rings).
 
-Exceptions the references themselves make:
-- **Projectile bodies** are trails plus a head flare, not a mesh (arrow: "a mesh arrow would be a 1-frame blur
-  anyway"). Meshes still own the muzzle, the charge and the impact.
-- **Crisp blades and crescents at size** are curved beams or meshes without stretched decals; never a small decal
-  stretched over a long mesh (it pixelates).
-- Two of the 11 references (Up_Down, Wind_Smoke_OS) use no meshes: hand-drawn particle rings and smoke studies.
-  That is a deliberate look, not the default.
+## 2. The mesh property model (read this before writing any layer)
 
-## 2. Budget per weight class
+A layer is a Model holding a `Start` part and an `End` part, both stored at Transparency 1 in the editor (only so the
+template is invisible). The runtime clones `Start` and drives it toward `End`. The Forge attributes the references
+use, and what each does:
 
-| Class | Mesh layers | Bands used | Particle roles (accents) |
-|---|---|---|---|
-| Light hit / M1 | 4-6 | hot + body | flash, sparks + twin |
-| Heavy hit | 8-12 | hot + body + short residue | flash, star, sparks + twin, smoke |
-| AoE slam / burst | 12-16 | all three, push-pull | flash, star, sparks + twin, lit dust + twin, grains, debris |
-| Charge / wind-up | 4-8, pulsed | body, re-emitted at Rate 5-10 | inward streaks + twin, specs |
-| Pillar / beam column | 4-8 | hold then snap | streaks, strobes |
-| Ultimate | 16-25 (two stacks) | all three, twice | everything above |
-
-Count dark twins: a black copy of a layer is a layer.
-
-## 3. The mesh layer
-
-A layer is one mesh animated from a start pose to an end pose (position, rotation, per-axis size, transparency)
-over its duration. Two ways to draw it:
-
-**A. Neon volume** (MeshPart or Part + SpecialMesh, Material Neon, `Color` grey/white/black): the shape itself
-is visible. Use for envelopes, swirls, hot crowns, needles, black masses.
-
-**B. Decal on mesh**: an invisible Part (Transparency stays 1) + `SpecialMesh` (FileMesh) + one or more `Decal`s.
-Only the decal fades. The decal gives texture detail (broken edges, streaks, spikes); the mesh gives the 3D shape and
-perspective. Use for every textured ring, dome, column and tube.
-- **HDR glow:** `Decal.Color3` above 1 blooms without Neon white-out. Seen values: 1.18-39.2. Bright-but-textured
-  around 2; hard bloom at 6-22; a **single channel overbright** for saturated glow, e.g. `(0.35, 0.47, 10)` blue,
-  `(1.96, 0, 39.2)` violet, `(6, 0.5, 1.1)` crimson.
-- **Black twin for free:** the same mesh and decal with `Color3 = (0,0,0)`. One ring texture gives white-hot,
-  tinted, HDR and black layers just by `Color3` (arrow).
-- **Faces:** put the decal on `Top` for flat rings and on `Top` + `Bottom` so it reads from above and below; on all
-  side faces for volumes.
-- **Negative `SpecialMesh.Scale`** on all axes turns the mesh inside out, so the decal draws on the inner wall: a
-  tube or ring seen from inside, or across from the far side.
-- **Animate `SpecialMesh.Scale`** (not `Part.Size`) so an axis can reach 0. `SpecialMesh.Offset` can be tweened too.
-- **Two decals at different `ZIndex`** on one mesh layer two hue temperatures (hot core, cool rim).
-- **Never stretch a small decal over a long or thin mesh.** Decal-on-mesh is for volumes where the texture sits
-  near its native scale.
-
-**C. Mesh flipbook:** decal-on-mesh where the decal's `Texture` steps through 16 frame ids across the layer's whole
-life (orb 16 frames over 1.3 s; water cone 16 over 0.5-0.6 s). A 3D flipbook: the mesh is the shape, the frames are
-the surface motion. Frame sets: `catalog/` decal flipbooks and the `decal_flipbooks` list in vfx-artist.
-
-Native size matters: a SpecialMesh's `Scale` multiplies the mesh's native size. Size a layer in studs with
-`Scale = wantedStuds / nativeSize`. `catalog/meshes.tsv` has `native_size` for 180 of 220 meshes (`pick.py mesh`
-prints it).
-
-## 4. How a layer moves (the rules that make meshes read)
-
-1. **Translucent volume.** Peak opacity 2-30 %: start transparency 0.7-0.97 (decals 0.8 -> 1). Only layers that live
-   at most 0.1-0.2 s may start near solid (0-0.3). Black decal twins start more opaque (0.4 or 0).
-2. **Anti-correlated, non-uniform scale is the motion.** One axis x0.02-0.4 while another grows x1.5-9:
-   ring -> needle, needle -> ring, column -> disc, lens -> dome, torus -> tube. **Kill a layer by thinning an
-   axis to 0 as well as fading it** (no pop). Uniform scale is the outdated bubble.
-3. **Shape eases out and finishes early:** at least 75 % of the change in the first 20-40 % of the life (Cubic, Quart
-   or Quint Out). Hot layers fade linearly while their shape eases; residue fades outCubic.
-4. **Every expansion rotates:** 40-195 degrees start -> end yaw; 135-195 degrees inside 0.15-0.2 s reads as motion
-   blur. Spin decays (5 -> 0.3, 135 -> 63 deg/s), never constant on hot layers. **Random initial yaw (0-360) on
-   every copy.** Plain clean rings may skip rotation; anything with streaks or breaks rotates.
-5. **Push-pull:** about half the layers travel forward or expand while the other half implode or travel back
-   (StarStruck 8 forward / 7 back). A shrinking flash runs together with an exploding ring.
-6. **Ground rings drop as they expand** (end below start: 1-2 studs small, 9-40 studs for big slams). **Rising
-   bands start under the floor** and twist about 165 degrees as they grow.
-7. **Pulse, don't tween once:** re-emit a ring template at Rate 5-10 for 0.3-1.4 s with random yaw, and give
-   copies a random duration (NumberRange) so they never fade in lockstep.
-8. **Stack shells at staggered durations and spin rates:** fast burst / mid swirl / slow ghost
-   (0.33 / 0.62 / 1.5 s at spin 9 / 15 / 3).
-9. **Nest two copies** offset in depth or at x0.75 for a stepped silhouette (warm inside, cool outside).
-10. **Speed is world-anchored stamps:** dash rings emitted at Rate 5 and left in place; their spacing shows the
-    velocity (60 studs/s -> one ring every 12 studs).
-11. **Throw directional shells along the action line**, lengthening while pinching (muzzle cone x5.5 long, x2.6
-    thin, 21 studs forward in 0.2 s). A ring expanding in place reads as an explosion instead.
-12. **Hold-then-snap for pillars and beams:** scale holds, then collapses on a strong ease-in
-    (Quint In, or bezier .95,.05,.795,.035). An ease-out pillar looks weak.
-13. **Stretch primitives x5-x7 on one axis** to invent shapes: a torus stretched Y x5 is a tube of crescent
-    streaks; a flat cone popped tall is erupting ground spikes.
-14. **Use broken geometry:** torn ribbons, wavy and tilted rings, twisted columns, crumpled shells. A perfect
-    closed sphere, ring or cylinder only appears for 1-3 frames or under a broken decal.
-
-## 5. Colour and value on meshes
-
-- Meshes carry **shape, not hue.** Bodies are grey Neon `#A3A2A5` / `#A2A2A2`, white only as a sheen at 0.9+
-  transparency, black Neon or black decals for mass and twins.
-- Hue comes from HDR decals, particles, beams and lights. **Saturated Neon only on 0.1-0.2 s hot meshes** (at most
-  two per hit). A glowing coloured shell uses a **mid-value** colour (`#2268A5`, not `#2F66FF`): bright hue + Neon
-  + low transparency blows out.
-- Every bright layer gets a dark twin (black decal, black Neon, Brightness 0), offset slightly in time (0.02 s),
-  rotation (30-40 degrees) or size (x1.1) so it shows as an edge.
-
-## 6. The three bands (what goes in each)
-
-| Band | Life | Start transparency | Typical layers | Job |
-|---|---|---|---|---|
-| **Hot** | 0.05-0.2 s | 0-0.3 (only band allowed near solid) | spike crown pop (drops, flattens 6x10 -> 30x3), needle lengthening 4 -> 36 while thinning to 0.1, black shell pancaking, saturated drill/cone, 1-frame air dome | the silhouette of the impact frame |
-| **Body** | 0.3-0.7 s | 0.5-0.8 (decals 0.6-0.8) | HDR decal rings and domes + black twins, grey Neon torn swirls rising and twisting 120-165 degrees, slam ring dropping and flattening + a pulse copy 0.1 s later, lens -> dome, rend column (torus Y x5) | mass, direction, push-pull |
-| **Residue** | 1-2 s | 0.9-0.96 | white sheen ring at 0.93, grey swirl ghost, slow decal swirl | afterimage while smoke settles |
-
-## 7. Recipes (exact numbers from the references)
-
-| Recipe | Mesh (native size) | Start -> end | Motion | Time, ease | Transparency |
-|---|---|---|---|---|---|
-| Sonic ring (needle -> disc) | short band wall 95063569401865 (50 x 5.87 x 50) | 3.8 x 7.5 x 3.8 -> 28 x 0.8 x 28 | along the strike axis | 0.2 s, Cubic Out | 0.7 -> 1, grey Neon |
-| Back needle | same mesh | 2.9 x 37 x 2.9 -> 22 x 1.1 x 22 | travels backward | 0.2 s | 0.7 -> 1 |
-| Slam ring | wavy ring 7430299023 | 8 x 4 x 8 -> 38 x 1 x 38 | drops 3.1 studs, yaw 0 -> 140 | 0.55 s, Cubic Out | 0.8 -> 1, grey Neon |
-| Slam ring pulse | same | 6 x 3 x 6 -> 30 x 0.8 x 30 | +0.1 s, yaw 60 -> 170 | 0.5 s | 0.86 -> 1 |
-| Torn swirl drop ring | 129778117978668 | 61 x 20 x 63 -> 93 x 0.9 x 96 | drops 9.5, rot 142, Rate 5 for 0.3 s, random yaw | 1 s | 0.9 -> 1 |
-| Spike crown pop (hot) | 102470267627424 | 6 x 10 x 6 -> 30 x 3 x 30 | drops 5, yaw 110 | 0.14 s | 0.2 -> 1, saturated Neon |
-| Hot needle | tall cylinder 137685697016553 (200 x 575 x 200) | 1.5 x 4 x 1.5 -> 0.1 x 36 x 0.1 | rises 16, yaw 60 | 0.18 s | 0.3 -> 1, saturated |
-| Black shell | crumpled shell 71849885439764 | 10 x 8 x 10 -> 36 x 2.5 x 36 | yaw -95 | 0.2 s | 0.35 -> 1, black Neon |
-| Rend column | torus 7722530552 + crescent decal 108886089477305, HDR (6, 0.5, 1.1) | 8 x 5 x 8 -> 11 x 26 x 11 | rises 6, yaw 100 | 0.45 s | decal 0.55 -> 1 |
-| Ground spike ring | flat cone 7423457269 (7.59 x 2.2 x 7.59) + thin ring decal 18280512172 | 12 x 1.2 x 12 -> 15 x 8 x 15 | yaw 40 | 0.3 s | decal 0.5 -> 1 |
-| Shock dome + black twin | dome 8501563708 (37.79 x 50 x 50, height is X: rotate 0,0,90) + spiky decal 14277319792 | 1 x 10 x 10 -> 9 x 30 x 30 | yaw 120 (twin -50, +0.02 s, x1.1) | 0.32 s / 0.38 s | 0.6 / 0.7 -> 1 |
-| Lens -> dome | dome 8501563708 + swirl blades decal 15249897265, HDR 10 | lens (Y 0.1) -> dome (Y 0.33-0.5) | drops 3.3-10 | 0.2 s | decal 0.8 -> 1 |
-| Charge band (rising) | torn swirl 4681227436 | 7 x 3 x 7 -> 5 x 11 x 5 | rises from -2 to +2.5, yaw 165, **Quad In** | 0.6 s | 0.82 -> 1, grey |
-| Counter band | 113322248153294 | 9 x 2 x 9 -> 6 x 9 x 6 | +0.12 s, yaw -140, Quad In | 0.5 s | 0.88 -> 1 |
-| Implode hoop | vertical hoop 18434669670 (thin on X: size (thin, d, d)) | 1.2 x 26 x 26 -> 0.3 x 34 x 1 | ring -> needle, yaw 90, Quad In | 0.25 s | 0.8 -> 1 |
-| Sheen ring (residue) | 129778117978668 | 14 x 7 x 14 -> 48 x 0.6 x 48 | drops 3.8, yaw -150 | 1.2 s, Quart | 0.93 -> 1, white |
-| Swirl ghost (residue) | 6351288405 | 20 x 3 x 20 -> 40 x 1.5 x 40 | rises 1, yaw 120 | 1.6 s, Quint | 0.9 -> 1, grey |
-| Muzzle shell | dome 8501563708 + decal on Top | (.21, .31, .32) -> (1.15, .12, .12) scale | 21 forward / 12 up along the shot | 0.2 s | decal 0.8 -> 1 |
-| Shock column hold-snap | cylinder 137685697016553 / twisted 106381405601872, 16-frame decal flipbook | scale (0.13, 0.2, 0.13) -> (0, 0.1, 0) | holds, then snaps | 1 s, bezier .95,.05,.795,.035 | decal |
-| Dash stamp | vertical hoop 18434669670 | diameter x1.92, thickness 1.18 -> 0.001 | flung 13.5 back, left in world at Rate 5 | 0.3 s | 0.8 -> 1 |
-
-A full hero hit is several of these at once, e.g. Crimson Eclipse's impact frame: spike crown + hot needle + black
-shell (hot); slam ring + pulse, rend column, spike ring, shock dome + black dome (body); sheen ring + swirl ghost
-(residue); plus charge bands and an implode hoop before it.
-
-## 8. Mesh library by role
-
-Pick with `python tools/pick.py mesh <words> --family <family>` and read the sheet. Native sizes and axes:
-
-| Role | Meshes (native size; thin axis) |
-|---|---|
-| Thin flat rings | 7472102456 flat thin ring; 7430299023 wavy (Y thin); 7722530552 torus (1.95 x 0.26 x 1.95); 750305703 wire hoop |
-| Vertical hoops | 18434669670 (0.27 x 2 x 2, X thin); 8089863097 (0.05 x 2.45 x 2.45, X thin) |
-| Short band walls / open bands | 95063569401865 (50 x 5.87 x 50); 12070899434 (2.41 x 0.38 x 2.41) |
-| Torn swirls / wind ribbons | 4681227436; 113322248153294; 6351288405; 74181482131152 (mass, 49 x 42 x 50); 113793875136271; 129778117978668; 7211026250; 76812637992657 |
-| Cones / funnels / vases | 103992871225921; 125349505454888 (15.1 x 10 x 15.1); 117825344749393; 7423457269 flat cone (7.59 x 2.2 x 7.59) |
-| Domes / hemispheres / lens | 8501563708 (37.79 x 50 x 50, height on X); 122638957149603 (200 x 100 x 200); 136867373491158 bowl; 9729834399 lens (50 x 8.84 x 50) |
-| Spheres | 137603874842453 (200); 81705790953891 faceted (10.6); 127337314726509 egg dome |
-| Columns / twisted | 137685697016553 (200 x 575 x 200); 106381405601872 (314 x 872 x 314); 119075613348711 crumpled wrap |
-| Spikes / crowns | 102470267627424 spike crown; 4316118084 wide crown (50 x 23 x 50); 14656986703 side spike burst (height on X); 5139788115 rock spikes |
-| Shells / debris | 71849885439764 crumpled shell (3.4 x 3 x 3.2); 117547468732069 ground tiles |
-
-Decals for meshes (all graded in `catalog/textures.tsv`, role `mesh texture` / `decal image`): spike bursts 9581481497,
-9572542664, 14277319792, 9622368924; swirl/vortex rings 88983666349740, 84938636872942, 10423614733, 14261953171,
-15249897265; crescent-fragment rings 15190416756, 108886089477305; soft ring 74266965397559; thin ring 18280512172;
-flower burst 14101024770; vertical streaks 13530571563; lightning-flame blobs and arc clusters (the `decal_lightning_*`
-set) for electric shells.
-
-## 9. Runtime contract for mesh layers
-
-Template: a Model per layer holding `Start` and `End` (identical meshes, posed in place, both stored at
-Transparency 1). Attributes on the Model:
-
-| Attribute | Meaning | Default |
+| Property | What it does | Values seen |
 |---|---|---|
-| `Duration` (number or NumberRange) | shape time; a range is rolled per copy | 0.5 |
-| `EmitDelay` | seconds after the effect fires | 0 |
-| `Easing` | shape easing "Style,Direction" | `Cubic,Out` |
-| `FadeEasing` | transparency easing | `Linear,Out` for hot (Duration <= 0.2), else `Cubic,Out` |
-| `StartTransparency` / `EndTransparency` | applied to the decals if the Start part has any, else to the part | 0.8 / 1 |
-| `RandomYaw` | random 0-360 degrees about the layer's own Y on each copy | true |
-| `Rate`, `EmitDuration` | re-emit copies at this rate for this long (pulsing) | none |
-| `Hold`, `Snap` | keep the end pose this long, then collapse the thin axes to 0 on Quint In over `Snap` | 0 / 0.12 |
-| `Flipbook` | space-separated decal frame ids, stepped across the whole life | none |
+| `Part_CFrame` / `Part_Size` Start→End | pose and footprint. Default curve **outCubic** `bezier(.215,.61,.355,1)` | all [SS] |
+| `Mesh_Scale` Start→End | `SpecialMesh.Scale` for decal layers: multiplies the mesh's native size; **may be negative**; can reach 0 on an axis | [MF] [Ar] [SS] |
+| Size vs scale curves | footprint (`Part_Size`) eases gentler, `bezier(0,0,.58,1)`, than the mesh scale (outCubic), so footprint and band thickness ease differently | [Ar] |
+| `Mesh_Scale_Curve` for pillars | `bezier(.95,.05,.795,.035)`: holds nearly full, then snaps to 0 | [MF] |
+| `SpecialMesh.Offset` | tweened too: StarStruck's wind decal Offset Y 0.21 → −5.23 | [SS] |
+| `Part_Transparency_Start/End` | **missing Start means 0, fully visible** | [SS] |
+| Transparency curve | hot (≤ 0.2 s) layers **linear**; everything else outCubic; fade-in curves exist: `1 → 0.825 → 1` [W], overshoot `bezier(.321,1.2,.747,1.006)` that flashes nearly invisible early, settles, then fades [Sp] | |
+| `Part_RotSpeed_Start/End` | continuous spin about the mesh's own axis, **on top of** the Start→End rotation, decaying: 5 → 0.3 [SS], 9 → 0, 15 → 0 [Sp], 40 → 0 [Ar], constant 10 [SS W4], −10 [Ar pillars]. Treat as rad/s | |
+| `Min/MaxInitRot` | random initial rotation per axis on every copy: Y 0-360 for rings [MF][SS]; **X 360 for the 8501563708 band**, whose axis is X [Ar] | |
+| `SpreadAngle` | random tilt of each copy: (10,10) [SS cone], (5,5) [SS needle], (0,90,0) extra yaw [Sp] | |
+| `EffectDuration` | number or **NumberRange** (random per copy: black shell 0.2-0.5 [SS]) | |
+| `Rate` + `EmitDuration` | re-emit the layer: Rate 5 × 0.3 s gives 1-2 copies at different angles [MF]; Rate 5-6 for 1.4 s pulses rings [Ar]; Rate 5 world-anchored stamps [Da] | |
+| `EmitDelay` | baked per layer; a big effect is a repeated unit with delays written on every child [SS] | |
 
-The runtime clones `Start`, applies a random yaw, tweens `Size`/`CFrame` (MeshPart) or `SpecialMesh.Scale` +
-`CFrame` (decal-on-mesh) toward `End`, fades decals (or the part) on the fade easing, optionally pulses, holds,
-snaps and steps flipbook frames, then destroys the clone. Original reference implementation:
+**Neon volume** (MeshPart or Part+SpecialMesh, Material Neon): colour **white, default grey `#A3A2A5` / `#A2A2A2`,
+or black**. Saturated Neon only on hot ≤ 0.2 s layers, and only two of them in StarStruck's 16 (orange drill
+`#FF8D60`, blue cone `#6078FF`) [SS]. "Meshes are white Neon: no hue, only shape" [MF]. A coloured glowing shell is
+mid-value (`#2268A5`, not `#2F66FF`) [SVP]. `DoubleSided` on open shells and cones [SS].
 
-```lua
---!strict
--- MeshLayers.luau: plays Start/End mesh layers (Neon volume or decal-on-mesh) the house way.
-local TweenService = game:GetService("TweenService")
-local RunService = game:GetService("RunService")
+**Decal on mesh**: an invisible Part (Part_Transparency 1 → 1 throughout) + `SpecialMesh` (FileMesh) + a `Decal`.
+Only the decal's transparency animates [SS][Ar][Da][St][SVP].
+- **One decal on one face**: `Face Top` on the streak decals [SS W2], `Face Right` on the wind ring [SS Wind], `Face Top`
+  on the muzzle shells "so the texture projects along the shot" [Ar], **Top and Bottom** only when a flat ring must
+  read from above and below [SVP]. Do not stamp a decal on every face.
+- **HDR `Decal.Color3`**: 21.78 blooms even at 0.8 transparency; 1.96 is "bright but textured"; one channel
+  overbright gives a saturated glow without white-out: (0.35, 0.47, 10) blue [SS], (0.80, 3.92, 0.78) green [Ar],
+  (1.96, 0, 39.2) violet [MF]. `(0,0,0)` is the black twin of the same mesh and texture [Ar][SS].
+- **Decal start transparency**: 0.8 typical, 0.6-0.85 range; black decals start more opaque (0.4 or 0); default 0
+  when not set [SS][Ar].
+- **Two decals at different `ZIndex`** on one mesh layer two hue temperatures (hot core, cool rim) [MF].
+- **Negative `SpecialMesh.Scale` on all three axes** turns the mesh inside out so the decal draws on the inner wall,
+  facing the camera across the ring or from inside the tube [Ar][SS].
+- Alternatives: `SurfaceAppearance` AlphaMode Transparency with a Color on a MeshPart [Da]; a painted prop's own
+  `TextureID` [Sp lotus].
 
-local MeshLayers = {}
-local rng = Random.new()
+**Mesh 8501563708 is a band/ring with its axis on X**, not a dome. The references turn its parts `(0, 180, −90)` so
+mesh-X is world-up and `Scale.X` is the band height, and use negative scales [Ar]. It appears 52 times in arrow and
+in every decal-on-mesh effect, driven only by scale and decal colour.
 
-local function attr(i: Instance, name: string, default: any): any
-	local v = i:GetAttribute(name)
-	if v == nil then return default end
-	return v
-end
+**Mesh flipbook**: the Start decal steps through 16 frame ids across the whole EffectDuration (`FlipbookEnabled`,
+`FlipbookTextures`, `Flipbook_Change_Duration` = EffectDuration) [MF]; water cones play 16 frames over 0.5-0.6 s [W].
+Frame sets are in the repo's `reference/assets/decal_flipbooks.tsv` (orb, cylinder, water).
 
-local function easing(text: string): (Enum.EasingStyle, Enum.EasingDirection)
-	local s, d = string.match(text, "^(%a+),(%a+)$")
-	local ok1, style = pcall(function() return (Enum.EasingStyle :: any)[s] end)
-	local ok2, dir = pcall(function() return (Enum.EasingDirection :: any)[d] end)
-	return (ok1 and style) or Enum.EasingStyle.Cubic, (ok2 and dir) or Enum.EasingDirection.Out
-end
+## 3. Rules (each with its evidence)
 
-local function duration(layer: Instance): number
-	local d = attr(layer, "Duration", 0.5)
-	if typeof(d) == "NumberRange" then return rng:NextNumber(d.Min, d.Max) end
-	return d
-end
+1. **About 16 mesh layers per hit, in three bands**: hot (0.2 s, starting fully visible), body (0.4-0.7 s), residue
+   (1-2 s, starting at 0.9-0.96 and living 5-10× longer) [SS].
+2. **0.1 s mesh = impact frame; 1 s mesh = follow-through; fire both together** [MF].
+3. **Solid only for a handful of frames**: transparency 0 for ≤ 0.2 s [SS], 0.2 for 0.15 s [St], 0 for 0.05 s [W].
+   Everything else peaks at 2-30 % opacity: 0.7-0.97 start [MF][W][Da][St].
+4. **Anti-correlated non-uniform scale is the motion**: ring → needle (cross ×7.4, length ×0.1), needle → ring,
+   column → disc (XZ ×3.3 while Y ×0.21) [SS][W]. Kill a layer by thinning an axis to 0 as well as fading [Da].
+5. **Shape front-loads**: 75 % of the change in the first 20-40 % of the life [W]; outCubic everywhere [SS].
+6. **Every swirl twists and spins**: Start→End rotation 40-165° [SS], 135-195° inside 0.15-0.2 s reads as motion blur
+   [St]; RotSpeed decays (5 → 0.3) or is a slow constant on residue; random initial yaw on every copy [SS][MF].
+7. **Push-pull**: about 8 layers travel forward, about 7 travel back or implode [SS].
+8. **Ground rings drop as they expand** (End below Start, 9.5-40 studs) and flatten to a disc [MF]. **Rising
+   pillars start under the floor** (−10.6…−16 → +11.6…+22.1) [Ar]; shells start ~2.2 studs below and rise [Sp].
+9. **Pulse rings by re-emitting at a Rate** with random rotation, not one tween [Ar][MF].
+10. **Stack shells with staggered durations and spin rates**: 0.325 / 0.62 / 1.5 s at RotSpeed 9 / 15 / 3 [Sp].
+11. **Nest two copies** at ×0.75 and 1.2 studs lower: warm inside, cool outside [SVP].
+12. **Stretch primitives ×5-×7 on one axis** to invent shapes: torus → shock column, flat cone → erupting spikes [SV2].
+13. **Throw directional shells along the action line**, lengthening ×5.5 while pinching ×2.6 [Ar].
+14. **Speed = world-anchored stamps at Rate 5** [Da].
+15. **Every bright layer has a dark twin**: black Neon shell under bright cones, black decal swirl travelling the
+    other way, black band copy [SS][Ar].
 
-local function decalsOf(part: BasePart): { Decal }
-	local list = {}
-	for _, c in part:GetChildren() do
-		if c:IsA("Decal") then table.insert(list, c) end
-	end
-	return list
-end
+## 4. Recipes (exact, from the breakdowns)
 
-local function playOnce(layer: Model, parent: Instance)
-	local s = layer:FindFirstChild("Start") :: BasePart
-	local e = layer:FindFirstChild("End") :: BasePart
-	if not (s and e) then return end
-	local time = duration(layer)
-	local shapeStyle, shapeDir = easing(attr(layer, "Easing", "Cubic,Out"))
-	local fadeStyle, fadeDir = easing(attr(layer, "FadeEasing", if time <= 0.2 then "Linear,Out" else "Cubic,Out"))
-	local yaw = if attr(layer, "RandomYaw", true) then CFrame.Angles(0, rng:NextNumber(0, 2 * math.pi), 0) else CFrame.identity
+Sizes are studs for Neon layers, `SpecialMesh.Scale` for decal layers. Scale whole recipes by one factor k.
 
-	local part = s:Clone()
-	part.CFrame = s.CFrame * yaw
-	local goalCF = e.CFrame * yaw
-	local decals = decalsOf(part)
-	local t0, t1 = attr(layer, "StartTransparency", 0.8), attr(layer, "EndTransparency", 1)
-	for _, d in decals do d.Transparency = t0 end
-	if #decals == 0 then part.Transparency = t0 end
-	part.Parent = parent
+| Recipe | Mesh | Start → End | Motion | Time | Transparency | Src |
+|---|---|---|---|---|---|---|
+| Spike crown pop | 102470267627424, white Neon | 28.5×52.7×26.9 → 106×84×100 | drops 40, rot 118 | 0.1 s | 0.7 → 1 | MF |
+| Torn swirl drop ring | 129778117978668, white Neon | 61×20×63 → 93×0.9×96 | drops 9.5, rot 142, Rate 5 × 0.3 s, init Y 0-360 | 1 s | 0.9 → 1 | MF |
+| Shell pancake | 71849885439764 | 58×63×54 @y+31 → 121×11.6×125 | rot 183 | ~1 s | 0.9 → 1 | MF |
+| Hot drill | 5922911630, Neon `#FF8D60`, DoubleSided | 31×17×31 → 12×54×12 | along the strike 10 → 37, rot −90 → +30, RotSpeed 5 → 0.3, init Y 0-360 | 0.2 s | 0 → 1 linear | SS |
+| Inner drill | same, `#6A85FF` | 21×16×21 → 10×53×10 | +165, same spin | 0.4 s | 0 → 1 linear | SS |
+| Reverse drill (residue) | same, white | 15×59×15 → 31×14×31 | travels back 32 → 12, −45 | 1 s | 0.95 → 1 | SS |
+| Pinch cone | 113322248153294, Neon `#6078FF`, DoubleSided | 42×20×42 → 5.6×22×5.6 | forward 11 → 30, 180 flip, Spread (10,10) | 0.2 s | 0 → 1 outCubic | SS |
+| Imploding plate | same, grey | 54×11×54 → 1.7×2.7×1.7 | 180, Spread 10 | 1 s | 0.9 → 1 | SS |
+| Black mass | 74181482131152, black Neon, DoubleSided | 14×6×15 → 44×17×46 | 180 | 0.2-0.5 random | 0.6 → 1 | SS |
+| Sonic ring | 95063569401865, grey, DoubleSided | 3.8×7.5×3.8 → 28×0.8×28 | | 0.2 s | 0.7 → 1 | SS |
+| Speed needle snap-back | same | 2.9×37×2.9 → 22×1.1×22 | travels back 39 → 16, Spread 5 | 0.2 s | 0.7 → 1 | SS |
+| Envelope | 87273433428492, grey | 20×8×22.5 → 58×71×65 | forward 10 → 25, +50 → −90 | 1 s | 0.5 → 1 | SS |
+| Long spin (residue) | 4681227436, white | 31×26 → 57×48 | RotSpeed 10 | 2 s | 0.963 → 1 | SS |
+| Back-rushing swirl | same | 20×8 → 65×42 | travels back 38 → 14, Spread 5, RotSpeed 10 | 0.5 s | 0.9 → 1 | SS |
+| Wind ring decal | 122638957149603, scale −(0.018, 0.011, 0.018) → −(0.249, 0.261, 0.249), Offset Y .21 → −5.23 | decal 84938636872942 Face Right, Color3 21.8 | −45 | 0.2 s | decal 0.8 → 1 | SS |
+| Slow wind decal | 103992871225921, scale −(0.001, 0.015) → −(0.271, 0.114), Offset Y 0 → −8.14 | decal 74266965397559, 21.8 | −135 | 1 s | decal 0.7 → 1 | SS |
+| Blue slash streak | 8501563708, scale (0.92, 1.37, 1.33) → (2.81, 0.23, 0.22) | decal 9581481497 Face Top, (0.35, 0.47, 10) | forward 23 → 34, +40 | 0.5 s | decal 0 → 1 | SS |
+| Black decal swirl | 136867373491158, scale (0.9, 3.4) → (5.65, 15.3) | decal 13530571563, black | back 48 → 27, RotSpeed 3 | 0.7 s | decal 0 → 1 | SS |
+| Sonic hoop (dash) | 18434669670 (X thin), Neon | 1.18×8.2×8.2 → 0.001×15.7×15.7 | flung 13.5 back, Rate 5 | 0.3 s | 0.8 → 1 | Da |
+| Kick-off crown | 7472102456, Neon `#F8F8F8`, DoubleSided | 3.46×1.49×3.86 → 24.5×1.3×25.9 | 17.5 back | 0.7 s | 0.8 → 1 | Da |
+| Implosion pinch | 76812637992657, SurfaceAppearance `#FF2403` | 19.6×9.3×18.5 → 0.38×19×0.36 | yaw −75 → 180, Rate 5 | 0.1 s | default | Da |
+| One-frame hoop slam | 8089863097 (X thin), white Neon | X 10 → 1.8, YZ 2.3 → 18.8 | | 0.05 s | 0 → 0.988 | W |
+| Column → disc | 7430299023, `#A2A2A2` Neon | XZ 6.5 → 21.6, Y 15.6 → 4.5 by 19 % → 3.3 | | 0.6 s | 1 → 0.825 → 1 (fade-in) | W |
+| Flash dome then lingering dome | 8501563708 + decal 14277319792 | YZ 0.22 → 0.71 / 0 → 0.99 | | 0.1 s white, then 0.6 s tinted | 0 → 1 | W |
+| Torn wind ring | 6351288405, Neon | 5.7×3.7×6.3 → 24.7×15.2×27.3 | rot 135 → −30, Y −1 | 0.2 s | 0.93 → 1 | St |
+| Funnel | 125349505454888 + TextureID 108085242936725 | 5×0.43×5 → 27×2.5×27 | rot 135 → 0 | 0.15 s | 0.2 → 1 | St |
+| Lens → dome ×2 | 8501563708 + decal 15249897265, HDR 10 | scale (0.41, 0.10, 0.10) → (0.37, 0.51, 0.50), Y −3.3; twin (0.56, 0.10, 0.10) → (0.18, 0.33, 0.32), Y −10 | | 0.2 s | decal 0.8 → 1 | St |
+| Shock column | torus 7722530552 + decal 108886089477305, HDR 1.96 | scale (22.8, 23.5, 10.2) → (39.8, 118.75, 17.8) | rises 10.5 | 0.6 s | | SV2 |
+| Erupting spike ring | flat cone 7423457269 + decal 18280512172, HDR 3.9 | scale (2.5, 1.06, 5.8) → (3.4, 7.8, 8.0) | drops 3.5 | | | SV2 |
+| Air dome | 8501563708 + decal 14277319792, `#C8C8C8` | scale (0.90, 0.78, 0.73) → (0.74, 1.28, 1.20) | | 0.1 s | | SV2 |
+| Nested shells | 6351288405 Neon, outer `#2268A5`, inner `#FF5B1A` ×0.75, 1.2 lower | 6.63×9.53×7.33 → 38.8×9.13×42.9 | rot (0,180,180) → (0,−76,180): +104 yaw | | 0.6 → 1 | SVP |
+| Lens shockwave | 9729834399 + 2 decals 10423614733 Top and Bottom, HDR 1.176 | 13.5×1.49×13.5 → 43.5×10.3×43.5 | yaw 180 → −94, drops 1.4 | | decal 0.8 → 1 | SVP |
+| Pulsing band | 8501563708 turned (0,180,−90), negative scale, decal 14261953171, 21.78 | −(0.053, 0.303, 0.293) @y −1.6 → −(0.394, 0.733, 0.709) @y +3.3 | yaw 180 → 15, Rate 5-6 × 1.4 s, MaxInitRot (360,0,0) | 0.7 s | decal 0.8 → 1 | Ar |
+| Ring from nothing | same, decal 14101024770, 21.78 | 0 → −(0.155, 0.387, 0.375) | | 0.45 s | decal 0.8 → 1 | Ar |
+| Ring column from under the floor ×3 | same, decal 15190416756; 21.78 / black / tinted | 4.6-6.6 → 35-50 wide | y −10.6…−16 → +11.6…+22.1, RotSpeed −10 | 0.6 s | 0.85 / 0.4 / 0 → 1 | Ar |
+| Muzzle shell | 8501563708 + decal 9572542664 Face Top, 6.10 | (0.208, 0.312, 0.317) → (1.152, 0.119, 0.12) | 21 forward, 12 up along the shot | 0.2 s | 0.98 → 1 | Ar |
+| Swirl shell trio | 113793875136271 / 4681227436 ×2, white | ×1.2 wide ×2.35 tall / ×2.16 wide ×1.5 tall | rise 2.2-2.6 from below, RotSpeed 9 → 0 / 15 → 0 / 3 | 0.325 / 0.62 / 1.5 s | 0.95 / 0.9 overshoot / 0.92 → 1 | Sp |
+| Charge orb | 137603874842453 + decal flipbook (16 frames), HDR (5.88, 1.96, 5.88) + ZIndex-2 copy (1.96, 0, 39.2) | scale 0.067 → 0.113 (×1.7) | light `#862FFF` Brightness 5000 Range 15 | 1.3 s outCubic | | MF |
+| Beam pillar | 137685697016553 / 106381405601872 + 16-frame decal flipbook | scale (0.13, 0.2, 0.13) → (0, 0.1, 0) | hold then snap `bezier(.95,.05,.795,.035)` | 1 s | | MF |
 
-	local shape = TweenInfo.new(time, shapeStyle, shapeDir)
-	local fade = TweenInfo.new(time, fadeStyle, fadeDir)
-	local mesh = part:FindFirstChildOfClass("SpecialMesh")
-	local endMesh = e:FindFirstChildOfClass("SpecialMesh")
-	TweenService:Create(part, shape, if mesh then { CFrame = goalCF } else { CFrame = goalCF, Size = e.Size }):Play()
-	if mesh and endMesh then
-		TweenService:Create(mesh, shape, { Scale = endMesh.Scale, Offset = endMesh.Offset }):Play()
-	end
-	for _, d in decals do TweenService:Create(d, fade, { Transparency = t1 }):Play() end
-	if #decals == 0 then TweenService:Create(part, fade, { Transparency = t1 }):Play() end
+## 5. Checklist
+- [ ] Every layer is a recipe above (scaled by one k), or a variation you can name against one.
+- [ ] Neon colours are white / grey `#A3A2A5` / black, except at most two ≤ 0.2 s hot layers.
+- [ ] Hot layers start at 0 (or the recipe's value) and fade linearly; residue starts at 0.9-0.96.
+- [ ] Decal layers: invisible part, one decal face (Top+Bottom only for flat rings), HDR colour, decal fades from 0.6-0.85.
+- [ ] 8501563708 is turned so X is up and uses negative scale for band and ring layers.
+- [ ] Swirls carry RotSpeed and a random initial rotation; rings drop; pillars rise from under the floor; half the
+      layers travel back or implode.
+- [ ] Remove every particle in your head: shape and direction still read from the meshes.
 
-	local frames = string.split(attr(layer, "Flipbook", ""), " ")
-	if #decals > 0 and #frames > 1 then
-		local started = os.clock()
-		local conn
-		conn = RunService.RenderStepped:Connect(function()
-			local k = math.clamp((os.clock() - started) / time, 0, 0.999)
-			local id = frames[math.floor(k * #frames) + 1]
-			for _, d in decals do d.Texture = "rbxassetid://" .. id end
-			if not part.Parent or k >= 0.999 then conn:Disconnect() end
-		end)
-	end
-
-	local hold, snap = attr(layer, "Hold", 0), attr(layer, "Snap", 0.12)
-	task.delay(time + hold, function()
-		if not part.Parent then return end
-		if hold > 0 then -- collapse to a line: thin axes to 0 on a strong ease-in
-			local info = TweenInfo.new(snap, Enum.EasingStyle.Quint, Enum.EasingDirection.In)
-			if mesh then
-				TweenService:Create(mesh, info, { Scale = mesh.Scale * Vector3.new(0, 1, 0) }):Play()
-			else
-				TweenService:Create(part, info, { Size = part.Size * Vector3.new(0.01, 1, 0.01) }):Play()
-			end
-			task.delay(snap, part.Destroy, part)
-		else
-			part:Destroy()
-		end
-	end)
-end
-
--- Plays one layer: once, or pulsed at Rate for EmitDuration (each copy with its own yaw and duration).
-function MeshLayers.play(layer: Model, parent: Instance)
-	task.delay(attr(layer, "EmitDelay", 0), function()
-		if not layer.Parent then return end
-		local rate, window = attr(layer, "Rate", 0), attr(layer, "EmitDuration", 0)
-		if rate > 0 and window > 0 then
-			for i = 0, math.floor(rate * window) - 1 do
-				task.delay(i / rate, function()
-					if layer.Parent then playOnce(layer, parent) end
-				end)
-			end
-		else
-			playOnce(layer, parent)
-		end
-	end)
-end
-
-return MeshLayers
-```
-
-Authoring helper for code-built templates: give each layer `{mesh, decal?, glow?, from = {cf, size}, to = {cf, size},
-time, delay, t0, ease}`; build `Start` and `End` as a Part + SpecialMesh (`Scale = size / native`) with the decal on
-`Top` (flat) or all faces (volume), or as a MeshPart (`Size = size`) for Neon volumes. Keep templates at
-Transparency 1.
-
-## 10. Checklist for a mesh-led effect
-- [ ] The mesh stack was designed first, as a band table (hot / body / residue), before any emitter.
-- [ ] Layer count meets the budget for the weight class (section 2), dark twins included.
-- [ ] At least three different meshes; at least one decal-on-mesh layer; at least one Neon volume.
-- [ ] Every layer scales non-uniformly and moves; every streaked or broken layer rotates 40-195 degrees with a random
-      start yaw; ground rings drop, rising bands start under the floor.
-- [ ] Only 0.1-0.2 s layers start near solid; everything else starts at 0.7-0.97 (decals 0.6-0.8).
-- [ ] Hue lives in HDR decals and particles; meshes are grey, white sheen or black.
-- [ ] Particles only add the impact frame, sparks, smoke, debris and strobes. Remove every particle and the
-      effect's shape and direction should still read.
+## 6. Runtime
+`runtime/MeshLayers.lua` plays this model: one RenderStepped loop; CFrame and Part.Size and SpecialMesh.Scale/Offset
+each on their own curve; transparency keyframes (fade-in supported) on decals or the part; decaying RotSpeed
+integrated about the mesh's axis; MaxInitRot and SpreadAngle; NumberRange durations; Rate pulses; decal flipbooks;
+hold-then-sink for props. Template attributes are documented at the top of the file.
