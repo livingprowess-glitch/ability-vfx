@@ -1,0 +1,310 @@
+id	uses	effects	role_guess	classes	flipbook	LE_values	Br_median	life_median	size_peak_median	emitter_names	catalog_name	catalog_grade
+12386363554	24	VFX,claw_ability,idfk,vfx(lower)	?	ParticleEmitterx24		0	15	1	1	2		
+109440284900004	21	VFX,claw_ability,idfk,vfx(lower)	wind	ParticleEmitterx21	4x4/OneShot	0,0.2,1	1	1.92	12.763	ParticleEmitter; winds	flip_wind_swirl_white_brush_4x4	A
+14641036736	21	claw_ability,idfk	fire	ParticleEmitterx21	4x4/OneShot	0	1	1.5	2	FLAME PARTICLE		
+16708557658	19	claw_ability	?	ParticleEmitterx19	4x4/OneShot	-1,0	15	0.7	1.25	Images/3222		
+12991508490	18	claw_ability,fire_slash,idfk	slash	Beamx17,ParticleEmitterx1		0,0.3,0.5	8	2	6.044	Beam Slash 1; Beam Slash 2; Beam Slash 3; slash	beam_slash_outer_ink_dark	B
+132896267631926	17	VFX,claw_ability,fire_slash,idfk	slash	ParticleEmitterx2,Trailx4,Beamx11		0,3	15	0.85	6.375	Beam Slash 1; Beam2		
+11858203067	17	claw_ability,idfk	?	ParticleEmitterx17	4x4/OneShot	0	1	0.3	1	Black1; Dark1	flip_burst_clumps_fading_4x4	A
+16845151306	17	claw_ability,idfk	?	ParticleEmitterx17	4x4/OneShot	0,1	10	0.5	1.2	purp; red		
+77024587778878	17	claw_ability,idfk	spark	ParticleEmitterx17		0	15	1.5	0.15	RedSpec; spec	pe_glow_big_soft_blob	B
+8216160845	16	VFX	?	Decalx16						Decal		
+15415212938	12	VFX,fire_slash	smoke	ParticleEmitterx12	4x4/OneShot	0,0.3,0.7	0.58	1	4.8215	Billowing; Billowing360; Billowingsquashed; fast; smokeskib	flip_smoke_billow_detailed_4x4	A
+74505180922435	12	VFX	wind	Trailx4,Beamx8		0	1			Beam; Wind		
+137097904100100	12	VFX,idfk	?	Beamx12		0,1	1			Beam		
+85772363699785	12	claw_ability,idfk,vfx(lower)	?	Beamx12		1	1			Beam; Beam100		
+14525931482	12	claw_ability	wind	ParticleEmitterx12		0	1	0.9	8	Images/winddd_00015		
+102929865519087	11	VFX,claw_ability,vfx(lower)	glow	ParticleEmitterx11		0.1,1	0.1	1.512	20.022	gradient		
+10859315454	11	VFX,claw_ability,fire_slash,vfx(lower)	slash/wind	ParticleEmitterx11		1	1	1.516	10.941	360 Slash; swirl wind; swirls; winds	pe_wind_ring_thin_twin_arcs	B
+18140248952	10	VFX,fire_slash	flash	ParticleEmitterx10	4x4/OneShot	0,0.6,1	9	0.175	12.284	Circular Smack	flip_impact_pop_square_to_ring_4x4	B
+128598236397646	10	claw_ability,idfk	?	Decalx10						Decal	decal_swirl_cartoon_cloud_curls_colored	C
+15419184068	10	fire_slash	spark	ParticleEmitterx10		0	15	1.5	2.5	OffCentered Spec 1		
+84849028410631	10	fire_slash	?	ParticleEmitterx10	4x4/OneShot	0	17.5	1.089	1.5	1; 6		
+109839180247874	10	fire_slash	fire	ParticleEmitterx10	4x4/OneShot	0	15	1.037	1.639	Fire124		
+116535655897049	9	VFX,claw_ability,fire_slash,idfk	smoke	ParticleEmitterx9		0.1,0.3,0.4	1	0.75	4.67	Smoke; black smoke; darksmoke; rizzsmoke; smok	pe_smoke_dense_soft_grey	B
+8527116276	9	VFX,fire_slash	smoke	ParticleEmitterx9		0	15	1	12	Images/12302665387_2; big; smokeskib	pe_smoke_puff_large_fluffy	A
+88867995909352	9	VFX,claw_ability,vfx(lower)	wind	ParticleEmitterx9	4x4/OneShot	0	1	0.377	16.471	winds	flip_smoke_ring_puff_top_row_4x4	C
+92411870095278	9	fire_slash	fire	ParticleEmitterx9	4x4/OneShot	0	25	1.452	1	Candle Flame		
+123447873199405	9	fire_slash	fire	ParticleEmitterx9	4x4/OneShot	0	15	0.622	1.639	Fire Dispersing		
+16845756972	9	fire_slash	fire	ParticleEmitterx9	4x4/OneShot	0	15	0.83	1.639	Fire11		
+13348146849	8	VFX,fire_slash	?	Decalx8						Decal	pe_ring_soft_blurry_donut_thick	C
+16510042588	8	VFX	?	Beamx8		0	3			Images/Mid stri[		
+129799098294780	8	VFX,idfk	slash/flash	ParticleEmitterx1,Trailx4,Beamx3		0	15	0.1	11.25	Beam; Beam Slash; Images/IMPACT_SLASH_00000		
+16892305780	8	VFX,claw_ability,idfk,vfx(lower)	?	ParticleEmitterx8		-5,-1,0	15	0.063	20.846	Images/133; Images/133_orange	pe_spiky_star_burst_sharp	A
+17613747219	8	VFX,claw_ability,vfx(lower)	ring	ParticleEmitterx8		1	0.3	0.356	14.647	Shockwave		
+9572542664	8	VFX,claw_ability,vfx(lower)	?	Decalx8						Decal	pe_impact_star_jagged_shards	A
+12823611043	8	claw_ability	wind	Beamx8		1	0.1			Images/wind-trail	trail_ribbons_wavy_soft	A
+15855894460	7	VFX,claw_ability,vfx(lower)	glow	ParticleEmitterx7		0,1	0.1	1.512	26.696	atlasyt; gradient	pe_four_angular_glints_blurred	B
+115257157082446	7	fire_slash	flash	ParticleEmitterx7	4x4/OneShot	0,0.4,0.5,0.6	1	0.7	11.346	Impact6122	flip_impact_burst_small_4x4	B
+124474405570737	7	fire_slash	line	ParticleEmitterx7	4x4/OneShot	-7,0	25	0.519	8.185	Spike; spike		
+16504098653	7	fire_slash	fire	ParticleEmitterx7	4x4/OneShot	-1,0	15	1.2	1.5	Basic Flame Wisp		
+106666573243094	6	VFX	?	Decalx6						Decal		
+104565188420017	6	VFX,claw_ability,idfk	?	ParticleEmitterx6		0	2	1.342	4.918	goatedngl	pe_smoke_puff_fluffy_swirl	A
+125085407527682	5	VFX,claw_ability,idfk	smoke	ParticleEmitterx5	4x4/OneShot	-0.3,0.45	0	1	6.031	Smoke; rizzsmoke	flip_smoke_detailed_puffs_4x4	A
+14052683457	5	VFX	flash	ParticleEmitterx5	2x2/OneShot	0	5	0.063	11.071	ShardVariant1		
+84309225447430	5	VFX,claw_ability	?	ParticleEmitterx5	4x4/OneShot	-10,0	50	0.4	9	Images/117233312299691		
+12386396405	5	claw_ability,idfk,vfx(lower)	?	ParticleEmitterx5		-5,0	5	0.05	25.124	14		
+10198439352	5	claw_ability,fire_slash,idfk	smoke/flash	ParticleEmitterx5	4x4/OneShot	-5,0,1	25	0.05	40	Dusty Impact; HIT EFFECTS 2; stab impacts8	flip_sparkle_shards_small_4x4	B
+12921172449	5	claw_ability	line	ParticleEmitterx5		-10,0,0.4	30	0.033	7.231	stab10; stab5; stab7; stab8; stab9		
+14850595833	5	claw_ability,fire_slash	wind	ParticleEmitterx5		0	1	0.9	8	Images/FinalWindTest	pe_wind_swirl_brush_arcs_haze	A
+13131393513	5	claw_ability,idfk	wind/ground	ParticleEmitterx5		0,1	1	0.9	8	Images/GroundWind		
+107420715710066	5	fire_slash	?	ParticleEmitterx5		1	1	0.519	2.5	2		
+125570183631896	5	fire_slash	?	ParticleEmitterx5		0	25	1.452	0.35	3		
+82348940757310	5	fire_slash	fire/line	ParticleEmitterx5	4x4/OneShot	0	15	1.037	1.639	Inverted outline flame		
+11843575561	5	fire_slash	fire	ParticleEmitterx5	4x4/OneShot	0	25	1.452	1	Clean Flame Blast		
+135363316118060	5	fire_slash	fire	ParticleEmitterx5	4x4/OneShot	0	25	1.452	1	Dark Stylized Flame		
+16847138652	5	fire_slash	fire	ParticleEmitterx5	4x4/OneShot	0	15	1.037	1.639	Fire21	flip_flame_curls_soft_4x4	B
+122954463046434	5	fire_slash	fire	ParticleEmitterx5	4x4/OneShot	0	10	0.622	1	fire		
+135866425386690	5	fire_slash	fire	ParticleEmitterx5	4x4/OneShot	-1	10	0.622	1.639	great flame		
+125606840536264	5	fire_slash	smoke	ParticleEmitterx5	4x4/OneShot	0	10	0.622	1.639	smoke		
+116686317011720	4	VFX	smoke	ParticleEmitterx4	4x4/OneShot	0.6	7.5	1.111	5.375	rizzsmoke	flip_smoke_dark_puffs_small_4x4	B
+12402897209	4	VFX,fire_slash,vfx(lower)	?	ParticleEmitterx4		0,0.2	1	0.45	7.88	68	pe_disc_soft_inner_rays	C
+109873341088705	4	VFX	?	ParticleEmitterx4	4x4/OneShot	0	4.5	0.225	9.9	Texture		
+10149702982	4	VFX,claw_ability	wind	ParticleEmitterx4		1	1	0.529	14.4465	winds	pe_ring_smoky_swirl_wisps	B
+114199959187614	4	VFX,claw_ability,vfx(lower)	glow	ParticleEmitterx4		0.5	0	1.708	18.302	gradient		
+17612093017	4	VFX	?	ParticleEmitterx4	Custom/OneShot	0	2.5	1.1	7.5	POKEMON; i rebuke thee; mh; no	flip_ragged_smoke_break_4x4	A
+6673021984	4	VFX,fire_slash	glow	ParticleEmitterx4		0	9.5	0.8	20	Glow; Glow particle	pe_glow_soft_small_faint_core	B
+92756777074741	4	VFX,claw_ability	line	ParticleEmitterx4		-5,0	15	0.065	6.095	MainSpeedline; SpeedlineContrast		
+119182118486427	4	vfx(lower)	wind/ring	ParticleEmitterx4	4x4/OneShot	0.1	0.1	2.204	13	Images/circle_wind; Images/circle_wind_blc		
+81575182597575	4	claw_ability,idfk	debris	ParticleEmitterx4	2x2/OneShot,2x2/PingPong	-0.2,0	4	0.45	0.7385	Rocks		
+84817802147948	4	claw_ability	?	ParticleEmitterx4		-5,0	15	1	3.3	Images/Comp_1_00000 (3)		
+13496952886	4	claw_ability	?	ParticleEmitterx4	4x4/OneShot	0	15	0.3	10	ParticleEmitter		
+98680174673703	4	claw_ability	slash	ParticleEmitterx4	4x4/OneShot	0	15	0.3	9	Images/Slash 7		
+13784241004	4	claw_ability,idfk	ground	ParticleEmitterx4	Custom/OneShot	0	1	1.5	2	Dark Ground Crack		
+13781849388	4	claw_ability,idfk	?	ParticleEmitterx4	Custom/Loop	0	50	0.2	4.5	Finished fade	flip_dandelion_burst_4x4	B
+82576941307593	4	claw_ability,idfk	slash	ParticleEmitterx4		0.6	5	0.2	7	Slash		
+17511015942	4	claw_ability,idfk	slash	ParticleEmitterx4		10	10	0.2	4	Slash		
+13877773941	4	fire_slash	flash	ParticleEmitterx4		0,0.6	1	1.2	10.5	Impact131	pe_burst_spiked_aura_soft	B
+14050533905	4	fire_slash	?	ParticleEmitterx4	2x2/OneShot	0.3	0.83	0.974	5	Basic 2x2		
+13580366694	4	fire_slash	ring/glow	ParticleEmitterx4		0,0.4	1	0.3	12.769	Images/innerglowring		
+13745021655	4	fire_slash	fire	ParticleEmitterx4	4x4/OneShot	-1,0	15	0.625	1.5	Blurred DS Fire	flip_lava_blobs_shaded_4x4	B
+131667932715858	3	VFX,fire_slash	smoke	ParticleEmitterx3		0.3,0.55	15	1.333	3.335	dust; rizzsmoke	pe_fine_grain_scatter	C
+15072761142	3	VFX,fire_slash	smoke	ParticleEmitterx3	4x4/OneShot	0	1	0.75	5.67	ParticleEmitter; rizzsmoke	flip_smoke_tufts_faint_4x4	B
+14538969234	3	VFX,fire_slash	smoke/flash	ParticleEmitterx3		0	1	1.1	12.6	rizzsmoke; smoke impact	pe_ring_spiky_soft_tufts	B
+73649245182561	3	VFX,fire_slash,idfk	flash	ParticleEmitterx3	4x4/OneShot	0,0.7	0.3	0.6	26.945	Impact289		
+124535207786292	3	VFX	?	ParticleEmitterx3		1	8	0.063	20.518	Untitled_Artwork_34		
+8133065785	3	VFX	flash	ParticleEmitterx3		0	0	0.063	32.5	Images/HitFX2	decal_ring_blur_shards	A
+13550807043	3	VFX	?	ParticleEmitterx3	4x4/OneShot	0	1	0.25	10.56	Images/texture		
+127240797498085	3	VFX,claw_ability	ring	ParticleEmitterx3		0.2	2	2.915	12.645	LingerShock		
+80036442129265	3	VFX	?	ParticleEmitterx3		0,1	1	1.6	12.15	blacktoo; soft		
+17334135713	3	VFX,fire_slash	?	ParticleEmitterx3		-3,0	15	1.8	1.5	Images/171443688123846323		
+92256100738715	3	VFX,claw_ability,idfk	smoke	ParticleEmitterx3		0.15	1	0.906	5.615	smoke1		
+129439214802271	3	VFX,claw_ability,idfk	smoke/ground	ParticleEmitterx3	4x4/OneShot	-1	4.85	0.5	4.401	SmokeGround2		
+99243995635638	3	VFX,claw_ability,idfk	smoke/ground	ParticleEmitterx3		0	1	0.4	4.401	SmokeGround		
+109916114854926	3	VFX,claw_ability,idfk	smoke	ParticleEmitterx3		0.3	0	1.894	7.619	Smoke		
+118726955290846	3	VFX,claw_ability,idfk	wind/smoke	ParticleEmitterx3		-0.5	4	0.4	13.541	SmokeWind	pe_smoke_streak_soft_diagonal	C
+12402865750	3	idfk,vfx(lower)	?	ParticleEmitterx3		0	5	0.05	25	31		
+94641713343555	3	claw_ability	?	ParticleEmitterx3		0	15	1.2	3	Images/chat_5 (1)		
+12402898856	3	claw_ability	?	Trailx3		0	15			70		
+9988507605	3	claw_ability	?	Trailx3		0	15			Beam1		
+118323587821210	3	fire_slash	fire	ParticleEmitterx3	8x8/OneShot	0	15	0.85	2	Images/-_fire_00000		
+17085222506	3	fire_slash,idfk	?	ParticleEmitterx3	4x4/OneShot	-2	15	0.3	13.125	double sided; s3	flip_crescent_slivers_thin_4x4	C
+11037297979	3	idfk	ring	ParticleEmitterx3		1	25	0.2	15	Images/Circle16	pe_radial_petal_burst_black_bg	B
+123148225595054	3	idfk	debris	Beamx3		0	15			fog debris 1		
+94151281482069	3	idfk	?	Beamx3		0	50			pixelated spinning leaf		
+15637447149	3	idfk	?	ParticleEmitterx3	4x4/OneShot	-1,0,0.6	15	0.4	15	s4; s5; s6		
+13464599286	2	VFX	smoke	ParticleEmitterx2	4x4/Loop	0	1	0.444	5.569	rizzsmoke	flip_smoke_curls_hooked_4x4	B
+16892233716	2	VFX	flash	ParticleEmitterx2		0,1	1	0.08	15.01	Impact16	pe_burst_blur_cross_streaks_b	B
+89956780005603	2	VFX	?	ParticleEmitterx2	4x4/OneShot	0	10	0.23	13.8035	Images/spritesheet-36dd (1)	flip_shards_sharp_scatter_4x4	B
+10938996384	2	VFX	flash	ParticleEmitterx2		-0.5,0	4	0.154	19.378	BeamDouble sided flare		
+12402903335	2	VFX	?	Beamx2		0	8			76		
+15937996601	2	VFX	?	Beamx2		0	1			Images/trail13		
+16510012123	2	VFX	?	Beamx2		0	1			Images/middlebig (2)		
+10365549704	2	VFX	?	ParticleEmitterx2		0.5	1	0.225	11.616	Images/14		
+71676569644693	2	VFX	?	ParticleEmitterx2	4x4/OneShot	0	8	0.225	10.56	Texture		
+13869207552	2	VFX,fire_slash	?	ParticleEmitterx2		0	15	0.1	13.275	ParticleEmitter	pe_star_four_point_clean	B
+17268259842	2	VFX	flash	ParticleEmitterx2		0,1	11	0.07	20	Flare3		
+96793444669610	2	VFX,vfx(lower)	?	ParticleEmitterx2	4x4/OneShot	-5,0	15	1.4	3.5	4x4	flip_sparse_tiny_flecks_4x4	D
+11446801985	2	VFX	?	ParticleEmitterx2	8x8/OneShot	0	5	0.37	21	Images/EnergyVFX8		
+101845528452864	2	VFX	?	ParticleEmitterx2	4x4/OneShot	-1,0	20	0.385	11.5	Images/12656840930_blur (1)		
+133891493735697	2	VFX	?	ParticleEmitterx2	4x4/OneShot	-1,0	21.5	0.385	12.25	Images/13486409973_2		
+110017652984281	2	VFX	?	ParticleEmitterx2	Custom/OneShot	0	2.5	0.34	19.8	ig; no		
+17409991165	2	VFX,claw_ability	wind	ParticleEmitterx2		1	2	0.258	11.344	winds	pe_wind_ring_thin_twin_arcs_c	B
+11820076505	2	VFX,claw_ability	wind	ParticleEmitterx2		1	0.1	0.258	7.141	winds	pe_ring_soft_radial_fibres_c	A
+18236638593	2	VFX,claw_ability	flash	ParticleEmitterx2		0.65	15	0.06	3.61	Shard	pe_spikes_waveform_blurred_bold	C
+13842555919	2	vfx(lower)	line	ParticleEmitterx2		0	15	0.12	6	Images/Lines	pe_streaks_vertical_bright_blur_cluster	B
+12403112662	2	claw_ability,vfx(lower)	?	ParticleEmitterx2		-5,0	25.5	1.0375	11.5	136	pe_thin_ring_bright_right_arc	B
+10357935135	2	claw_ability,vfx(lower)	?	ParticleEmitterx2		-5,0	13.5	0.075	11.5	Imag#######	pe_chunky_radial_burst	A
+16879806460	2	idfk,vfx(lower)	?	ParticleEmitterx2		-5,0	15	1.7	3	Images/20 (1)	pe_speck_tiny_corner	C
+125933365360022	2	claw_ability,fire_slash	?	ParticleEmitterx2	Custom/OneShot	-1	40	0.511	2	Fir		
+17170917686	2	claw_ability	flash/line	ParticleEmitterx2	2x2/OneShot	0	25	0.044	5.772	stab impacts5		
+104431684789902	2	claw_ability	line	ParticleEmitterx2	2x2/OneShot	-5	25	0.044	5.541	stab11		
+13273908539	2	claw_ability	flash	ParticleEmitterx2		0	25	0.044	5.772	Images/Impact24 (1)		
+94547935404271	2	claw_ability	?	ParticleEmitterx2		0	15	1.3	2.1	Images/276_20250414135829		
+18356309922	2	fire_slash	wind	ParticleEmitterx2		0,0.7	0.65	1.65	18.9725	OneSided Wind	pe_ring_faint_tufts_top	D
+15333808121	2	fire_slash	flash	ParticleEmitterx2		0.6,1	13	0.65	12.5	Impact117	pe_ring_radial_fibres_bright	A
+17006200673	2	fire_slash	?	ParticleEmitterx2	4x4/OneShot	0.5	0.3	0.95	17.8845	water; waterpool	flip_ring_swirl_bold_4x4	A
+73476400279473	2	fire_slash	slash/wind	ParticleEmitterx2	4x4/OneShot	0.3,1	1	1.25	19.5	crescent wind; water crescent	flip_horn_crescent_pairs_4x4	B
+18863726865	2	fire_slash	?	Decalx2						Decal	decal_vortex_spiral_bold_soft	B
+80388208890497	2	fire_slash	?	Decalx2						9	decal_toon_burst_seq_f09	B
+77441330209826	2	fire_slash	?	Decalx2						7	decal_toon_burst_seq_f07	B
+86531588355555	2	fire_slash	?	Decalx2						8	decal_toon_burst_seq_f08	B
+111663937320585	2	fire_slash	?	Decalx2						4	decal_toon_burst_seq_f04	B
+81074786662104	2	fire_slash	?	Decalx2						1	decal_toon_burst_seq_f01	C
+79901694228987	2	fire_slash	?	Decalx2						3	decal_toon_burst_seq_f03	B
+98674231592756	2	fire_slash	?	Decalx2						10	decal_toon_burst_seq_f10	B
+125836324965408	2	fire_slash	?	Decalx2						14	decal_toon_burst_seq_f14	C
+111627697152372	2	fire_slash	?	Decalx2						12	decal_toon_burst_seq_f12	B
+111649823207012	2	fire_slash	?	Decalx2						2	decal_toon_burst_seq_f02	B
+74976104206803	2	fire_slash	?	Decalx2						11	decal_toon_burst_seq_f11	B
+120270594348847	2	fire_slash	?	Decalx2						6	decal_toon_burst_seq_f06	B
+92136719271966	2	fire_slash	?	Decalx2						15	decal_toon_burst_seq_f15	D
+87057398260009	2	fire_slash	?	Decalx2						5	decal_toon_burst_seq_f05	B
+102989294321374	2	fire_slash	?	Decalx2						16	decal_toon_burst_seq_f16	D
+128803343907824	2	fire_slash	?	Decalx2						13	decal_toon_burst_seq_f13	C
+137532295078891	2	fire_slash	flash/glow	ParticleEmitterx2	4x4/OneShot	0	16.5	0.07	8.233	Simple Glowing Star InOut4x4		
+131725470525741	2	fire_slash	flash	ParticleEmitterx2	4x4/OneShot	0	15.5	0.095	13.5	Cartoony Shards Impact	flip_shards_cartoon_scatter_4x4	B
+115475105765006	2	fire_slash	flash	ParticleEmitterx2	4x4/OneShot	0,1	9	0.085	12	Full short impact		
+16892332741	2	fire_slash	flash	ParticleEmitterx2		0	5	0.095	7.245	Impact40		
+15846281508	2	fire_slash	flash	ParticleEmitterx2		0,0.6	25	0.8	12.673	Impact216	decal_radial_rays_faint	B
+90298116431338	2	fire_slash	?	ParticleEmitterx2		0	15	0.05	7.0865	Unique Halftone		
+82976800193138	2	fire_slash	wind	ParticleEmitterx2		1	0.15	1.226	13.011	Wind	pe_crescent_bowl_soft_bottom	B
+129665732377465	2	fire_slash	wind	ParticleEmitterx2		1	0.01	1.7	16.791	WindRein		
+104218984555791	2	fire_slash	wind	ParticleEmitterx2		1	0.15	0.818	15.969	Wind	pe_wind_ring_brush_sparse_arcs_c	B
+14007518610	2	fire_slash	spark	ParticleEmitterx2		0	9	1	1.5	OffCentered Spec 13	pe_solid_rock_blob_small	C
+13821091893	2	fire_slash,idfk	slash	ParticleEmitterx1,Beamx1		0	2.5	1.6	3	Beam Slash 2; slash2		
+13452273491	2	fire_slash	?	ParticleEmitterx2	4x4/OneShot	0.3,0.65	1	3.5	9.0675	Unfinished fade	flip_burst_clumps_crumble_4x4	B
+17137667240	2	fire_slash	?	ParticleEmitterx2	4x4/OneShot	0.5,0.65	0	6	8.208	fade	flip_crack_spiky_blotches_4x4	B
+99197004872210	2	fire_slash	ring	ParticleEmitterx2		0.45,0.8	0	5.5	8.208	slow fade; wave	pe_crack_splat_shards_burst	B
+99911247720869	2	fire_slash	ground	ParticleEmitterx2		0.4,0.9	1	3	8.168	crack	pe_crack_star_branching_white	A
+13975873083	2	fire_slash	smoke	ParticleEmitterx2	2x2/OneShot	0.6	0.4	1.4935	5	2x2 Smoke Grey	flip_faint_grainy_puffs_2x2	B
+136581833933602	2	fire_slash	debris	ParticleEmitterx2	4x4/OneShot	0	1	2.25	0.45	Roblox Rock		
+75233580499093	2	fire_slash	?	ParticleEmitterx2	4x4/OneShot	0	1	2	0.9	Spinning Leaf		
+16433757077	2	fire_slash	spark/line	ParticleEmitterx2	4x4/OneShot	0	9	0.8	1	Fading Line Spec		
+11724373770	2	fire_slash	spark/line	ParticleEmitterx2		1	9	0.9	1	Line Spec 28		
+17062452034	2	fire_slash	flash	ParticleEmitterx2		0	8	0.8	1	Star11		
+17826438728	2	fire_slash,idfk	spark/glow	ParticleEmitterx2	4x4/OneShot	-1	20	0.425	19.212	Glowy spec; Spec	flip_crescent_arcs_faint_4x4	C
+11762072190	2	fire_slash	flash	ParticleEmitterx2		-3,0	2.5	0.03	3	flashstep	pe_speedlines_vertical_blur_cluster	A
+12402852980	2	idfk	?	ParticleEmitterx2		0	5	0.05	15	ig		
+89314095553227	2	idfk	?	ParticleEmitterx2	2x2/OneShot	0	25	0.1	15	Images/49437777c39a9550006b21fb11f51781		
+8214516794	2	idfk	?	ParticleEmitterx2		1	25	0.1	15	Images/Add21 (1)		
+11509655546	2	idfk	fire	ParticleEmitterx2	8x8/OneShot	0	1	1.4	15	Flamethrower particle flipbook		
+93976403557449	2	idfk	?	ParticleEmitterx2		1	1	1.4	5	Images/IMG_3488		
+107546478946602	2	idfk	smoke	ParticleEmitterx2		0	1	2	5	Images/Smoke01		
+16860471393	2	idfk	?	ParticleEmitterx2	4x4/OneShot	0	7.5	0.35	3.5	Black2; Red		
+18527700887	2	idfk	?	ParticleEmitterx2		0.85,1	0.2175	0.8	26.667	n3	pe_wind_ring_thin_twin_arcs_b	B
+15825676974	1	VFX	ring	ParticleEmitterx1	4x4/OneShot	0	25	0.7	10.02	fading circle	flip_sphere_swirl_fade_4x4	C
+128717402708509	1	VFX	flash	ParticleEmitterx1	4x4/OneShot	0	12	0.09	9.185	impacto3	flip_impact_star_ring_solid_4x4	A
+14091984485	1	VFX	flash	ParticleEmitterx1	4x4/OneShot	0	12	0.35	9.185	startimpact2		
+17062452486	1	VFX	flash	ParticleEmitterx1		-1	8	0.063	12.836	Star15		
+12402863039	1	VFX	?	ParticleEmitterx1		0	8	0.2	10.56	27		
+13378750401	1	VFX	?	ParticleEmitterx1	4x4/OneShot	0	8	0.2	12	Images/24252		
+119057920510209	1	VFX	ring	ParticleEmitterx1	4x4/OneShot	0	8	0.35	20	Images/Circle_Disolve_2_00000		
+135127539536518	1	VFX	fire	ParticleEmitterx1	4x4/OneShot	0	1	0.7	15	Images/firebub		
+11037781450	1	VFX	flash	ParticleEmitterx1		0	1	0.07	25	Impact450		
+16892226410	1	VFX	flash	ParticleEmitterx1		0	1	0.07	15	Impact13	pe_flash_starburst_blurred_spikes_c	A
+137638481942283	1	VFX	flash	ParticleEmitterx1		0	15	0.07	20	Flares9	pe_star_flare_tinted_rays	A
+86098327684215	1	VFX	?	ParticleEmitterx1		1	0.1	0.2	15	Images/2 (6)		
+12865691168	1	VFX	?	ParticleEmitterx1	8x8/OneShot	0	0	1.6	13.523	bl	flip_smoke_puffs_faint_8x8	C
+13026594575	1	VFX	?	ParticleEmitterx1	8x8/OneShot	0	0	1.6	11.7	blackig		
+115742930526861	1	VFX	?	ParticleEmitterx1		0	1	1.6	12.15	soft		
+11943560085	1	VFX	flash	ParticleEmitterx1	Custom/OneShot	1	0.4	2	22.646	white		
+82958008646366	1	VFX	flash	ParticleEmitterx1	Custom/OneShot	1	0.7	0.2	22.646	white		
+89531304475987	1	VFX	flash	ParticleEmitterx1	4x4/OneShot	1	0.4	2	22.613	white		
+16501229582	1	VFX	?	ParticleEmitterx1	Custom/OneShot	0	9	1.1	0.738	o		
+71203942292797	1	VFX	?	ParticleEmitterx1	4x4/OneShot	0	1	1.1	7.5	Images/WterBonneTaille1		
+105164420635468	1	VFX	?	ParticleEmitterx1	Custom/OneShot	0	5	0.37	21	S		
+92991665171281	1	VFX	?	ParticleEmitterx1	Custom/OneShot	0	5	0.37	15	T	flip_scalloped_ring_break_4x4	B
+13521633748	1	VFX	?	ParticleEmitterx1	4x4/OneShot	0	5	0.37	22.5	E		
+110703113355989	1	VFX	?	ParticleEmitterx1	4x4/OneShot	0	4	0.34	34.65	mi		
+109753530816456	1	VFX	?	ParticleEmitterx1		-1	40	0.4	2	Images/Comp_1_00006		
+106333249010550	1	VFX	?	ParticleEmitterx1	4x4/OneShot	-1	25	0.4	2	Images/13521398126_2		
+139230833136379	1	VFX	?	ParticleEmitterx1		0	40	0.4	2	Images/Comp_1_00008 (1)		
+9841260273	1	vfx(lower)	spark	ParticleEmitterx1		0	1	1	1	Images/spark_clean		
+73504988630200	1	vfx(lower)	?	ParticleEmitterx1	4x4/OneShot	0	1	1	5	Images/15616290204		
+12386382494	1	vfx(lower)	?	ParticleEmitterx1		-5	0.5	1.5	1.265	7		
+16310675101	1	vfx(lower)	?	ParticleEmitterx1		-1	1	1.5	1.265	Images/B3		
+128906417541888	1	vfx(lower)	?	ParticleEmitterx1		0	25	0.1	20	Images/MAYBETOOTHICCKER		
+12937922388	1	vfx(lower)	flash	ParticleEmitterx1		0	0.5	0.1	20	Images/bluntHit	pe_burst_blur_shards_four_way_b	B
+121160499202931	1	vfx(lower)	?	ParticleEmitterx1		0	25	0.1	10	Images/c7ea56ce7b78120de304c416b616b74c		
+120305267842656	1	vfx(lower)	?	ParticleEmitterx1	4x4/OneShot	0	1	0.5	4	Images/new_blood_1_sheet		
+291880914	1	vfx(lower)	fire	ParticleEmitterx1		0	0	1.4	4	Fire1		
+16172858603	1	vfx(lower)	?	ParticleEmitterx1	4x4/OneShot	0	0	1.2	4	Images/22 (2)	flip_smoke_soft_blobs_4x4	B
+17000888013	1	vfx(lower)	spark	ParticleEmitterx1	4x4/OneShot	-5	15	1.4	4	Images/LeafSpec4x4	flip_ring_bits_faint_sparse_4x4	C
+99467489605633	1	claw_ability	?	ParticleEmitterx1	Custom/OneShot	-1	40	0.4	2	Fir		
+90450352696620	1	claw_ability	?	ParticleEmitterx1	Custom/OneShot	-1	25	0.4	2	Fir		
+18707464177	1	claw_ability	flash/line	ParticleEmitterx1	4x4/OneShot	-5	25	0.1	5.191	stab impacts4		
+100955378623032	1	claw_ability	?	ParticleEmitterx1		-5	25	0.04	7.158	Images/image (2) (6)		
+15846427306	1	fire_slash	?	ParticleEmitterx1		0	1	0.5	11	Transparenct Blast 2		
+10316078099	1	fire_slash	slash/wind	ParticleEmitterx1		0	1	1.2	10	Wind Crescent 2	pe_ring_thin_crisp_bottom_bright	A
+95524323490226	1	fire_slash	wind	ParticleEmitterx1		0	1	1.2	7	Wind50	pe_crescent_streaked_left_dark	B
+111209754502342	1	fire_slash	wind	ParticleEmitterx1	4x4/OneShot	0	1	1.3	11	Swirling InOut		
+17612139917	1	fire_slash	wind	ParticleEmitterx1	4x4/OneShot	0	1	0.8	11	Whole swirl		
+18765326355	1	fire_slash	flash	ParticleEmitterx1		1	1	0.8	14	Impact145		
+14005262616	1	fire_slash	flash	ParticleEmitterx1		0	1	1.3	12	Impact158	pe_bubble_big_glassy_sphere_b	B
+8048608283	1	fire_slash	flash	ParticleEmitterx1		1	1	1	9.591	tiny impact	pe_ring_radial_shards_faint_b	B
+11037291253	1	fire_slash	wind	ParticleEmitterx1		1	1	1	11	winds	pe_ring_thin_uneven_black_bg_dark	B
+120188644844118	1	fire_slash	smoke	ParticleEmitterx1	4x4/OneShot	0.6	1	0.7	10	Bright Smoke Wisp Fading 4x4		
+106376203950677	1	fire_slash	glow	ParticleEmitterx1		0	1	0.5	20.947	Aurora Light Lens		
+129722235279428	1	fire_slash	smoke/flash	ParticleEmitterx1		0	15	0.08	25	Faint Smoke Lens Flare		
+106607960731042	1	fire_slash	spark	ParticleEmitterx1	4x4/OneShot	0	15	0.6	2	Diamond Spec 2		
+13903581452	1	fire_slash	flash	ParticleEmitterx1		0	5	0.35	4.828	Star138		
+16892240388	1	fire_slash	flash	ParticleEmitterx1		0.4	1	0.1	11.538	Impact18	pe_radial_shard_ring_blurred	A
+13805841956	1	fire_slash	slash	ParticleEmitterx1	4x4/OneShot	0	12	0.25	10.719	Chromatic Slash	flip_slash_crescents_dark_edge_4x4_b	B
+83415822432501	1	fire_slash	?	ParticleEmitterx1		0	15	0.091	9.454	crecnet	pe_crescent_bright_jagged_tail	A
+13780268621	1	fire_slash	slash	ParticleEmitterx1	4x4/OneShot	0.5	0	0.172	13.025	Blurry slash	flip_crescent_arcs_thin_rotating_4x4	A
+123522575031715	1	fire_slash	slash	ParticleEmitterx1	4x4/OneShot	-1	23	0.12	12.077	Blurry Slash		
+15124481454	1	fire_slash	glow	ParticleEmitterx1	4x4/OneShot	-0.3	25	0.2	15	glowy blur	flip_crescent_small_dark_4x4	B
+13780281187	1	fire_slash	slash	ParticleEmitterx1	4x4/OneShot	0.6	10	0.35	10.683	Blurry slash		
+76655342066208	1	fire_slash	slash	ParticleEmitterx1	4x4/OneShot	0	25	0.2	7.428	360 Slash		
+79454007816524	1	fire_slash	slash	ParticleEmitterx1		1	1	2	17	360 Slash	pe_crescent_pair_streaked	B
+109474863702604	1	fire_slash	slash	ParticleEmitterx1		1	1	2	18	360 Slash	pe_wind_ring_thin_twin_arcs_o	B
+130587676771801	1	fire_slash	slash	ParticleEmitterx1		-5	10	0.15	15	crsacsac	pe_wind_swirl_brush_bold_top	A
+11355845008	1	fire_slash	smoke	ParticleEmitterx1	8x8/OneShot	0.4	1	1.558	5	3D Round Smoke	flip_smoke_grey_ball_8x8	A
+15222191191	1	fire_slash	smoke	ParticleEmitterx1	8x8/OneShot	0.4	0.35	1.234	7	Black Smoke 3		
+95791849628501	1	fire_slash	smoke	ParticleEmitterx1	4x4/OneShot	0	1	1.688	10.934	Stylized Smoke67		
+113398526623218	1	fire_slash	smoke	ParticleEmitterx1		0	2	2	3	SaketSmoke	pe_speckle_fine_dust	B
+915916073	1	fire_slash	?	ParticleEmitterx1		0	1	2	0.3	Leaf Particle		
+16860407735	1	fire_slash	fire	ParticleEmitterx1	4x4/OneShot	-1	15	0.85	1.5	Fire44		
+90941340189047	1	fire_slash	?	ParticleEmitterx1	Custom/OneShot	-1	40	0.622	2	Fir		
+16860424478	1	fire_slash	fire	ParticleEmitterx1	4x4/OneShot	-1	40	0.622	2	Fire46		
+16860461660	1	fire_slash	fire	ParticleEmitterx1	4x4/OneShot	-1	40	0.622	2	Fire50		
+95508558639642	1	fire_slash	ring	ParticleEmitterx1	4x4/OneShot	1	3	0.1	14	Circle Radial Fading		
+134557993252093	1	fire_slash	ring/flash	ParticleEmitterx1	4x4/OneShot	1	4	0.2	13	Fixed circle impact	flip_circle_impact_spin_4x4	A
+76161015334698	1	fire_slash	flash	ParticleEmitterx1	4x4/OneShot	0.2	1	0.2	15	Glass Impact		
+129378836572027	1	fire_slash	flash	ParticleEmitterx1	4x4/OneShot	0	10	0.09	12	Downwards Impact		
+71119868215891	1	fire_slash	flash	ParticleEmitterx1	4x4/OneShot	0.2	1	0.2	16	Filled hollow impact		
+79338909305152	1	fire_slash	ring	ParticleEmitterx1	4x4/OneShot	0.9	1	0.2	14	Flower Shockwave		
+16879949189	1	fire_slash	flash	ParticleEmitterx1	4x4/OneShot	0	25	0.09	12	Impact1	flip_impact_star_pops_4x4	A
+17555831692	1	fire_slash	?	ParticleEmitterx1	4x4/OneShot	0	20	0.2	15	Circ		
+13189666095	1	fire_slash	?	ParticleEmitterx1	4x4/OneShot	-1	15	0.2	15	Images/2355	flip_dotted_ring_dim_4x4	C
+133348460606413	1	fire_slash	ground	ParticleEmitterx1	4x4/OneShot	0.3	0	4	13.264	Ground35		
+11155929795	1	fire_slash	ground	ParticleEmitterx1		0	0.3	4	20	Images/Crack2	pe_haze_dark_faint_ring	D
+112473829465298	1	fire_slash	ground	ParticleEmitterx1	8x8/OneShot	0	2	4.25	20	Images/crackFlipbook		
+16860419961	1	fire_slash	fire	ParticleEmitterx1	4x4/OneShot	-1	15	1.2	1.5	Fire45	flip_fire_flecks_tiny_4x4	C
+74091341996632	1	fire_slash	?	ParticleEmitterx1	4x4/OneShot	-3	15	0.6	1.5	Images/138209242993782_g		
+16877901430	1	fire_slash	ring	ParticleEmitterx1	4x4/OneShot	0	3	0.1	14	Circle10		
+16877839414	1	fire_slash	ring	ParticleEmitterx1	4x4/OneShot	0	3	0.1	18	Circle2	flip_ring_outlines_thin_4x4	B
+120127136579962	1	fire_slash	flash	ParticleEmitterx1	4x4/OneShot	0.6	1	2	15	Smaller version impact		
+73009616231200	1	fire_slash	flash/glow	ParticleEmitterx1	4x4/OneShot	0.7	1	1.1	12	Glowing patchy flare		
+109920824813240	1	fire_slash	fire/ring	ParticleEmitterx1	4x4/OneShot	0.6	1	0.7	15	Flame Circle Pop		
+16867342570	1	fire_slash	?	ParticleEmitterx1	4x4/OneShot	0	1	0.76	3	ParticleEmitter		
+13756937454	1	fire_slash	ring/flash	ParticleEmitterx1		0	15	0.2	15	impactcircle		
+80330286700273	1	fire_slash	smoke	ParticleEmitterx1	4x4/OneShot	0.3	0.83	1.745	10	Grey Smoke 6		
+17511047347	1	fire_slash	glow	ParticleEmitterx1	4x4/OneShot	0	1	1	15	Images/glowyflipbook2		
+18356099314	1	fire_slash	?	ParticleEmitterx1		1	0.1	2	26.778	17	pe_burst_radial_shards_dim	C
+131070767868542	1	fire_slash	flash	ParticleEmitterx1	4x4/OneShot	1	0.01	2	23.752	impact	flip_hooks_thin_top_rows_4x4	C
+13948669435	1	fire_slash	flash	ParticleEmitterx1		0	15	0.05	1	Star103		
+14221498728	1	fire_slash	?	ParticleEmitterx1		0	15	0.004	3	Images/0052		
+8905832887	1	fire_slash	flash	ParticleEmitterx1		0	10	0.09	0.4	Star121	pe_star_four_point_small_clean	B
+16860226897	1	fire_slash	fire	ParticleEmitterx1	4x4/OneShot	0	15	0.05	1	Fire33		
+11724383572	1	fire_slash	spark/line	ParticleEmitterx1		1	15	0.4	0.3	Line Spec 27		
+112211056852497	1	fire_slash	fire	ParticleEmitterx1	4x4/OneShot	0	15	0.4	0.3	Abstract Fire Shrinking 4x4		
+16860267787	1	fire_slash	fire	ParticleEmitterx1	4x4/OneShot	0.6	5	0.75	3	Fire36	flip_flame_scraps_wispy_4x4	B
+16860479669	1	fire_slash	fire	ParticleEmitterx1	8x8/OneShot	0.4	5	1	4	Fire53		
+16845391847	1	fire_slash	fire	ParticleEmitterx1	4x4/OneShot	0.6	5	0.75	2	Fire8		
+16924846577	1	fire_slash	glow	ParticleEmitterx1	4x4/OneShot	0	15	0.9	22	Images/glowywater		
+83444000118004	1	fire_slash	?	ParticleEmitterx1		0	1	1.6	15	Images/15501971863_2		
+100891384330215	1	fire_slash	ring	ParticleEmitterx1		1	15	0.5	18	Images/HalftoneCircleFade (1)		
+6967022163	1	idfk	flash	ParticleEmitterx1		1	1	1.2	30	Hit effect		
+626588936	1	idfk	debris	ParticleEmitterx1		0	0.5	0.9	2	particles rock	pe_rock_cartoon_beige_colored_c	C
+11353163220	1	idfk	debris	ParticleEmitterx1	2x2/OneShot	0	0.5	1.2	1	Images/rockflip2		
+18450596124	1	idfk	debris	ParticleEmitterx1		0	25	0.7	5	Images/Debrisflock		
+16860466525	1	idfk	?	ParticleEmitterx1	4x4/OneShot	0	0	0.4	5	Black3		
+6679618752	1	idfk	glow	ParticleEmitterx1		0	50	0.3	60	Glow	pe_glow_soft_core_haze	B
+95185012543861	1	idfk	slash	ParticleEmitterx1	4x4/OneShot	0.55	10	0.2	15	Chromatic Shaded Slash		
+87333577017587	1	idfk	slash/glow	ParticleEmitterx1	4x4/OneShot	0	15	0.2	16.5	Glowing Blurred Slash		
+74423014151204	1	idfk	slash	ParticleEmitterx1	4x4/OneShot	0	30	0.2	15	Shaded Slash 17		
+125314922601956	1	idfk	?	ParticleEmitterx1		0	50	0.4	4.781	Tewak		
+123537613064060	1	idfk	?	ParticleEmitterx1		0	1	0.2	7.5	Glass Shatter		
+112043969867945	1	idfk	ground	ParticleEmitterx1		-1	20	0.2	7.5	Ground18		

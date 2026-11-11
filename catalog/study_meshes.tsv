@@ -1,0 +1,31 @@
+id	uses	effects	materials	layer_names
+4681227436	32	VFX,claw_ability,fire_slash,idfk,vfx(lower)	Neon,Plastic	End; Start
+77635809559893	20	VFX,claw_ability,idfk	Neon	End; Start
+8501563708	18	VFX,claw_ability,fire_slash,vfx(lower)		End; Start
+750305703	16	claw_ability,fire_slash,idfk	Neon	End; Start
+7472102456	12	VFX,claw_ability,vfx(lower)	Neon	End; Start
+5671930987	12	claw_ability,vfx(lower)	Neon	End; Start
+108844912031049	10	VFX,claw_ability,idfk	Neon	End; Start
+16006576221	10	claw_ability,idfk		End; Start
+7423457269	8	VFX		End; Start
+13567208057	8	VFX		End; Start
+95063569401865	8	vfx(lower)	Neon	End; Start
+5922911630	8	claw_ability,idfk	Neon	End; Start
+93275700630678	8	claw_ability	Neon	End; Start
+7430299023	6	VFX,vfx(lower)	Neon	End; Start
+18739246604	6	VFX		End; Start
+109369882856381	4	VFX		End; Start
+452960473	4	VFX	Neon	End; Start
+6985411103	4	VFX	Neon	End; Start
+76812637992657	4	claw_ability,vfx(lower)	Neon	End; Start
+91911089858866	4	vfx(lower)	Neon	End; Start
+113725566783994	4	claw_ability	Neon	End; Start
+5774635802	4	idfk	Neon	End; Start
+5922911496	2	VFX	Neon	End; Start
+1726537151	2	vfx(lower)	Neon	End; Start
+6351288405	2	vfx(lower)	Neon	End; Start
+136867373491158	2	fire_slash		End; Start
+15686256196	2	fire_slash	Neon	End; Start
+15686256212	2	fire_slash	Neon	End; Start
+114769055194730	2	idfk	Neon	End; Start
+15362559913	1	idfk		Handle

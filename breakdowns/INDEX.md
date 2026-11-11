@@ -1,5 +1,19 @@
 # Breakdown index
 
+## A+/S study set (the user's own top-tier references, `Workspace.study`): read these first
+
+| module | category | what it is | file |
+|---|---|---|---|
+| VFX kit | slash / explosion / dash | Slash with crescent flipbooks + beam value gradient + spin-rig trails, explosion with 5-7 silhouette hit, smoke and specs, dash with #111111 needle meshes (151 emitters) | `study_VFX_kit.md` |
+| vfx | impact / kill (hold -> release) | Impact flash layered by Brightness and ZOffset, single-particle speed lines, wind flipbooks with dark twins, hold-then-release re-fire (57 emitters) | `study_vfx_impact.md` |
+| claw_ability | claw jab + slashes (violet) | 5-silhouette 3-frame core flash at LE -5, single-particle stabs with -50 transparency, 3-flipbook slash, 3-job beams, dark partners everywhere (217 emitters) | `study_claw_ability.md` |
+| fire_slash | fire slash + charge | 100 one-shot flames from burst volumes along the arc, 8 crescent flipbooks and zero beams, black twins with LE darkness dial, strobe charge, ground erosion (311 emitters) | `study_fire_slash.md` |
+| idfk | jump / slash / slam (orange) | 3-frame implosion flash, rotating crescent flipbooks burning to black, dark sandwich clumps, smoke texture pack, inhale-gap-exhale meshes (70 emitters) | `study_idfk.md` |
+
+Synthesis and rules: `reference/particles_stier.md`.
+
+## Measured game
+
 184 studied ability modules. `grep -i <word> breakdowns/INDEX.md` to find references by category or technique.
 
 ## slam / AoE (33)

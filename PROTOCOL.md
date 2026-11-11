@@ -12,6 +12,7 @@ section. If the session was compacted or this is a later turn, read them again: 
 1. `SKILL.md`
 2. `reference/corrections.md`: every entry. These are the user's own reviews; they outrank everything else.
 3. `reference/mesh_first.md`: all sections (property model, rules, recipes, continuity, checklist).
+3b. `reference/particles_stier.md` in full before any particle layer, and the closest `breakdowns/study_*.md`.
 4. The 1-3 closest abilities: `breakdowns/INDEX.md`, then each chosen breakdown in full.
 5. The reference file for every layer type you will use (`particles.md`, `particle_stacks.md`, `beams_trails.md`,
    `camera_screen_lighting.md`, `runtime.md`), at least the sections named in SKILL.md.
@@ -78,5 +79,7 @@ could not meet, what you could not verify (e.g. not run in Studio), and the ledg
 - Building the hero's main shape (the slash, the crescent, the beam body) from beams or sprites borrowed from a
   particle-led breakdown. If `mesh_first.md` §4 has no recipe for that shape, say so in the ledger and pick a catalog
   mesh of that family (`pick.py mesh crescent|slash|blade`), worn the decal-on-mesh way.
-- Flipbook particles whose frames outrun the frame rate: a OneShot sheet of N frames needs Lifetime ≥ N / 60 s
-  (16 frames ≥ 0.27 s), or it skips frames and reads as jank.
+- Flipbooks whose *readable motion* is skipped: an 8x8 sheet on < 0.5 s, a sheet with many empty frames on a short
+  life, a Loop sheet that shows 3 of 16 frames, a strobe stream of fast flipbooks that should read as one animation
+  (Getsuga v2 lightning). Hit flashes are the exception: they run 80-400 fps on purpose and their variety is the point
+  (`particles_stier.md` §3; corrected 2026-11-10 after the study, which contradicted the earlier "≥ N / 60 s" ban).

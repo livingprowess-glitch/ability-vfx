@@ -104,7 +104,7 @@ def main():
     ap.add_argument("-D", action="append", default=[])
     ap.add_argument("--studio")
     ap.add_argument("--timeout", type=int, default=120)
-    ap.add_argument("--datamodel", default=None)
+    ap.add_argument("--datamodel", default="Edit")
     o = ap.parse_args()
     c = Client(o.timeout)
     try:

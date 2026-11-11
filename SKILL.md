@@ -21,7 +21,9 @@ is the failure it exists to prevent.
 1. **Never guess an asset id.** Every texture and mesh id you put in an effect comes from `tools/pick.py`, and
    you have **Read the pick sheet image** it wrote and can say in one line why that asset fits. If nothing fits,
    say so; do not invent an id or reuse one from memory.
-   **Use only grade A and B textures.** A grade C texture is a last resort: use it only when the picker shows
+   **Start from the proven set**: `grep -i <role> catalog/study_textures.tsv` and Read `catalog/study_sheets/<role>_*.png`;
+   those textures carry the user's A+/S study effects. Then `pick.py` for anything the study set lacks.
+   **Use only grade A and B textures** (study textures count as proven). A grade C texture is a last resort: use it only when the picker shows
    it as LAST RESORT and no A/B texture can do the job, and tell the user which one and why. Never use grade D.
 2. **Meshes carry hero effects.** Any hit, slam, burst, charge, pillar, dash or ultimate is designed **mesh stack
    first**, as a band table (hot ≈ 0.2 s / body 0.4-0.7 s / residue 1-2 s). Layer counts in the references: about
@@ -115,7 +117,10 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
 | `runtime/MeshLayers.lua` | The mesh-layer runtime that plays that model (one RenderStepped loop, all attributes documented at the top) |
 | `reference/vfx_artist_mesh_layers.md` | Every mesh layer of the 11 vfx-artist reference effects with exact numbers (mesh, decal, HDR colour, sizes, motion, rotation, timing, easing, transparency) |
 | `reference/mesh_vfx.md` | How the measured game used meshes: Start/End authoring, both of its runtimes, size ratios, rotation, position, duration, easing, transparency, materials, per-family reasons, 12+ worked examples |
-| `reference/particles.md` | Roles, every ParticleEmitter property with values per role and why, one full recipe per role, dark layers |
+| `reference/particles_stier.md` | **The particle authority.** How the user's A+/S study effects (`Workspace.study`) build hits, flipbooks, curves, lines, air, smoke, ground, dark layers and mesh blending, with numbers and paths; outranks `particles.md` / `particle_stacks.md` |
+| `breakdowns/study_*.md` | The five study effects in full: every particle role with all curve keys, texture verdicts, mesh layers, 23-25 rules each |
+| `catalog/study_textures.tsv`, `catalog/study_sheets/<role>_*.png` | Every texture the study effects use (309), with role, flipbook, LE, Brightness, lifetime, size; sheets grouped by role. Pick proven textures here first |
+| `reference/particles.md` | Roles, every ParticleEmitter property with values per role and why, one full recipe per role, dark layers (measured particle-led game: below `particles_stier.md`) |
 | `reference/particle_stacks.md` | How roles combine in a burst, size/lifetime ladders, EmitDelay staggering, value structure, element palettes, worked stacks |
 | `reference/beams_trails.md` | Beam layering, attribute animation, trails on weapons, limbs and projectiles |
 | `breakdowns/INDEX.md` | Every studied ability: category, length, techniques, file. `breakdowns/<Module>.md` = timeline, camera, meshes, particles, scripting, what to steal |
@@ -131,22 +136,31 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
 - Screen effects are over by ~0.5 s; world residue lasts 3-5 s. The camera lets go fast, the ground remembers.
 - Fire from the gameplay beat (swing, confirmed hit). Split multi-beat abilities into modules; no long wait chains.
 
-**Particles**
-- Bursts, not loops: emitters ship disabled and fire `Emit(EmitCount)`; median count 2. Richness is 5-9 roles
-  layered (about 18 emitters, 59 particles per effect group), never one emitter with a big count.
-- Half of all emitters are flat `VelocityPerpendicular` sprites (rings, wind, crescents) with near-zero speed that
-  grow along an ease-out size curve (33% of peak at t = 0.1, 80% at 0.5) and fade from ~0.45 transparency.
-- Travelling particles: high speed with Drag ~5 (3-9), so they cover their distance in the first third of life and hang.
-- Small solid particles shrink to 0 at constant opacity; big soft ones keep size and fade.
-- Flipbooks are OneShot: fps = frames / lifetime. Random start only on variant sheets (debris, blood).
-- ZOffset orders the stack: flat 0, smoke 0.7-1, glow 1.4, sparks/lines/flash 2, lightning 3.
+**Particles (S-tier: `reference/particles_stier.md` is the authority; read it before any emitter)**
+- **LightEmission 0 + Brightness 5-50 is the default for energy** (64 % of the study's 806 emitters). LE 1 only for
+  faint air (Brightness 0.01-2) and textures painted on black. LE -1..-10 with Brightness 15-50 only on < 0.1 s
+  saturated hot shapes.
+- **Flipbooks for anything that moves or changes shape** (51 % of study emitters, mostly 4x4 OneShot). Lifetime sets
+  the fps: hits 80-400, slashes 40-107, fire 15-50, wind 8-32, ground 2-15. Flipbooks keep flat transparency.
+- **A hit is 5-7 different silhouettes**, 0.03-0.1 s, fully opaque, dying by size on an 18-19-key ease, over a black
+  twin; plus a hold-then-cliff ring and one faint growing ring.
+- **Curves have 6-20 eased keys with envelopes**; squash animates against size; transparency holds then cuts with a
+  random envelope; `-50` transparency hardens a soft texture.
+- **No streams**: lines are single fast particles, burst volumes along the shape, trails, beams or rotating crescent
+  flipbooks; strobes are 0.3-0.5 s rate windows with big size/squash envelopes.
+- Bursts, not loops: emitters ship disabled and fire `Emit(EmitCount)`; median count 2.
+- Travelling particles: high speed with Drag 1-10 (smoke also TimeScale 0.6-0.85), so they stop dead and hang.
+- ZOffset ladder: glow -1..-0.5 < dark discs < slash crescents 0.5 < puffs 1 < sparks and disc bursts 3 < hit stars 3-4.
 
 **Colour and value**
-- One hue per effect. Big shapes are white/grey; the hue lives on sparks, lines, glow and HDR decals, pushed with
-  Brightness (~10 on saturated layers), not with colours above 1.
-- 80% of effect groups have a dark layer: a twin of the bright layer (same texture, size, life, count, timing)
-  with LightEmission -1 and Brightness 10-25, or Brightness 0, or black. Without it the effect washes out.
-- Smoke and dust take scene light (LightEmission 0.1-0.5, LightInfluence 0.35-0.7) and never go below ~0.3 transparency.
+- One saturated hue family per effect; mesh and particle colours match to the hex. Big particle shapes are white or
+  grey textures; Color + Brightness carry hue and value.
+- **Every bright layer has a dark partner**: same texture family at `#000000` / Brightness 0, 1.1-2.5x larger,
+  ZOffset behind, longer-lived (TimeScale 0.7). LightEmission on a black layer dials how much it darkens (0 full,
+  0.6 ≈ 40 %). Dark often fires first (0.1 s before its white twin).
+- Colour ramps burn to black while still opaque (fire `#FF3C15 → #661111 → #000000`); additive gradients fade by
+  colour (white → black). Hit stars may start black and end on the hue.
+- LightInfluence 0 on energy, 0.5-1 on matter (smoke, dust, rocks).
 
 **Meshes (they lead; property model and recipes in `reference/mesh_first.md`)**
 - About 16 mesh layers per hero hit in three bands: hot ≈ 0.2 s (start fully visible, fade linearly), body
@@ -200,6 +214,8 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
   lines, a cloned black twin on a random-position stream, a flipbook on a mesh smaller than it was authored for
   (`reference/mesh_first.md` §6).
 - Additive-only stacks with no dark layer; hue on the big shapes.
+- Beginner particles (the user's grade for the Getsuga builds): LightEmission 1 on energy, static single sprites
+  where a flipbook belongs, 2-3 key curves, one fading glow as "the hit", sprite streams for lines.
 - `task.wait` chains for stagger; emitting from templates; destroying a live emitter's parent to stop it.
 - Shake on wind-up, FOV restored to a constant, edits to the map's main ColorCorrection, bloom without a stack guard.
 - Dead attributes and two timings on one layer; zero-size Start poses; start transparency far above 1.
