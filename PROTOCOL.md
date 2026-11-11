@@ -60,6 +60,11 @@ In the same ledger, write the design before any code:
 3. **Revisions after user feedback** (the user has seen it in Studio): self-audit of the changed layers against
    corrections.md and the sections that govern them; no independent audit unless the user asks.
 
+4. **Screenshot check (when Studio is reachable):** build it, playtest, and capture the effect at its peak beats
+   from the player's camera. For each capture ask: does one layer cover most of the effect, or hide the layers
+   meant to read (the cut, the flash, the character)? If yes, find it (measure size x life x copies alive, or fire
+   layer groups alone) and fix it before reporting. "Looks energetic" is not a check.
+
 ## Time budget
 A new hero ability: about 20 minutes to a script the user can run. A revision: about 10. If you are past that,
 stop polishing and hand over what you have with the open items listed. The user's review in Studio is worth more
@@ -76,6 +81,15 @@ could not meet, what you could not verify (e.g. not run in Studio), and the ledg
 - Treating an unreviewed showcase or your own earlier work as a reference.
 - Skipping a phase because the change "is small". A fix to one layer still re-reads the corrections and the
   section that governs that layer, and still gets the self-audit.
+- **Coverage**: a layer that is opaque (peak transparency < 0.5) and large (more than a third of the effect's
+  width) may live no longer than about 0.1 s, or one repeat interval in a barrage. Count copies alive in repeated
+  units: lifetime / interval. Anything that stays opaque and big for longer buries the layers meant to read.
+- **Recipe out of context**: lifting one layer out of a mesh_first 4 stack (e.g. the [SS] W2 slash decal) and
+  using it alone, at its opaque start, with an orientation you invented. A recipe row is a layer of its stack.
+- **Dark twins in front**: a dark copy goes behind the bright layer as seen from the player's camera (further from
+  the caster, or lower ZOffset), never toward the camera.
+- Adding a mesh to every small repeated unit to satisfy "meshes carry hero effects": that rule is for the hero hit.
+  Light repeated hits (barrage slashes, rapid jabs) follow the study kit: flipbook crescents + bursts + one thin mesh.
 - Building the hero's main shape (the slash, the crescent, the beam body) from beams or sprites borrowed from a
   particle-led breakdown. If `mesh_first.md` §4 has no recipe for that shape, say so in the ledger and pick a catalog
   mesh of that family (`pick.py mesh crescent|slash|blade`), worn the decal-on-mesh way.

@@ -51,3 +51,22 @@ Format: date, ability, what the user said, the cause, the rule from now on.
   leaves is one trail dragged flat along the floor (ink-plume texture, dark edges built in).
 - **Rules from now on:** PROTOCOL hard bans (hero shape never from beams/sprites; flipbook Lifetime >= frames/60);
   PROTOCOL Phase 5 (one independent audit, bugs and rule breaks only, no loops) and the time budget.
+
+## 2026-11-10 · Blue slash barrage · "this effect dulls the rest of the effects, takes up a lot of space, doesn't look good and makes others hard to see"
+- **The layer:** each of the 8 slashes carried the [SS] W2 blue slash-streak decal mesh (8501563708 + 9581481497,
+  one-channel blue HDR) plus a black copy x1.1. Confirmed by measurement: every particle in a slash lives
+  0.05-0.35 s at moderate size; the decal starts fully opaque on a mesh ~14 studs wide and lives 0.5 s.
+- **Why it was chosen (causes):**
+  1. A rule applied as a quota: "meshes carry hero effects", so every slash "needed" a mesh layer, and W2 was the
+     only slash recipe in mesh_first 4. It was lifted out of its stack: in StarStruck it is one body layer among 16 on
+     a 40-stud pentagram stroke, seen once. Alone, with its opaque start and invented orientation, it became a slab.
+  2. Repetition was not counted: 0.5 s life at a 0.13 s interval = ~4 copies alive, so the slab covered the target
+     the whole barrage.
+  3. The dark twin was applied mechanically and placed wrong: the black copy sat 0.6 studs toward the caster, i.e.
+     in FRONT of the blue from the player's camera, so it greyed out everything behind it.
+  4. The first playtest screenshot showed the blue smears and they were judged "energetic" instead of being checked
+     for dominance.
+- **Fix:** both layers removed; the slash is carried by the kit's crescent flipbooks, star/shard burst and hit set,
+  as in the study kit. (Seen in the same review shot: the charge glow still alive at 0.85 s also washes the first
+  slashes; flagged to the user.)
+- **Rules from now on:** PROTOCOL hard bans "coverage" and "recipe out of context", and the Phase 5 screenshot check.

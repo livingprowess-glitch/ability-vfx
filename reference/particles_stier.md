@@ -160,6 +160,11 @@ earned it, and what the study does instead:
 8. **Lifetime tiers 2-3x apart**: hard shapes 0.03-0.1 s → slashes and meshes 0.2-0.4 s → wind 0.4-1.0 s → residue
    0.8-2.1 s (claw). Hold → release: one module re-fired with mesh durations x1.3-1.6 and particle lifetimes +0.8 s (vfx).
 
+## 8b. Coverage (learned from the barrage review)
+- Repeated units multiply coverage: copies alive = lifetime / interval. In the study, repeated pulses are faint
+  (wind at 8-10 % opacity) or short (hit sprites 0.05-0.1 s); nothing opaque and large outlives one interval.
+- Dark partners sit behind the bright layer from the player's view (ZOffset lower / further from the caster).
+
 ## 9. ZOffset ladder (fire_slash, consistent with the others)
 glow -1..-0.5 < dark discs -1..0 < slash crescents 0.5 < box puffs 1 < disc bursts and sparks 3 < hit stars 3-4;
 smoke 2-3 in front of floor rings; flat ground layers 0-0.1.
