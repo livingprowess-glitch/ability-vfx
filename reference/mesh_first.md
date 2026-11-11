@@ -152,8 +152,33 @@ Sizes are studs for Neon layers, `SpecialMesh.Scale` for decal layers. Scale who
 - [ ] Swirls carry RotSpeed and a random initial rotation; rings drop; pillars rise from under the floor; half the
       layers travel back or implode.
 - [ ] Remove every particle in your head: shape and direction still read from the meshes.
+- [ ] Continuity (§6): streams keep ≥ 6 alive, pulses overlap and fade in, gathering lines are bezier trails,
+      no cloned twins on random-position streams, every flipbook frame viewed and used at its authored scale.
 
-## 6. Runtime
+## 6. Continuity (nothing may look choppy)
+
+Learned from the Big Bang v2 correction (`corrections.md`). Charges, auras and gathering motion must read as one
+continuous thing, not a series of blinks.
+
+1. **Stream density:** any continuous emitter needs Rate × Lifetime ≥ 6 particles alive at once (never below 3).
+   A re-emitted mesh layer needs Duration × Rate ≥ 2 copies alive at once.
+2. **Nothing pops in:** streaming particles and re-emitted mesh copies start fully transparent and fade in over
+   the first 15-30 % of their life (`1 → 0.6 → 1`, keys `0:1,0.3:0.55,1:1`) [SVP principle 38, W fade-in].
+3. **Gathering / converging lines are trails moved along curves** ([Ar] ChargeBezier: spawn on a sphere surface,
+   fly a bezier path into the center over ~0.1-0.16 s with an accelerating ease, 0.1 s trail, width
+   1 → 0.6 → 0.27 → 0, mirrored twin rolled 180°). Sprite streaks are only for one-shot bursts of ≤ 0.1 s.
+4. **Dark value on streams rides on the same element:** fade the trail or particle colour to near-black along its
+   length or over its life [principle B12]. A cloned "black twin" emitter is only valid when both emitters burst
+   from the same point on the same frame (impact cores, rings). Never twin a random-position stream.
+5. **Streak textures are single clean shapes.** Check the texture at size in a pick sheet; a blurry clump of lines
+   reads as a smudge when stretched.
+6. **Flipbook decals only at their authored scale, after viewing every frame.** Tiling surface textures (the MeshFlip
+   orb frames are black diagonal noise) need the large mesh they were made for (≥ 13 studs); never on a small
+   mesh near the camera. At least 16 frames per second of life, or use a static decal with RotSpeed instead.
+7. **Charges spin up, impacts spin down:** a charge swirl's RotSpeed rises (6 → 18) as the charge builds; impact
+   and residue spin decays (5 → 0.3, 15 → 0).
+
+## 7. Runtime
 `runtime/MeshLayers.lua` plays this model: one RenderStepped loop; CFrame and Part.Size and SpecialMesh.Scale/Offset
 each on their own curve; transparency keyframes (fade-in supported) on decals or the part; decaying RotSpeed
 integrated about the mesh's axis; MaxInitRot and SpreadAngle; NumberRange durations; Rate pulses; decal flipbooks;

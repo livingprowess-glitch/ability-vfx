@@ -11,6 +11,11 @@ system and written up in our own words; numbers are medians and ranges across re
 user's `vfx-artist` study (github.com/livingprowess-glitch/vfx-artist) and is **mesh-carried**: it is in
 `reference/mesh_first.md` and it wins wherever the two disagree.
 
+**Before anything else: follow `PROTOCOL.md`** (load the sources in full, write a rules ledger with
+citations, design with a cited value for every layer, view every asset, audit yourself and with a fresh subagent).
+It applies to every build, review and fix, including small ones. Building from a general impression of this skill
+is the failure it exists to prevent.
+
 **Three hard rules**
 
 1. **Never guess an asset id.** Every texture and mesh id you put in an effect comes from `tools/pick.py`, and
@@ -191,6 +196,9 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
 - A hero effect whose main shape is particle cards; fewer mesh layers than its weight-class budget.
 - One emitter or one mesh doing a whole role; a uniform-scale opaque Neon sphere; a ring that only scales.
 - A small decal stretched over a long or thin mesh (it pixelates); saturated Neon on a layer that lives past 0.2 s.
+- Choppy continuous motion: sparse streams (Rate × Lifetime < 6), pulses that pop in, sprite streaks used as gathering
+  lines, a cloned black twin on a random-position stream, a flipbook on a mesh smaller than it was authored for
+  (`reference/mesh_first.md` §6).
 - Additive-only stacks with no dark layer; hue on the big shapes.
 - `task.wait` chains for stagger; emitting from templates; destroying a live emitter's parent to stop it.
 - Shake on wind-up, FOV restored to a constant, edits to the map's main ColorCorrection, bloom without a stack guard.

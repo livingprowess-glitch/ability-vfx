@@ -1,0 +1,69 @@
+# Build protocol (mandatory for every ability-vfx build, review or fix)
+
+You are about to build VFX with the ability-vfx skill. The failure this protocol prevents: reading the skill
+partially, forming a general impression, and building from that impression instead of the skill's actual rules
+and numbers. A general impression always loses the specific rules that make this user's effects look right. You
+may not build from memory, from a summary, or from what "usually" works. Every decision must be traceable to a
+line in a skill file that you read in this session.
+
+## Phase 0: Load the source of truth (no design yet)
+Read these in full with the Read tool. Do not grep them for a few lines; read the whole file or the whole named
+section. If the session was compacted or this is a later turn, read them again: earlier reads do not count.
+1. `SKILL.md`
+2. `reference/corrections.md`: every entry. These are the user's own reviews; they outrank everything else.
+3. `reference/mesh_first.md`: all sections (property model, rules, recipes, continuity, checklist).
+4. The 1-3 closest abilities: `breakdowns/INDEX.md`, then each chosen breakdown in full.
+5. The reference file for every layer type you will use (`particles.md`, `particle_stacks.md`, `beams_trails.md`,
+   `camera_screen_lighting.md`, `runtime.md`), at least the sections named in SKILL.md.
+
+## Phase 1: Write the rules ledger (a file, before any design)
+Create `_build/<ability>/ledger.md` in the working folder. In it:
+- One numbered line per rule that applies to THIS ability, written as a concrete check for this build, with its
+  source as `file §section`. Example: `R7 Hot layers (≤ 0.2 s) start at transparency 0 and fade linearly
+  (mesh_first §2, StarStruck).` Include every correction that could apply.
+- Aim for completeness, not brevity: a hero ability normally has 40+ applicable rules. If you have fewer than 25,
+  you skimmed: go back to Phase 0.
+- A "conflicts" list: anywhere two sources disagree, and which one wins (corrections > mesh_first > breakdowns >
+  other references > the measured game's statistics).
+
+## Phase 2: Design with citations
+In the same ledger, write the design before any code:
+- Beat sheet with times.
+- Mesh stack table, one row per layer: name, recipe it comes from (`mesh_first §4` row + source tag), the scale
+  factor k, mesh id, decal id + face + Color3, start → end size/scale, motion, rotation, spin, duration, start
+  transparency, curve. A value with no citation must be marked `INVENTED` with the reason. More than three
+  INVENTED values in a hero ability means you are designing from habit: replace them with recipe values.
+- Particle accent table, same rule: every property value cites a recipe in `particles.md` or a breakdown.
+- Camera, screen and light values, each citing the `camera_screen_lighting.md` lookup row.
+
+## Phase 3: Assets by looking
+- Every texture, mesh, decal and flipbook frame id goes through `tools/pick.py` (or `pick.py id`) and you Read the
+  sheet image. Flipbook frames you cannot find in the catalog: download their thumbnails and look at every frame.
+- Record in the ledger per id: sheet path, grade, one-line reason it fits this role at this size. No grade C
+  without telling the user; no grade D.
+
+## Phase 4: Build
+- Before writing each group of layers, re-read the ledger rows and the source section they cite. Do not write a
+  layer from memory of a section you read earlier.
+- Use the skill's runtime (`runtime/MeshLayers.lua`) and attribute names; do not invent a simpler runtime that
+  drops properties (spin, init rotation, spread, transparency keys, size vs scale curves).
+
+## Phase 5: Audit, twice
+1. **Self-audit:** go through every ledger rule and mark PASS or FAIL, quoting the line of code or the table row
+   that satisfies it. Fix every FAIL. Run the checklist in `SKILL.md` and `mesh_first.md` §5 the same way.
+2. **Independent audit:** start a fresh subagent with no access to your reasoning. Tell it to read `SKILL.md`,
+   `reference/corrections.md`, `reference/mesh_first.md` and the chosen breakdowns itself (not your summary), then
+   read your build and list every rule the build breaks, with file and line. Fix what it finds; repeat until it
+   finds nothing new. Do not argue the auditor down from memory: check the source.
+
+## Phase 6: Report
+Tell the user: which references and recipes the effect is built from, every INVENTED value and why, every rule you
+could not meet, what you could not verify (e.g. not run in Studio), and the ledger path.
+
+## Hard bans
+- Describing the skill in general terms ("the skill says meshes should be translucent") without the file and
+  section. If you cannot cite it, you have not read it.
+- Using a number from memory of an earlier build in this session instead of from the source.
+- Treating an unreviewed showcase or your own earlier work as a reference.
+- Skipping a phase because the change "is small". A fix to one layer still re-reads the corrections and the
+  section that governs that layer, and still gets audited.
