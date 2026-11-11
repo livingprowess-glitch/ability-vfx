@@ -93,7 +93,8 @@ def show(kind, rows):
             print(f"{'':>18}quality {g}: {r.get('quality', '') or '-'}{tag}")
         else:
             print(f"{r['id']:>16}  {r.get('name') or '(unnamed)':<30} x{r['uses']:<4} {r['classes']:<20} family={r.get('family', '')}"
-                  f"  size~{r.get('size_med', '')}  {r.get('materials', '')}  T~{r.get('transparency_med', '')}")
+                  f"  native={r.get('native_size') or '?'}  used~{r.get('size_med', '')}  {r.get('materials', '')}"
+                  f"  T~{r.get('transparency_med', '')}  source={r.get('source', '')}")
             print(f"{'':>18}look: {r.get('look', '')}  | tags: {r.get('tags', '')}  | {r.get('notes', '')}")
             print(f"{'':>18}seen as: {r.get('names', '')}  | in: {r.get('modules', '')}  | drive: {r.get('drive', '')}"
                   f"  | decal tex: {r.get('decal_textures', '')}  mesh tex: {r.get('textures', '')}")
@@ -136,7 +137,10 @@ def main():
                 show(kind, hit)
                 pd = os.path.join(CAT, "_picks")
                 os.makedirs(pd, exist_ok=True)
-                path = o.sheet or os.path.join(pd, f"{kind}_id_{'_'.join(r['id'] for r in hit)[:80]}.png")
+                path = os.path.join(pd, f"{kind}_id_{'_'.join(r['id'] for r in hit)[:80]}.png")
+                if o.sheet:  # one file per kind, so a mixed id list cannot overwrite itself
+                    root, ext = os.path.splitext(o.sheet)
+                    path = f"{root}_{kind}{ext or '.png'}"
                 lab = lambda r: (((grade_of(r) or "?") + " ") if kind == "tex" else "") + re.sub(r"^(pe|flip|beam|trail|decal|mesh)_", "", r.get("name") or "")
                 vfxcat.contact_sheet([(r["id"], r["id"], lab(r)[:24]) for r in hit], path, cols=6, cell=170, kind=kind)
                 print("\nPICK SHEET (Read this image before choosing): " + os.path.normpath(path))

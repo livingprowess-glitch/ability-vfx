@@ -1,181 +1,181 @@
-id	uses	classes	size_med	materials	colours	transparency_med	textures	decal_textures	drive	names	modules
-8501563708	330	SpecialMesh	0.3 x 0.3 x 0.2	Neon	#a3a2a5 #fcfaff #958988	1.0		9572542664 12318427672 125292877384397	curve-emit, start-end tween, script	End, Start, MeshImage, d, j, k	MedallionCrack, MuayThaiCrit2, FourthBurnerFinger, WhirlwindCutter, ArmadilloFX, StaggerKicks, FlameShikaiFX, DragonFist
-4681227436	105	MeshPart	15.2 x 5.9 x 14.8	Neon, SmoothPlastic	#f8f8f8 #ffffff #a3a2a5	1.0		108886089477305 9622368924	curve-emit, start-end tween, script	Start, End, a, b, c, Wind	GranReyCero, SuperstarCheer, ArrancarAwaken, ColmilloEffect, WhiteWalker_RockBarrage, ParasiteFX, FourthBurnerFinger, StarLariat
-7430299023	56	MeshPart	12.5 x 2.5 x 12.5	Neon	#a2a2a2 #949396 #f8f8f8	1.0		89931356173315 73599635411123	curve-emit, start-end tween	Start, End, 2	WhiteWalker_RockBarrage, ParasiteFX, FlowerVisuals, DragonFist, ThirdBurnerFinger, FourthBurnerFinger, SuperstarCheer, Effects.PetalSlashes
-84070513778170	26	MeshPart	6.3 x 0.9 x 6.3	Neon	#a3a2a5 #bcbcbc #c8c8c8	1.0		10847090006 9572542664	curve-emit, start-end tween	End, Start	StaggerKicks, ArmadilloFX, Kurohitsugi, DragonFist, SurgeFist, SurgeFistExplosion, BlastPunisher, BlastPunisherDash
-750305703	24	MeshPart	18.1 x 1.1 x 18.1	Neon	#ffffff #d1d1d1 #cacbd1	1.0			curve-emit, start-end tween	Start, End	GranReyCero, MedallionCrack, HollowCutterFX, HeiligVerbegun, SurgeFist, BlastPunisher, BlastPunisherDash, UpwardsKick
-121387125059545	24	MeshPart	8.9 x 2.4 x 8.6	Neon	#ffffff	1.0			curve-emit	Start, End	RoundKick, WaypointKick, HeiligVerbegun, SurgeFist, BlastPunisher, BlastPunisherDash, UpwardsKick, 360Slash
-136867373491158	20	SpecialMesh	1.9 x 1.5 x 1.9		#a3a2a5	1.0		107138475066304 128598236397646 13712011229	curve-emit, start-end tween, script	End, Start	FinalBreath, 360Slash, WhiteWalker_RockBarrage, WhitewalkerSlam, SwingingThrow_OnGrab, FlashStrike, FalseCutter, Schlagen
-17700114556	20	SpecialMesh	0.1 x 0.1 x 0.1		#a3a2a5	1.0		18560112342 119902961527895 89458847117516	curve-emit, start-end tween	Start, End	GranReyCero, DefaultBladeSnap, HollowCutterFX, DragonMagmaFly, StarFlash, SuperstarCheer, HeiligVerbegun, MuayThaiCrit2
-5423346840	18	MeshPart	14.0 x 5.5 x 13.5	Neon	#a7a7a7 #ffffff #f8f8f8	1.0			curve-emit, start-end tween	End, Start	GranReyCero, StarLariat, FireballEnableVFX, SplittingStandstill_FX, SuperstarCheer, Incinerator
-7472640445	18	MeshPart	11.2 x 1.8 x 11.2	Neon	#f8f8f8 #949396	1.0			curve-emit	End, Start	FlameShikaiFX, MedallionCrack, ParasiteFX, UpwardsKick, FalseCutter, DefaultBladeSnap, Tenran, RoarLoop
-7423457269	18	SpecialMesh	1.7 x 3.8 x 1.6	Neon	#a3a2a5	1.0		18280512172 12318427672 10423614733	curve-emit, start-end tween, script	End, Start	StaggerKicks, FellCrescent, RoundKick, WaypointKick, FlashStrike, ThrustFX, FalseCutter
-70748882767267	16	SpecialMesh	2.7 x 8.1 x 8.1	Neon	#a3a2a5	1.0		86131384216074 127104276637924 108886089477305	curve-emit	Start, End	ParasiteFX, FellCrescent, FinalBreath, ThrustFX, 360Slash, Schlagen, 360Lightning
-5922911496	14	MeshPart	19.3 x 13.5 x 20.7	Neon	#f8f8f8 #4995f8 #848484	1.0			start-end tween, curve-emit	End, Start	GranReyCero, StarEagleKick, WhiteWalker_RockBarrage, FinalBreath, ArmDetach
-4920625565	14	MeshPart	14.6 x 2.0 x 14.2	Neon	#edeaea #f8f8f8 #ffffff	1.0			curve-emit, start-end tween	Start, End	FinalBreath, ArmadilloFX, PiercingDraw, DragonFist_Part2, HeiligVerbegun, UpwardsKick
-7211026250	12	MeshPart	8.5 x 2.5 x 8.3	Neon	#9e9c9c	1.0			curve-emit	Start, End	ThirdBurnerFinger, Effects.PetalSlashes, GranReyCero, FlowerVisuals
-7722530552	12	SpecialMesh	14.6 x 35.2 x 14.6	Neon	#a3a2a5 #f8f8f8	1.0		108886089477305 86131384216074 7639015692	curve-emit	Start, End	ParasiteFX, ThrustFX, 360Slash, DefaultBladeSnap, Schlagen, 360Lightning
-79805169658691	12	SpecialMesh	0.5 x 0.4 x 0.4		#a3a2a5	1.0		109567425736652 72971395373637 73070588325551	curve-emit, script	Start, End	Ressureccion, ParasiteFX, FinalBreath, 360Slash, DefaultBladeSnap
-93715862823147	12	MeshPart	7.5 x 1.6 x 7.5	Neon	#a3a2a5	1.0			start-end tween, curve-emit	Start, End	ThirdBurnerFinger, Effects.PetalSlashes, FlowerVisuals, FourthBurnerFinger
-5769821635	12	MeshPart	5.7 x 0.0 x 2.1	Neon	#a3a2a5	1.0			curve-emit	Start, End	SurgeFist, BlastPunisher, BlastPunisherDash
-5922911630	11	MeshPart	10.0 x 10.8 x 10.0	Neon	#a3a2a5	1.0		125106721159374 86209946558702 123821778505623	start-end tween, script, curve-emit	Start, End, c, d	ColmilloEffect, CeroMetralleta, FireballEnableVFX, GranReyCero, FirstBurnerFinger
-18739246604	11	SpecialMesh	0.0 x 0.0 x 0.0	Neon	#a3a2a5	1.0		132618291249051 10439914655	script	Start, End, h, PillarUpTemplate, Dash	BreakerFist, TempestCombo, ColmilloEffect, KatanaCrit, ShikaiActivate, BreakerFist[OLD], Dragonlash, DropKick
-7628060784	11	SpecialMesh	3.4 x 19.2 x 3.4		#a3a2a5	1.0		107730493714449 7555875456 123411397238768	script, curve-emit	Start2, End, Start	MuayThaiCrit2, DefaultBladeSnap, HighPostureHit, TempestCombo, Hainawa, BreakerFist[OLD], Dragonlash, DropKick
-7472102456	10	MeshPart	9.8 x 0.7 x 9.8	Neon	#f8f8f8 #a3a3a3 #8c8c8c	1.0			curve-emit	End, Start	MuayThaiCrit2, WhiteWalker_RockBarrage, FlowerVisuals, UpwardsKick
-92402376579619	10	MeshPart	18.9 x 8.5 x 18.9	Neon	#ffffff #fcfaff	1.0	130908160381655 114596849579469 86209946558702		curve-emit	Start, End	FlyingCyclone, BaseFinisher, FireballEnableVFX
-7183193418	10	MeshPart	9.7 x 6.1 x 10.5	Neon	#a3a2a5 #949396 #ffffff	1.0			curve-emit	Start, End	FlameShikaiFX, FlowerVisuals, FourthBurnerFinger, FinalBreath, DefaultBladeSnap
-5922911838	10	MeshPart	13.2 x 3.2 x 13.2	Neon	#888888 #88611e	1.0			curve-emit	Start, End	ThirdBurnerFinger, Effects.PetalSlashes, FlowerVisuals
-14251493221	10	SpecialMesh	0.1 x 0.1 x 0.1		#a3a2a5 #7b7b7d	1.0		125292877384397 14251744066 14251973169	curve-emit	Start, End	WhirlwindCutter, RoundKick, WaypointKick
-13326056785	10	SpecialMesh	11.7 x 95.0 x 11.7		#a3a2a5	1.0		128598236397646	curve-emit, script	Start, End	360Slash
-5697933202	9	MeshPart	26.7 x 21.8 x 26.7	ForceField	#f8f8f8 #ff0000	1.0	2930247814		curve-emit, script	Start, End, JailContainer	Kurohitsugi, ArmadilloFX, DragonFist, SurgeFistExplosion, CeroMetralleta
-1726537151	8	MeshPart	25.0 x 0.6 x 25.0	Neon	#ffffff	1.0			start-end tween	End, Start	GranReyCero, StarEagleKick, DragonMagmaFly
-104200487677378	8	SpecialMesh	1.7 x 1.7 x 1.7		#a3a2a5	1.0		99376117551803	start-end tween	Start, End	SwingingThrow_OnGrab, WhiteWalker_RockBarrage, WhitewalkerSlam
-5697180926	8	MeshPart	7.9 x 4.3 x 7.7	Neon	#c8c8c8	1.0			start-end tween, curve-emit	Start, End	StaggerKicks, DragonMagmaFly, MuayThaiCrit2
-71508918655028	8	SpecialMesh	1.0 x 1.4 x 1.0	Neon	#a3a2a5 #949396	1.0		89931356173315	curve-emit, start-end tween	Start, End	DragonFist, ParasiteFX, FlameShikaiFX
-78165263765331	8	MeshPart	14.8 x 3.9 x 14.6	Neon	#fafafa #fa7334	1.0			curve-emit	Start, End	FlameShikaiFX, FinalBreath, Schlagen, 360Lightning
-1851169338	8	MeshPart	10.0 x 0.7 x 10.0	Neon	#a3a2a5	1.0			start-end tween, curve-emit	Start, End	FlowerVisuals, FourthBurnerFinger
-5671930987	8	MeshPart	8.5 x 7.5 x 7.5	Neon	#a3a3a3 #8c8c8c #581616	1.0		18857903685	curve-emit, start-end tween	End, Start	DragonFist_Part2, FinalBreath, UpwardsKick, BaseFinisher
-4936753590	8	MeshPart	7.3 x 6.0 x 5.5	Neon	#ffffff	1.0			curve-emit	End, Start	DragonFist_Part2, FinalBreath, UpwardsKick, FalseCutter
-6351288405	8	MeshPart	15.6 x 13.1 x 15.5	Neon	#a3a2a5 #fcfaff	1.0			curve-emit	Start, End	StarLariat, UpwardsKick, FalseCutter, Tenran
-10691561431	7	MeshPart	18.0 x 18.0 x 18.0	Neon, Glass	#a3a2a5 #000000 #f8f8f8	4.0			script, attr tween	Distort, Bubble, BubbleMesh, Outer, Center, Outline	GranReyCero, DistortionBubbleTrack, StarEagleKick, Kurohitsugi
-10248063848	7	SpecialMesh	0.5 x 0.2 x 0.5	Neon	#a3a2a5 #f83e3e	1.0		10291478297 10291336427 10248571943	curve-emit, script	End, Start, slash2	WhirlwindCutter, SplittingStandstill_FX
-5787412714	6	MeshPart	8.4 x 2.5 x 8.9	Neon	#7d7d7d #ffffff	0.9			script, start-end tween	a, b, End, Start	ColmilloEffect, GranReyCero
-132076825196721	6	MeshPart	18.8 x 2.9 x 18.8	Neon	#f8f8f8	1.0			start-end tween, curve-emit	Start, End	GranReyCero, StarFlash
-119539621916735	6	MeshPart	5.6 x 3.9 x 5.6	Neon	#989898 #ffffff	1.0			curve-emit, start-end tween	Start, End	DragonFist, FirstBurnerFinger, FinalBreath
-11326621393	6	SpecialMesh	1.7 x 1.1 x 1.7	820	#a3a2a5	1.0		11325585309 11325585920 11325585629	curve-emit	End, Start	WhirlwindCutter
-5370376390	6	MeshPart	5.5 x 1.0 x 5.5	Neon	#ff4949	1.0			curve-emit	End, Start	SurgeFist, BlastPunisher, BlastPunisherDash
-9461802538	5	MeshPart	14.7 x 0.0 x 13.6	Neon	#d2d1d4	1.0		9462114938 10780069857 9508144743	script	Slash, Slash2, Slash (farmed), Slasholder, Slashold	Effects.Slash, Effects.Slash2, Effects.Slash (farmed), Effects.Slasholder, Effects.Slashold
-8418190596	4	SpecialMesh	3.0 x 6.0 x 3.0		#a3a2a5	1.0		7555875456	script	d, e	ColmilloEffect
-18651634841	4	MeshPart	11.0 x 4.2 x 11.0	Neon	#f8f8f8 #8c8c8c	1.0			start-end tween, curve-emit	End, Start	StarEagleKick, UpwardsKick
-4849911853	4	MeshPart	13.7 x 2.8 x 14.1	Neon	#f8f8f8	1.0			start-end tween	Start, End	StarEagleKick, StarFlash
-14425625600	4	MeshPart	18.4 x 18.4 x 18.4	Glass	#f8f8f8	1.0			curve-emit	Start, End	WhiteWalker_RockBarrage
-4933939180	4	MeshPart	23.1 x 17.7 x 23.2	Neon	#ababab	1.0			curve-emit	Start, End	WhiteWalker_RockBarrage, ArrancarAwaken
-120122174162771	4	MeshPart	8.9 x 1.5 x 9.9	Neon	#799dff #00aaff	0.2			script	IcePart, IceSheet	WhitewalkerSlam, PenguinFX, IceFreeze, Effects.IceSheet
-12771419678	4	MeshPart	44.7 x 26.0 x 44.7	Neon	#4089ff #ffffff	1.0			curve-emit, start-end tween	End, Start	GranReyCero
-5774635802	4	MeshPart	64.8 x 6.9 x 64.8	Neon	#4089ff #658cff	1.0			start-end tween	End, Start	GranReyCero
-4316118084	4	MeshPart	63.2 x 43.2 x 63.2	Neon	#508dff #a3a2a5	1.0			start-end tween, curve-emit	Start, End	GranReyCero, Ressureccion
-120381169720201	4	SpecialMesh	76.1 x 62.2 x 75.6	Neon	#a3a2a5	1.0		16892231149	start-end tween	Start, End	GranReyCero
-15992361409	4	SpecialMesh	0.6 x 0.4 x 0.6	Neon	#a3a2a5	1.0		15900785401	curve-emit, script	Start, End, MeshImage, WindReverse	ParasiteFX, BossSummon, Effects.WindReverse
-15093843406	4	SpecialMesh	4.8 x 2.7 x 2.7		#a3a2a5	1.0		140362134524123	curve-emit	End, Start	ParasiteFX, FinalBreath
-14656986640	4	MeshPart	7.7 x 5.4 x 5.4	Neon	#ffffff	1.0			curve-emit	Start, End	ParasiteFX, FinalBreath
-15400721273	4	SpecialMesh	4.3 x 4.3 x 2.4		#a3a2a5	1.0		13575244871	curve-emit	End, Start	DragonFist_Part2, FinalBreath
-71480905683012	4	SpecialMesh	7.2 x 7.4 x 7.2		#a3a2a5	1.0		18653673741	start-end tween	Start, End	SwingingThrow_OnGrab
-76778499745845	4	MeshPart	32.8 x 2.0 x 32.8	Neon	#a3a2a5	1.0			start-end tween, curve-emit	End, Start	FourthBurnerFinger, Ressureccion
-489415286	4	SpecialMesh	12.4 x 41.0 x 11.3	Ice, Neon	#a3a2a5 #8c8c8c	1.0		18857903685	curve-emit	End, Start	HeiligVerbegun, UpwardsKick
-6582567291	4	SpecialMesh	17.0 x 88.8 x 16.2		#ffffff	1.0		15797026410	start-end tween	Start, End	BloodTax
-15499321195	4	SpecialMesh	16.9 x 16.9 x 16.9	SmoothPlastic	#a3a2a5	1.0		13575244746	start-end tween	Start, End	BloodTax
-13977609871	4	SpecialMesh	14.5 x 7.2 x 14.5	Neon	#111111	1.0		13977582544	curve-emit	End, Start	BloodTax
-74866045971507	4	MeshPart	9.6 x 2.7 x 0.1	Neon	#ffffff	1.0			curve-emit	End, Start	MuayThaiCrit2
-14254104486	3	MeshPart	25.4 x 25.4 x 98.7	Neon, ForceField	#ff0606 #bd3333 #ff8181	0.45			attr tween	FF, Red, White	Cero
-5922651859	3	MeshPart	90.0 x 35.0 x 35.0	Neon	#a3a2a5	1.0			start-end tween, script	Shock, Start, End	GranReyCero, Cero
-5946435396	3	MeshPart	75.0 x 58.0 x 75.0	Neon	#a3a2a5	1.0			start-end tween, script	Shock, End, Start	GranReyCero, Cero
-5926607506	3	MeshPart	115.0 x 35.0 x 35.0	Neon	#417dff #ff0000	1.0			start-end tween, script	ColorPart, Start, End	GranReyCero, Cero
-15686256212	3	MeshPart	5.0 x 2.6 x 5.0	Neon	#a3a3a3	0.6			script	b	ColmilloEffect
-79093649282943	3	MeshPart	7.0 x 7.9 x 7.0	Neon	#a3a3a3	0.6			script	c	ColmilloEffect
-3454554153	3	MeshPart	1.6 x 1.2 x 1.6	Neon	#3737f8 #303af8 #f8f8f8	-12.15			script	e, d, Circle	ColmilloEffect, FellCrescent
-81201759750966	3	MeshPart	0.4 x 0.4 x 0.4	Neon	#6589ff #afddff	1.0			attr tween	Orb / Trail	ELOGainEffect, LetztStil, BowChargeVisuals
-103303353189974	3	MeshPart	1.9 x 0.5 x 5.0		#a3a2a5	1.0			script	001	Effects.CamRigWithLetterBox
-86127234895616	3	MeshPart	1.9 x 0.5 x 5.0		#a3a2a5	1.0			script	002	Effects.CamRigWithLetterBox
-15288629614	2	MeshPart	117.8 x 117.2 x 117.7	Glass, Neon	#ffffff #362e3b	2.0			attr tween	NewInversion	DistortionBubble, CeroMetralleta
-5644846238	2	MeshPart	5.0 x 2.6 x 5.3	Slate	#635f62				script	Rock	WhiteWalker_RockBarrage, RockCharm
-7167100055	2	MeshPart	14.6 x 14.6 x 20.6	Neon	#0989cf	1.0			curve-emit	Start, End	WhiteWalker_RockBarrage
-5704434847	2	MeshPart	70.3 x 29.1 x 70.3	Neon	#4781ff	1.0			start-end tween	Start, End	GranReyCero
-94345505910150	2	MeshPart	204.1 x 50.1 x 191.0	Neon	#ff7950 #ffffff	1.0			start-end tween	End, Start	GranReyCero
-79301798897773	2	SpecialMesh	19.9 x 10.4 x 19.9	Neon	#a3a2a5	1.0			start-end tween	Start, End	GranReyCero
-133837435927928	2	MeshPart	415.7 x 73.8 x 380.1	Neon	#a3a2a5	1.0			start-end tween	End, Start	GranReyCero
-89036317027705	2	SpecialMesh	0.1 x 0.2 x 0.1		#a3a2a5	1.0		92607871685254	curve-emit	End, Start	ArmadilloFX
-116910731309687	2	MeshPart	0.4 x 0.4 x 0.4		#fd0004	0.2			attr tween	Middle	ELOGainEffect, LetztStil
-15551223919	2	SpecialMesh	0.3 x 0.2 x 0.3	Neon	#a3a2a5	1.0		138115543262741	curve-emit	Start, End	PiercingDraw
-5638740836	2	MeshPart	33.0 x 31.7 x 9.0	Neon	#9d9d9d	1.0			curve-emit	End, Start	ParasiteFX
-110109841010559	2	MeshPart	14.5 x 16.8 x 14.7	Neon	#a3a2a5	1.0		86131384216074	curve-emit	End, Start	ParasiteFX
-117822161592368	2	MeshPart	4.5 x 1.1 x 4.5	Neon	#ebebeb	1.0			curve-emit	Start, End	JunichiroIntroCam
-95495228642245	2	MeshPart	23.6 x 27.8 x 23.9	Neon	#799dff #f8f8f8	0.55			script	IcePillar, IcePillarStartup	IcePillar
-7183193422	2	MeshPart	3.0 x 7.2 x 3.0	Neon	#f8f8f8	1.0			start-end tween	End, Start	DragonFist
-16018479316	2	SpecialMesh	4.7 x 2.5 x 4.7		#a3a2a5	1.0		8114032502	curve-emit	Start, End	SwingingThrow_OnGrab
-16400873344	2	SpecialMesh	1.8 x 2.2 x 1.8	Neon	#a3a2a5	1.0		119777942303338	start-end tween	Start, End	FirstBurnerFinger
-15751865424	2	SpecialMesh	0.1 x 0.1 x 0.1		#a5a5a5	1.0	15752000979	15752000979	start-end tween	Start, End	FourthBurnerFinger
-12205636999	2	MeshPart	5.0 x 5.0 x 5.0	Glass, Neon	#ffffff	1.0			start-end tween	Start, End	StarFlash
-6351288657	2	MeshPart	23.7 x 16.5 x 23.8	Neon	#f8f8f8	1.0			curve-emit	Start, End	StarLariat
-101026750100280	2	MeshPart	11.4 x 9.3 x 11.6	Neon	#ffb561	1.0			curve-emit	End, Start	SuperstarCheer
-5697180531	2	MeshPart	14.2 x 5.7 x 1.3	Neon	#a3a2a5	1.0			curve-emit	End, Start	FinalBreath
-5697180112	2	MeshPart	14.2 x 5.7 x 1.3	Neon	#a3a2a5	1.0			curve-emit	End, Start	FinalBreath
-1668442348	2	SpecialMesh	47.5 x 357.7 x 47.5	SmoothPlastic	#a3a2a5	1.0		14974940502	curve-emit	Start, End	HeiligVerbegun
-11067917371	2	SpecialMesh	20.3 x 20.3 x 81.7	Neon	#000000	1.0			script	Start, End	HeiligVerbegun
-7225571664	2	SpecialMesh	8.3 x 13.2 x 8.3		#a3a2a5	1.0		17495697964	curve-emit	Start, End	UpwardsKick
-96424733832109	2	MeshPart	10.6 x 12.8 x 9.8	Neon	#e7e7ec	1.0			curve-emit	Start, End	UpwardsKick
-117701979506507	2	MeshPart	7.2 x 6.6 x 7.2	Neon	#ffffff	1.0			curve-emit	Start, End	360Slash
-84247499246332	2	SpecialMesh	3.0 x 3.0 x 3.0		#a3a2a5	1.0		91371025265797	script	Start, End	DefaultBladeSnap
-7471918216	2	MeshPart	14.8 x 1.6 x 6.5	Neon	#f8f8f8	1.0			curve-emit	End, Start	Tenran
-7183193419	2	MeshPart	9.9 x 2.0 x 9.8	Neon	#a3a2a5	1.0			curve-emit	Start, End	Tenran
-3641410933	2	MeshPart	11.6 x 14.0 x 12.5	Neon	#f8f8f8	1.0			curve-emit	Start, End	Tenran
-12626696970	2	MeshPart	16.4 x 12.4 x 15.6	Neon	#9fa1ac	1.0			curve-emit	Start, End	Tenran
-7337203849	2	MeshPart	32.5 x 1.4 x 32.5	ForceField, Neon	#ff5a5a	0.96			script	Light, Fill	BossZoneIndicator_Circle
-93431986665839	2	SpecialMesh	33.7 x 17.8 x 33.7		#a3a2a5	1.0		10337734028	start-end tween	End, Start	RoarLoop
-9692213763	1	SpecialMesh	4.4 x 1.3 x 4.4	Neon	#a3a2a5	0.95	9691918583		script	Part_old	LavaParts
-94265884837681	1	MeshPart	9.6 x 1.5 x 9.7	Neon	#ffa273				script	Part	LavaParts
-9645431458	1	SpecialMesh	12.3 x 5.9 x 7.6	Neon	#58d8ff		9645434864		script	Blade	Beurteilung
-6553284529	1	MeshPart	27.0 x 90.0 x 27.0	Neon	#111111				script	Swirl	Cero
-4729380505	1	MeshPart	17.0 x 17.0 x 17.0	Glass	#ffffff	15.0			script	a	ColmilloEffect
-128776190160271	1	SpecialMesh	1.7 x 1.7 x 1.7		#a3a2a5	0.01	115683223348859		script	SpiritGreatsword	RadiantEdge
-85444982723134	1	MeshPart	20.4 x 30.5 x 15.2	Glass	#352030				script	006	Kurohitsugi
-93443947534188	1	MeshPart	24.7 x 29.8 x 23.8	Glass	#352030				script	005	Kurohitsugi
-91114139645824	1	MeshPart	18.9 x 18.6 x 13.4	Glass	#352030				script	004	Kurohitsugi
-104889698305014	1	MeshPart	10.3 x 28.3 x 24.7	Glass	#352030				script	003	Kurohitsugi
-107783352227651	1	MeshPart	24.7 x 21.2 x 24.7	Glass	#352030				script	002	Kurohitsugi
-135670208594936	1	MeshPart	23.3 x 17.7 x 18.0	Glass	#352030				script	001	Kurohitsugi
-105592683841604	1	MeshPart	13.8 x 17.1 x 24.7	Glass	#352030				script	Cube_cell	Kurohitsugi
-117014412246977	1	MeshPart	24.9 x 11.7 x 24.9	Neon	#9f82ff			16756014301	script	InnerPart	Kurohitsugi
-85376455649217	1	MeshPart	47.7 x 105.8 x 47.7		#a3a2a5				script	OuterMesh	Kurohitsugi
-482906818	1	MeshPart	0.2 x 0.2 x 0.2	Glass	#5a0000				script	Drop	GranReyCero
-847989174	1	MeshPart	2.9 x 0.0 x 3.2	Glass	#6e0000	0.5			script	Puddle1	GranReyCero
-9896474690	1	MeshPart	2.9 x 0.1 x 2.9	Glass	#640000	0.25			script	Puddle2	GranReyCero
-4743523462	1	MeshPart	2.9 x 0.0 x 3.2	Glass	#5a0000	0.2			script	Puddle3	GranReyCero
-563974169	1	MeshPart	13.7 x 0.1 x 13.7	1552	#82cfff				script	IceTrail	PenguinFX
-121121847676577	1	SpecialMesh	0.5 x 0.2 x 0.5		#a3a2a5		131302769730124		script	LavaMesh	MagmaPool
-87365706955067	1	MeshPart	20.6 x 36.8 x 20.0	Neon	#799dff	0.2			script	087	IcePillar
-79244754730187	1	MeshPart	17.0 x 44.3 x 17.9	Neon	#799dff	0.2			script	089	IcePillar
-72314089817203	1	MeshPart	22.8 x 51.1 x 17.6	Neon	#799dff	0.2			script	090	IcePillar
-127824204528401	1	MeshPart	13.3 x 36.2 x 17.8	Neon	#799dff	0.2			script	091	IcePillar
-133914059679750	1	MeshPart	12.6 x 40.0 x 17.1	Neon	#799dff	0.2			script	092	IcePillar
-18264658702	1	MeshPart	24.2 x 55.8 x 24.1	Glass	#b7fffd	0.22			script	IcePillarBig	IcePillar
-72586399956368	1	MeshPart	12.8 x 12.8 x 65.1	Neon	#61a6c6				script	Beam	Sokatsui
-137425180738001	1	MeshPart	2.5 x 0.1 x 2.4	Neon	#ff8a47				script	FlameHalo	FlawlessCharm
-133743230147441	1	MeshPart	5.9 x 1.3 x 6.1	Neon	#f8f8f8				script	IcePartHighlight	IceFreeze
-13131329161	1	MeshPart	17.4 x 0.0 x 18.3		#a3a2a5	1.0			script	FireFloor	FourthBurnerFinger
-17298932627	1	MeshPart	13.5 x 72.1 x 13.5	Neon	#bdd4ce				attr tween	MAINBEAM	LetztStil
-6192559867	1	MeshPart	4.1 x 0.3 x 0.1	SmoothPlastic	#cacbd1	1.0			script	Fake_Blade	Ressureccion
-10849341506	1	MeshPart	6.0 x 48.1 x 6.0	Neon	#a3a2a5	1.0			script	Cone	OLDSokatsui
-12640007832	1	MeshPart	40.0 x 2.0 x 40.0	ForceField	#ff5a5a				script	OuterRing	BossZoneIndicator_Circle
-14025642983	1	MeshPart	0.7 x 0.7 x 1.1		#111111				script	Upper	NotMyType
-14076147659	1	MeshPart	0.1 x 0.1 x 0.5	Neon	#da8541				script	Eyes	NotMyType
-14025642829	1	MeshPart	0.6 x 0.7 x 0.9		#111111				script	Lower	NotMyType
-14356646609	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	Limb1	NotMyType
-14356646459	1	MeshPart	1.0 x 1.1 x 1.3		#aa00aa				script	Tail	NotMyType
-14356646458	1	MeshPart	0.8 x 0.6 x 0.5		#aa00aa				script	Head	NotMyType
-14356646577	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	Limb3	NotMyType
-14356646461	1	MeshPart	0.5 x 0.7 x 1.0		#aa00aa				script	LeftAntenna	NotMyType
-14356646460	1	MeshPart	1.2 x 0.8 x 0.9		#aa00aa				script	UpperMiddle	NotMyType
-14356646462	1	MeshPart	0.4 x 0.7 x 1.1		#aa00aa				script	RightAntenna	NotMyType
-14356646454	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	LowerMiddle	NotMyType
-14356646608	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	Limb2	NotMyType
-14356646486	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	Limb4	NotMyType
-11470920170	1	MeshPart	0.8 x 9.7 x 0.1	SmoothPlastic	#111111	1.0			script	L	Effects.CameraRig
-11470920011	1	MeshPart	0.8 x 9.7 x 0.1	SmoothPlastic	#111111	1.0			script	R	Effects.CameraRig
-11470920001	1	MeshPart	2.0 x 0.7 x 2.0	SmoothPlastic	#111111	1.0			script	Bone	Effects.CameraRig
-11470919993	1	MeshPart	5.2 x 0.8 x 0.1	SmoothPlastic	#111111	1.0			script	001	Effects.CameraRig
-11470919968	1	MeshPart	5.2 x 0.8 x 0.1	SmoothPlastic	#000000	1.0			script	002	Effects.CameraRig
-13343604529	1	MeshPart	3.2 x 0.4 x 0.2	Neon	#111111	1.0			script	letterboxbot	Effects.CamRigWithLetterBox
-13343604538	1	MeshPart	1.0 x 0.6 x 0.4		#a3a2a5			15431991	script	camera	Effects.CamRigWithLetterBox
-13343604539	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	L	Effects.CamRigWithLetterBox
-13343604555	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	L	Effects.CamRigWithLetterBox
-13343604559	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	L	Effects.CamRigWithLetterBox
-13343604588	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	L	Effects.CamRigWithLetterBox
-13343604547	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	R	Effects.CamRigWithLetterBox
-13343604571	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	R	Effects.CamRigWithLetterBox
-13343604603	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	R	Effects.CamRigWithLetterBox
-13343604616	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	R	Effects.CamRigWithLetterBox
-13343604651	1	MeshPart	3.2 x 0.4 x 0.2	Neon	#111111	1.0			script	letterboxtop	Effects.CamRigWithLetterBox
-643098245	1	MeshPart	14.0 x 1.2 x 14.0		#a3a2a5	0.1	643064975		script	Shockwave	Effects.Shockwave
-757168289	1	MeshPart	0.2 x 4.9 x 0.2	Neon	#f8f8f8	0.5			script	Line	Effects.Line
-991968698	1	MeshPart	2.0 x 0.5 x 10.0	Neon	#a3a2a5	0.2			script	SlashEffect	Effects.SlashEffect
-7001758539	1	MeshPart	9.7 x 0.7 x 9.3	Ice	#f8f8f8				script	IceSheet2	Effects.IceSheet2
+id	source	native_size	uses	classes	size_med	materials	colours	transparency_med	textures	decal_textures	drive	names	modules
+8501563708	reference game		330	SpecialMesh	0.3 x 0.3 x 0.2	Neon	#a3a2a5 #fcfaff #958988	1.0		9572542664 12318427672 125292877384397	curve-emit, start-end tween, script	End, Start, MeshImage, d, j, k	MedallionCrack, MuayThaiCrit2, FourthBurnerFinger, WhirlwindCutter, ArmadilloFX, StaggerKicks, FlameShikaiFX, DragonFist
+4681227436	reference game	11.13x8.67x11.34	105	MeshPart	15.2 x 5.9 x 14.8	Neon, SmoothPlastic	#f8f8f8 #ffffff #a3a2a5	1.0		108886089477305 9622368924	curve-emit, start-end tween, script	Start, End, a, b, c, Wind	GranReyCero, SuperstarCheer, ArrancarAwaken, ColmilloEffect, WhiteWalker_RockBarrage, ParasiteFX, FourthBurnerFinger, StarLariat
+7430299023	reference game	2.6x0.26x2.51	56	MeshPart	12.5 x 2.5 x 12.5	Neon	#a2a2a2 #949396 #f8f8f8	1.0		89931356173315 73599635411123	curve-emit, start-end tween	Start, End, 2	WhiteWalker_RockBarrage, ParasiteFX, FlowerVisuals, DragonFist, ThirdBurnerFinger, FourthBurnerFinger, SuperstarCheer, Effects.PetalSlashes
+84070513778170	reference game	50.0x11.5x50.0	26	MeshPart	6.3 x 0.9 x 6.3	Neon	#a3a2a5 #bcbcbc #c8c8c8	1.0		10847090006 9572542664	curve-emit, start-end tween	End, Start	StaggerKicks, ArmadilloFX, Kurohitsugi, DragonFist, SurgeFist, SurgeFistExplosion, BlastPunisher, BlastPunisherDash
+750305703	reference game	199.95x2.15x199.95	24	MeshPart	18.1 x 1.1 x 18.1	Neon	#ffffff #d1d1d1 #cacbd1	1.0			curve-emit, start-end tween	Start, End	GranReyCero, MedallionCrack, HollowCutterFX, HeiligVerbegun, SurgeFist, BlastPunisher, BlastPunisherDash, UpwardsKick
+121387125059545	reference game	2.44x0.48x2.29	24	MeshPart	8.9 x 2.4 x 8.6	Neon	#ffffff	1.0			curve-emit	Start, End	RoundKick, WaypointKick, HeiligVerbegun, SurgeFist, BlastPunisher, BlastPunisherDash, UpwardsKick, 360Slash
+136867373491158	reference game		20	SpecialMesh	1.9 x 1.5 x 1.9		#a3a2a5	1.0		107138475066304 128598236397646 13712011229	curve-emit, start-end tween, script	End, Start	FinalBreath, 360Slash, WhiteWalker_RockBarrage, WhitewalkerSlam, SwingingThrow_OnGrab, FlashStrike, FalseCutter, Schlagen
+17700114556	reference game		20	SpecialMesh	0.1 x 0.1 x 0.1		#a3a2a5	1.0		18560112342 119902961527895 89458847117516	curve-emit, start-end tween	Start, End	GranReyCero, DefaultBladeSnap, HollowCutterFX, DragonMagmaFly, StarFlash, SuperstarCheer, HeiligVerbegun, MuayThaiCrit2
+5423346840	reference game	11.99x7.13x12.43	18	MeshPart	14.0 x 5.5 x 13.5	Neon	#a7a7a7 #ffffff #f8f8f8	1.0			curve-emit, start-end tween	End, Start	GranReyCero, StarLariat, FireballEnableVFX, SplittingStandstill_FX, SuperstarCheer, Incinerator
+7472640445	reference game	2.0x0.06x2.0	18	MeshPart	11.2 x 1.8 x 11.2	Neon	#f8f8f8 #949396	1.0			curve-emit	End, Start	FlameShikaiFX, MedallionCrack, ParasiteFX, UpwardsKick, FalseCutter, DefaultBladeSnap, Tenran, RoarLoop
+7423457269	reference game		18	SpecialMesh	1.7 x 3.8 x 1.6	Neon	#a3a2a5	1.0		18280512172 12318427672 10423614733	curve-emit, start-end tween, script	End, Start	StaggerKicks, FellCrescent, RoundKick, WaypointKick, FlashStrike, ThrustFX, FalseCutter
+70748882767267	reference game		16	SpecialMesh	2.7 x 8.1 x 8.1	Neon	#a3a2a5	1.0		86131384216074 127104276637924 108886089477305	curve-emit	Start, End	ParasiteFX, FellCrescent, FinalBreath, ThrustFX, 360Slash, Schlagen, 360Lightning
+5922911496	reference game	12.57x1.41x13.48	14	MeshPart	19.3 x 13.5 x 20.7	Neon	#f8f8f8 #4995f8 #848484	1.0			start-end tween, curve-emit	End, Start	GranReyCero, StarEagleKick, WhiteWalker_RockBarrage, FinalBreath, ArmDetach
+4920625565	reference game	5.73x0.94x5.57	14	MeshPart	14.6 x 2.0 x 14.2	Neon	#edeaea #f8f8f8 #ffffff	1.0			curve-emit, start-end tween	Start, End	FinalBreath, ArmadilloFX, PiercingDraw, DragonFist_Part2, HeiligVerbegun, UpwardsKick
+7211026250	reference game	11.13x8.67x11.34	12	MeshPart	8.5 x 2.5 x 8.3	Neon	#9e9c9c	1.0			curve-emit	Start, End	ThirdBurnerFinger, Effects.PetalSlashes, GranReyCero, FlowerVisuals
+7722530552	reference game		12	SpecialMesh	14.6 x 35.2 x 14.6	Neon	#a3a2a5 #f8f8f8	1.0		108886089477305 86131384216074 7639015692	curve-emit	Start, End	ParasiteFX, ThrustFX, 360Slash, DefaultBladeSnap, Schlagen, 360Lightning
+79805169658691	reference game		12	SpecialMesh	0.5 x 0.4 x 0.4		#a3a2a5	1.0		109567425736652 72971395373637 73070588325551	curve-emit, script	Start, End	Ressureccion, ParasiteFX, FinalBreath, 360Slash, DefaultBladeSnap
+93715862823147	reference game	665.94x953.27x666.4	12	MeshPart	7.5 x 1.6 x 7.5	Neon	#a3a2a5	1.0			start-end tween, curve-emit	Start, End	ThirdBurnerFinger, Effects.PetalSlashes, FlowerVisuals, FourthBurnerFinger
+5769821635	reference game	3.66x0.0x1.52	12	MeshPart	5.7 x 0.0 x 2.1	Neon	#a3a2a5	1.0			curve-emit	Start, End	SurgeFist, BlastPunisher, BlastPunisherDash
+5922911630	reference game	6.59x0.98x6.32	11	MeshPart	10.0 x 10.8 x 10.0	Neon	#a3a2a5	1.0		125106721159374 86209946558702 123821778505623	start-end tween, script, curve-emit	Start, End, c, d	ColmilloEffect, CeroMetralleta, FireballEnableVFX, GranReyCero, FirstBurnerFinger
+18739246604	reference game		11	SpecialMesh	0.0 x 0.0 x 0.0	Neon	#a3a2a5	1.0		132618291249051 10439914655	script	Start, End, h, PillarUpTemplate, Dash	BreakerFist, TempestCombo, ColmilloEffect, KatanaCrit, ShikaiActivate, BreakerFist[OLD], Dragonlash, DropKick
+7628060784	reference game		11	SpecialMesh	3.4 x 19.2 x 3.4		#a3a2a5	1.0		107730493714449 7555875456 123411397238768	script, curve-emit	Start2, End, Start	MuayThaiCrit2, DefaultBladeSnap, HighPostureHit, TempestCombo, Hainawa, BreakerFist[OLD], Dragonlash, DropKick
+7472102456	reference game	2.0x0.06x2.0	10	MeshPart	9.8 x 0.7 x 9.8	Neon	#f8f8f8 #a3a3a3 #8c8c8c	1.0			curve-emit	End, Start	MuayThaiCrit2, WhiteWalker_RockBarrage, FlowerVisuals, UpwardsKick
+92402376579619	reference game	22.31x64.14x19.14	10	MeshPart	18.9 x 8.5 x 18.9	Neon	#ffffff #fcfaff	1.0	130908160381655 114596849579469 86209946558702		curve-emit	Start, End	FlyingCyclone, BaseFinisher, FireballEnableVFX
+7183193418	reference game	1266.66x1832.84x1312.96	10	MeshPart	9.7 x 6.1 x 10.5	Neon	#a3a2a5 #949396 #ffffff	1.0			curve-emit	Start, End	FlameShikaiFX, FlowerVisuals, FourthBurnerFinger, FinalBreath, DefaultBladeSnap
+5922911838	reference game	3.11x1.64x3.22	10	MeshPart	13.2 x 3.2 x 13.2	Neon	#888888 #88611e	1.0			curve-emit	Start, End	ThirdBurnerFinger, Effects.PetalSlashes, FlowerVisuals
+14251493221	reference game		10	SpecialMesh	0.1 x 0.1 x 0.1		#a3a2a5 #7b7b7d	1.0		125292877384397 14251744066 14251973169	curve-emit	Start, End	WhirlwindCutter, RoundKick, WaypointKick
+13326056785	reference game		10	SpecialMesh	11.7 x 95.0 x 11.7		#a3a2a5	1.0		128598236397646	curve-emit, script	Start, End	360Slash
+5697933202	reference game	4.0x4.0x4.0	9	MeshPart	26.7 x 21.8 x 26.7	ForceField	#f8f8f8 #ff0000	1.0	2930247814		curve-emit, script	Start, End, JailContainer	Kurohitsugi, ArmadilloFX, DragonFist, SurgeFistExplosion, CeroMetralleta
+1726537151	reference game	537.2x50.0x537.2	8	MeshPart	25.0 x 0.6 x 25.0	Neon	#ffffff	1.0			start-end tween	End, Start	GranReyCero, StarEagleKick, DragonMagmaFly
+104200487677378	reference game		8	SpecialMesh	1.7 x 1.7 x 1.7		#a3a2a5	1.0		99376117551803	start-end tween	Start, End	SwingingThrow_OnGrab, WhiteWalker_RockBarrage, WhitewalkerSlam
+5697180926	reference game	7.66x3.45x6.54	8	MeshPart	7.9 x 4.3 x 7.7	Neon	#c8c8c8	1.0			start-end tween, curve-emit	Start, End	StaggerKicks, DragonMagmaFly, MuayThaiCrit2
+71508918655028	reference game		8	SpecialMesh	1.0 x 1.4 x 1.0	Neon	#a3a2a5 #949396	1.0		89931356173315	curve-emit, start-end tween	Start, End	DragonFist, ParasiteFX, FlameShikaiFX
+78165263765331	reference game	50.0x17.21x49.51	8	MeshPart	14.8 x 3.9 x 14.6	Neon	#fafafa #fa7334	1.0			curve-emit	Start, End	FlameShikaiFX, FinalBreath, Schlagen, 360Lightning
+1851169338	reference game	1.0x1.0x1.0	8	MeshPart	10.0 x 0.7 x 10.0	Neon	#a3a2a5	1.0			start-end tween, curve-emit	Start, End	FlowerVisuals, FourthBurnerFinger
+5671930987	reference game	9.5x28.98x28.16	8	MeshPart	8.5 x 7.5 x 7.5	Neon	#a3a3a3 #8c8c8c #581616	1.0		18857903685	curve-emit, start-end tween	End, Start	DragonFist_Part2, FinalBreath, UpwardsKick, BaseFinisher
+4936753590	reference game	13.94x7.71x10.96	8	MeshPart	7.3 x 6.0 x 5.5	Neon	#ffffff	1.0			curve-emit	End, Start	DragonFist_Part2, FinalBreath, UpwardsKick, FalseCutter
+6351288405	reference game	18.99x5.14x20.99	8	MeshPart	15.6 x 13.1 x 15.5	Neon	#a3a2a5 #fcfaff	1.0			curve-emit	Start, End	StarLariat, UpwardsKick, FalseCutter, Tenran
+10691561431	reference game	2.0x2.0x2.0	7	MeshPart	18.0 x 18.0 x 18.0	Neon, Glass	#a3a2a5 #000000 #f8f8f8	4.0			script, attr tween	Distort, Bubble, BubbleMesh, Outer, Center, Outline	GranReyCero, DistortionBubbleTrack, StarEagleKick, Kurohitsugi
+10248063848	reference game		7	SpecialMesh	0.5 x 0.2 x 0.5	Neon	#a3a2a5 #f83e3e	1.0		10291478297 10291336427 10248571943	curve-emit, script	End, Start, slash2	WhirlwindCutter, SplittingStandstill_FX
+5787412714	reference game	22.24x10.39x23.67	6	MeshPart	8.4 x 2.5 x 8.9	Neon	#7d7d7d #ffffff	0.9			script, start-end tween	a, b, End, Start	ColmilloEffect, GranReyCero
+132076825196721	reference game	50.0x3.8x50.0	6	MeshPart	18.8 x 2.9 x 18.8	Neon	#f8f8f8	1.0			start-end tween, curve-emit	Start, End	GranReyCero, StarFlash
+119539621916735	reference game	1020.23x451.94x1019.94	6	MeshPart	5.6 x 3.9 x 5.6	Neon	#989898 #ffffff	1.0			curve-emit, start-end tween	Start, End	DragonFist, FirstBurnerFinger, FinalBreath
+11326621393	reference game		6	SpecialMesh	1.7 x 1.1 x 1.7	820	#a3a2a5	1.0		11325585309 11325585920 11325585629	curve-emit	End, Start	WhirlwindCutter
+5370376390	reference game	50.0x1.9x50.0	6	MeshPart	5.5 x 1.0 x 5.5	Neon	#ff4949	1.0			curve-emit	End, Start	SurgeFist, BlastPunisher, BlastPunisherDash
+9461802538	reference game	2.0x0.08x2.0	5	MeshPart	14.7 x 0.0 x 13.6	Neon	#d2d1d4	1.0		9462114938 10780069857 9508144743	script	Slash, Slash2, Slash (farmed), Slasholder, Slashold	Effects.Slash, Effects.Slash2, Effects.Slash (farmed), Effects.Slasholder, Effects.Slashold
+8418190596	reference game		4	SpecialMesh	3.0 x 6.0 x 3.0		#a3a2a5	1.0		7555875456	script	d, e	ColmilloEffect
+18651634841	reference game	2.64x0.39x2.65	4	MeshPart	11.0 x 4.2 x 11.0	Neon	#f8f8f8 #8c8c8c	1.0			start-end tween, curve-emit	End, Start	StarEagleKick, UpwardsKick
+4849911853	reference game	15.94x2.8x16.68	4	MeshPart	13.7 x 2.8 x 14.1	Neon	#f8f8f8	1.0			start-end tween	Start, End	StarEagleKick, StarFlash
+14425625600	reference game	2.0x2.0x2.0	4	MeshPart	18.4 x 18.4 x 18.4	Glass	#f8f8f8	1.0			curve-emit	Start, End	WhiteWalker_RockBarrage
+4933939180	reference game	4.71x4.93x4.99	4	MeshPart	23.1 x 17.7 x 23.2	Neon	#ababab	1.0			curve-emit	Start, End	WhiteWalker_RockBarrage, ArrancarAwaken
+120122174162771	reference game	3.1x1.53x2.98	4	MeshPart	8.9 x 1.5 x 9.9	Neon	#799dff #00aaff	0.2			script	IcePart, IceSheet	WhitewalkerSlam, PenguinFX, IceFreeze, Effects.IceSheet
+12771419678	reference game	9.6x0.2x9.6	4	MeshPart	44.7 x 26.0 x 44.7	Neon	#4089ff #ffffff	1.0			curve-emit, start-end tween	End, Start	GranReyCero
+5774635802	reference game	9.3x3.22x9.29	4	MeshPart	64.8 x 6.9 x 64.8	Neon	#4089ff #658cff	1.0			start-end tween	End, Start	GranReyCero
+4316118084	reference game	50.0x23.24x50.0	4	MeshPart	63.2 x 43.2 x 63.2	Neon	#508dff #a3a2a5	1.0			start-end tween, curve-emit	Start, End	GranReyCero, Ressureccion
+120381169720201	reference game		4	SpecialMesh	76.1 x 62.2 x 75.6	Neon	#a3a2a5	1.0		16892231149	start-end tween	Start, End	GranReyCero
+15992361409	reference game		4	SpecialMesh	0.6 x 0.4 x 0.6	Neon	#a3a2a5	1.0		15900785401	curve-emit, script	Start, End, MeshImage, WindReverse	ParasiteFX, BossSummon, Effects.WindReverse
+15093843406	reference game		4	SpecialMesh	4.8 x 2.7 x 2.7		#a3a2a5	1.0		140362134524123	curve-emit	End, Start	ParasiteFX, FinalBreath
+14656986640	reference game	17.32x47.06x50.0	4	MeshPart	7.7 x 5.4 x 5.4	Neon	#ffffff	1.0			curve-emit	Start, End	ParasiteFX, FinalBreath
+15400721273	reference game		4	SpecialMesh	4.3 x 4.3 x 2.4		#a3a2a5	1.0		13575244871	curve-emit	End, Start	DragonFist_Part2, FinalBreath
+71480905683012	reference game		4	SpecialMesh	7.2 x 7.4 x 7.2		#a3a2a5	1.0		18653673741	start-end tween	Start, End	SwingingThrow_OnGrab
+76778499745845	reference game	1151.14x56.89x1151.14	4	MeshPart	32.8 x 2.0 x 32.8	Neon	#a3a2a5	1.0			start-end tween, curve-emit	End, Start	FourthBurnerFinger, Ressureccion
+489415286	reference game		4	SpecialMesh	12.4 x 41.0 x 11.3	Ice, Neon	#a3a2a5 #8c8c8c	1.0		18857903685	curve-emit	End, Start	HeiligVerbegun, UpwardsKick
+6582567291	reference game		4	SpecialMesh	17.0 x 88.8 x 16.2		#ffffff	1.0		15797026410	start-end tween	Start, End	BloodTax
+15499321195	reference game		4	SpecialMesh	16.9 x 16.9 x 16.9	SmoothPlastic	#a3a2a5	1.0		13575244746	start-end tween	Start, End	BloodTax
+13977609871	reference game		4	SpecialMesh	14.5 x 7.2 x 14.5	Neon	#111111	1.0		13977582544	curve-emit	End, Start	BloodTax
+74866045971507	reference game	2.18x0.83x0.01	4	MeshPart	9.6 x 2.7 x 0.1	Neon	#ffffff	1.0			curve-emit	End, Start	MuayThaiCrit2
+14254104486	reference game	1.87x2.0x1.87	3	MeshPart	25.4 x 25.4 x 98.7	Neon, ForceField	#ff0606 #bd3333 #ff8181	0.45			attr tween	FF, Red, White	Cero
+5922651859	reference game	21.65x6.24x6.47	3	MeshPart	90.0 x 35.0 x 35.0	Neon	#a3a2a5	1.0			start-end tween, script	Shock, Start, End	GranReyCero, Cero
+5946435396	reference game	4.47x6.32x3.29	3	MeshPart	75.0 x 58.0 x 75.0	Neon	#a3a2a5	1.0			start-end tween, script	Shock, End, Start	GranReyCero, Cero
+5926607506	reference game	2.67x2.63x2.78	3	MeshPart	115.0 x 35.0 x 35.0	Neon	#417dff #ff0000	1.0			start-end tween, script	ColorPart, Start, End	GranReyCero, Cero
+15686256212	reference game	1.12x1.17x1.2	3	MeshPart	5.0 x 2.6 x 5.0	Neon	#a3a3a3	0.6			script	b	ColmilloEffect
+79093649282943	reference game	27.16x13.04x27.86	3	MeshPart	7.0 x 7.9 x 7.0	Neon	#a3a3a3	0.6			script	c	ColmilloEffect
+3454554153	reference game	10.09x2.37x10.04	3	MeshPart	1.6 x 1.2 x 1.6	Neon	#3737f8 #303af8 #f8f8f8	-12.15			script	e, d, Circle	ColmilloEffect, FellCrescent
+81201759750966	reference game	2.11x2.11x2.11	3	MeshPart	0.4 x 0.4 x 0.4	Neon	#6589ff #afddff	1.0			attr tween	Orb / Trail	ELOGainEffect, LetztStil, BowChargeVisuals
+103303353189974	reference game	1.88x0.54x4.99	3	MeshPart	1.9 x 0.5 x 5.0		#a3a2a5	1.0			script	001	Effects.CamRigWithLetterBox
+86127234895616	reference game	1.88x0.54x4.99	3	MeshPart	1.9 x 0.5 x 5.0		#a3a2a5	1.0			script	002	Effects.CamRigWithLetterBox
+15288629614	reference game	2.0x2.0x2.0	2	MeshPart	117.8 x 117.2 x 117.7	Glass, Neon	#ffffff #362e3b	2.0			attr tween	NewInversion	DistortionBubble, CeroMetralleta
+5644846238	reference game	2.12x1.05x2.27	2	MeshPart	5.0 x 2.6 x 5.3	Slate	#635f62				script	Rock	WhiteWalker_RockBarrage, RockCharm
+7167100055	reference game	8.46x9.06x42.0	2	MeshPart	14.6 x 14.6 x 20.6	Neon	#0989cf	1.0			curve-emit	Start, End	WhiteWalker_RockBarrage
+5704434847	reference game	13.56x5.61x13.56	2	MeshPart	70.3 x 29.1 x 70.3	Neon	#4781ff	1.0			start-end tween	Start, End	GranReyCero
+94345505910150	reference game	2.44x0.48x2.29	2	MeshPart	204.1 x 50.1 x 191.0	Neon	#ff7950 #ffffff	1.0			start-end tween	End, Start	GranReyCero
+79301798897773	reference game		2	SpecialMesh	19.9 x 10.4 x 19.9	Neon	#a3a2a5	1.0			start-end tween	Start, End	GranReyCero
+133837435927928	reference game	12.48x3.82x11.41	2	MeshPart	415.7 x 73.8 x 380.1	Neon	#a3a2a5	1.0			start-end tween	End, Start	GranReyCero
+89036317027705	reference game		2	SpecialMesh	0.1 x 0.2 x 0.1		#a3a2a5	1.0		92607871685254	curve-emit	End, Start	ArmadilloFX
+116910731309687	reference game	2.0x2.0x2.0	2	MeshPart	0.4 x 0.4 x 0.4		#fd0004	0.2			attr tween	Middle	ELOGainEffect, LetztStil
+15551223919	reference game		2	SpecialMesh	0.3 x 0.2 x 0.3	Neon	#a3a2a5	1.0		138115543262741	curve-emit	Start, End	PiercingDraw
+5638740836	reference game	2.21x2.13x0.52	2	MeshPart	33.0 x 31.7 x 9.0	Neon	#9d9d9d	1.0			curve-emit	End, Start	ParasiteFX
+110109841010559	reference game	862.09x139.13x872.66	2	MeshPart	14.5 x 16.8 x 14.7	Neon	#a3a2a5	1.0		86131384216074	curve-emit	End, Start	ParasiteFX
+117822161592368	reference game	29.74x4.75x29.95	2	MeshPart	4.5 x 1.1 x 4.5	Neon	#ebebeb	1.0			curve-emit	Start, End	JunichiroIntroCam
+95495228642245	reference game	2.94x6.91x2.98	2	MeshPart	23.6 x 27.8 x 23.9	Neon	#799dff #f8f8f8	0.55			script	IcePillar, IcePillarStartup	IcePillar
+7183193422	reference game	1203.77x1835.2x1192.78	2	MeshPart	3.0 x 7.2 x 3.0	Neon	#f8f8f8	1.0			start-end tween	End, Start	DragonFist
+16018479316	reference game		2	SpecialMesh	4.7 x 2.5 x 4.7		#a3a2a5	1.0		8114032502	curve-emit	Start, End	SwingingThrow_OnGrab
+16400873344	reference game		2	SpecialMesh	1.8 x 2.2 x 1.8	Neon	#a3a2a5	1.0		119777942303338	start-end tween	Start, End	FirstBurnerFinger
+15751865424	reference game		2	SpecialMesh	0.1 x 0.1 x 0.1		#a5a5a5	1.0	15752000979	15752000979	start-end tween	Start, End	FourthBurnerFinger
+12205636999	reference game	1.9x1.88x1.9	2	MeshPart	5.0 x 5.0 x 5.0	Glass, Neon	#ffffff	1.0			start-end tween	Start, End	StarFlash
+6351288657	reference game	22.29x14.52x23.21	2	MeshPart	23.7 x 16.5 x 23.8	Neon	#f8f8f8	1.0			curve-emit	Start, End	StarLariat
+101026750100280	reference game	11.54x15.1x11.76	2	MeshPart	11.4 x 9.3 x 11.6	Neon	#ffb561	1.0			curve-emit	End, Start	SuperstarCheer
+5697180531	reference game	9.46x3.45x1.55	2	MeshPart	14.2 x 5.7 x 1.3	Neon	#a3a2a5	1.0			curve-emit	End, Start	FinalBreath
+5697180112	reference game	9.46x3.45x1.55	2	MeshPart	14.2 x 5.7 x 1.3	Neon	#a3a2a5	1.0			curve-emit	End, Start	FinalBreath
+1668442348	reference game		2	SpecialMesh	47.5 x 357.7 x 47.5	SmoothPlastic	#a3a2a5	1.0		14974940502	curve-emit	Start, End	HeiligVerbegun
+11067917371	reference game		2	SpecialMesh	20.3 x 20.3 x 81.7	Neon	#000000	1.0			script	Start, End	HeiligVerbegun
+7225571664	reference game		2	SpecialMesh	8.3 x 13.2 x 8.3		#a3a2a5	1.0		17495697964	curve-emit	Start, End	UpwardsKick
+96424733832109	reference game	21.73x50.0x20.14	2	MeshPart	10.6 x 12.8 x 9.8	Neon	#e7e7ec	1.0			curve-emit	Start, End	UpwardsKick
+117701979506507	reference game	2.0x2.0x2.01	2	MeshPart	7.2 x 6.6 x 7.2	Neon	#ffffff	1.0			curve-emit	Start, End	360Slash
+84247499246332	reference game		2	SpecialMesh	3.0 x 3.0 x 3.0		#a3a2a5	1.0		91371025265797	script	Start, End	DefaultBladeSnap
+7471918216	reference game	9.34x1.74x8.96	2	MeshPart	14.8 x 1.6 x 6.5	Neon	#f8f8f8	1.0			curve-emit	End, Start	Tenran
+7183193419	reference game	885.97x177.3x874.68	2	MeshPart	9.9 x 2.0 x 9.8	Neon	#a3a2a5	1.0			curve-emit	Start, End	Tenran
+3641410933	reference game	20.06x32.8x20.65	2	MeshPart	11.6 x 14.0 x 12.5	Neon	#f8f8f8	1.0			curve-emit	Start, End	Tenran
+12626696970	reference game	3.22x0.89x3.08	2	MeshPart	16.4 x 12.4 x 15.6	Neon	#9fa1ac	1.0			curve-emit	Start, End	Tenran
+7337203849	reference game	2.0x0.0x2.0	2	MeshPart	32.5 x 1.4 x 32.5	ForceField, Neon	#ff5a5a	0.96			script	Light, Fill	BossZoneIndicator_Circle
+93431986665839	reference game		2	SpecialMesh	33.7 x 17.8 x 33.7		#a3a2a5	1.0		10337734028	start-end tween	End, Start	RoarLoop
+9692213763	reference game		1	SpecialMesh	4.4 x 1.3 x 4.4	Neon	#a3a2a5	0.95	9691918583		script	Part_old	LavaParts
+94265884837681	reference game	1.92x0.66x1.94	1	MeshPart	9.6 x 1.5 x 9.7	Neon	#ffa273				script	Part	LavaParts
+9645431458	reference game		1	SpecialMesh	12.3 x 5.9 x 7.6	Neon	#58d8ff		9645434864		script	Blade	Beurteilung
+6553284529	reference game	2.34x0.67x2.36	1	MeshPart	27.0 x 90.0 x 27.0	Neon	#111111				script	Swirl	Cero
+4729380505	reference game	2.0x2.0x2.0	1	MeshPart	17.0 x 17.0 x 17.0	Glass	#ffffff	15.0			script	a	ColmilloEffect
+128776190160271	reference game		1	SpecialMesh	1.7 x 1.7 x 1.7		#a3a2a5	0.01	115683223348859		script	SpiritGreatsword	RadiantEdge
+85444982723134	reference game	20.41x30.46x15.2	1	MeshPart	20.4 x 30.5 x 15.2	Glass	#352030				script	006	Kurohitsugi
+93443947534188	reference game	24.65x29.8x23.81	1	MeshPart	24.7 x 29.8 x 23.8	Glass	#352030				script	005	Kurohitsugi
+91114139645824	reference game	18.92x18.57x13.39	1	MeshPart	18.9 x 18.6 x 13.4	Glass	#352030				script	004	Kurohitsugi
+104889698305014	reference game	10.27x28.33x24.65	1	MeshPart	10.3 x 28.3 x 24.7	Glass	#352030				script	003	Kurohitsugi
+107783352227651	reference game	24.65x21.22x24.65	1	MeshPart	24.7 x 21.2 x 24.7	Glass	#352030				script	002	Kurohitsugi
+135670208594936	reference game	23.27x17.73x18.02	1	MeshPart	23.3 x 17.7 x 18.0	Glass	#352030				script	001	Kurohitsugi
+105592683841604	reference game	13.77x17.08x24.65	1	MeshPart	13.8 x 17.1 x 24.7	Glass	#352030				script	Cube_cell	Kurohitsugi
+117014412246977	reference game	24.92x11.68x24.92	1	MeshPart	24.9 x 11.7 x 24.9	Neon	#9f82ff			16756014301	script	InnerPart	Kurohitsugi
+85376455649217	reference game	47.75x358.85x47.75	1	MeshPart	47.7 x 105.8 x 47.7		#a3a2a5				script	OuterMesh	Kurohitsugi
+482906818	reference game	1.99x2.0x2.0	1	MeshPart	0.2 x 0.2 x 0.2	Glass	#5a0000				script	Drop	GranReyCero
+847989174	reference game	1593.37x44.99x1117.49	1	MeshPart	2.9 x 0.0 x 3.2	Glass	#6e0000	0.5			script	Puddle1	GranReyCero
+9896474690	reference game	7.14x0.79x6.88	1	MeshPart	2.9 x 0.1 x 2.9	Glass	#640000	0.25			script	Puddle2	GranReyCero
+4743523462	reference game	50.0x2.92x49.64	1	MeshPart	2.9 x 0.0 x 3.2	Glass	#5a0000	0.2			script	Puddle3	GranReyCero
+563974169	reference game	1.0x1.0x1.0	1	MeshPart	13.7 x 0.1 x 13.7	1552	#82cfff				script	IceTrail	PenguinFX
+121121847676577	reference game		1	SpecialMesh	0.5 x 0.2 x 0.5		#a3a2a5		131302769730124		script	LavaMesh	MagmaPool
+87365706955067	reference game	2.58x4.61x2.5	1	MeshPart	20.6 x 36.8 x 20.0	Neon	#799dff	0.2			script	087	IcePillar
+79244754730187	reference game	2.12x5.54x2.24	1	MeshPart	17.0 x 44.3 x 17.9	Neon	#799dff	0.2			script	089	IcePillar
+72314089817203	reference game	2.85x6.4x2.2	1	MeshPart	22.8 x 51.1 x 17.6	Neon	#799dff	0.2			script	090	IcePillar
+127824204528401	reference game	1.67x4.54x2.23	1	MeshPart	13.3 x 36.2 x 17.8	Neon	#799dff	0.2			script	091	IcePillar
+133914059679750	reference game	1.58x5.01x2.14	1	MeshPart	12.6 x 40.0 x 17.1	Neon	#799dff	0.2			script	092	IcePillar
+18264658702	reference game	2.93x6.78x2.93	1	MeshPart	24.2 x 55.8 x 24.1	Glass	#b7fffd	0.22			script	IcePillarBig	IcePillar
+72586399956368	reference game	322.47x323.92x2048.0	1	MeshPart	12.8 x 12.8 x 65.1	Neon	#61a6c6				script	Beam	Sokatsui
+137425180738001	reference game	3.56x0.16x3.3	1	MeshPart	2.5 x 0.1 x 2.4	Neon	#ff8a47				script	FlameHalo	FlawlessCharm
+133743230147441	reference game	3.1x1.53x2.98	1	MeshPart	5.9 x 1.3 x 6.1	Neon	#f8f8f8				script	IcePartHighlight	IceFreeze
+13131329161	reference game	13.15x1.01x14.07	1	MeshPart	17.4 x 0.0 x 18.3		#a3a2a5	1.0			script	FireFloor	FourthBurnerFinger
+17298932627	reference game	375.0x1869.43x380.0	1	MeshPart	13.5 x 72.1 x 13.5	Neon	#bdd4ce				attr tween	MAINBEAM	LetztStil
+6192559867	reference game	0.77x0.06x0.01	1	MeshPart	4.1 x 0.3 x 0.1	SmoothPlastic	#cacbd1	1.0			script	Fake_Blade	Ressureccion
+10849341506	reference game	20.0x20.0x20.0	1	MeshPart	6.0 x 48.1 x 6.0	Neon	#a3a2a5	1.0			script	Cone	OLDSokatsui
+12640007832	reference game	2.07x0.07x2.07	1	MeshPart	40.0 x 2.0 x 40.0	ForceField	#ff5a5a				script	OuterRing	BossZoneIndicator_Circle
+14025642983	reference game	3.84x4.0x6.11	1	MeshPart	0.7 x 0.7 x 1.1		#111111				script	Upper	NotMyType
+14076147659	reference game	0.36x0.7x2.89	1	MeshPart	0.1 x 0.1 x 0.5	Neon	#da8541				script	Eyes	NotMyType
+14025642829	reference game	3.57x3.17x4.82	1	MeshPart	0.6 x 0.7 x 0.9		#111111				script	Lower	NotMyType
+14356646609	reference game	3.2x2.36x2.06	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	Limb1	NotMyType
+14356646459	reference game	2.94x3.01x3.76	1	MeshPart	1.0 x 1.1 x 1.3		#aa00aa				script	Tail	NotMyType
+14356646458	reference game	2.32x1.59x1.47	1	MeshPart	0.8 x 0.6 x 0.5		#aa00aa				script	Head	NotMyType
+14356646577	reference game	3.2x2.36x2.06	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	Limb3	NotMyType
+14356646461	reference game	1.29x1.85x2.94	1	MeshPart	0.5 x 0.7 x 1.0		#aa00aa				script	LeftAntenna	NotMyType
+14356646460	reference game	3.33x2.25x2.42	1	MeshPart	1.2 x 0.8 x 0.9		#aa00aa				script	UpperMiddle	NotMyType
+14356646462	reference game	1.1x1.87x2.99	1	MeshPart	0.4 x 0.7 x 1.1		#aa00aa				script	RightAntenna	NotMyType
+14356646454	reference game	3.2x2.36x2.06	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	LowerMiddle	NotMyType
+14356646608	reference game	3.2x2.36x2.06	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	Limb2	NotMyType
+14356646486	reference game	3.2x2.36x1.96	1	MeshPart	1.1 x 0.8 x 0.7		#aa00aa				script	Limb4	NotMyType
+11470920170	reference game	0.82x9.69x0.05	1	MeshPart	0.8 x 9.7 x 0.1	SmoothPlastic	#111111	1.0			script	L	Effects.CameraRig
+11470920011	reference game	0.82x9.69x0.05	1	MeshPart	0.8 x 9.7 x 0.1	SmoothPlastic	#111111	1.0			script	R	Effects.CameraRig
+11470920001	reference game	2.0x0.67x2.0	1	MeshPart	2.0 x 0.7 x 2.0	SmoothPlastic	#111111	1.0			script	Bone	Effects.CameraRig
+11470919993	reference game	5.2x0.82x0.05	1	MeshPart	5.2 x 0.8 x 0.1	SmoothPlastic	#111111	1.0			script	001	Effects.CameraRig
+11470919968	reference game	5.2x0.82x0.05	1	MeshPart	5.2 x 0.8 x 0.1	SmoothPlastic	#000000	1.0			script	002	Effects.CameraRig
+13343604529	reference game	3.2x0.4x0.2	1	MeshPart	3.2 x 0.4 x 0.2	Neon	#111111	1.0			script	letterboxbot	Effects.CamRigWithLetterBox
+13343604538	reference game	0.4x0.4x0.4	1	MeshPart	1.0 x 0.6 x 0.4		#a3a2a5			15431991	script	camera	Effects.CamRigWithLetterBox
+13343604539	reference game	0.4x0.4x0.4	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	L	Effects.CamRigWithLetterBox
+13343604555	reference game	0.4x0.4x0.4	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	L	Effects.CamRigWithLetterBox
+13343604559	reference game	0.4x0.4x0.4	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	L	Effects.CamRigWithLetterBox
+13343604588	reference game	0.4x0.4x0.4	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	L	Effects.CamRigWithLetterBox
+13343604547	reference game	0.4x0.4x0.4	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	R	Effects.CamRigWithLetterBox
+13343604571	reference game	0.4x0.4x0.4	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	R	Effects.CamRigWithLetterBox
+13343604603	reference game	0.4x0.4x0.4	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	R	Effects.CamRigWithLetterBox
+13343604616	reference game	0.4x0.4x0.4	1	MeshPart	0.4 x 0.4 x 0.4		#a3a2a5	1.0			script	R	Effects.CamRigWithLetterBox
+13343604651	reference game	3.2x0.4x0.2	1	MeshPart	3.2 x 0.4 x 0.2	Neon	#111111	1.0			script	letterboxtop	Effects.CamRigWithLetterBox
+643098245	reference game	257.38x28.55x257.38	1	MeshPart	14.0 x 1.2 x 14.0		#a3a2a5	0.1	643064975		script	Shockwave	Effects.Shockwave
+757168289	reference game	1.0x1.0x1.0	1	MeshPart	0.2 x 4.9 x 0.2	Neon	#f8f8f8	0.5			script	Line	Effects.Line
+991968698	reference game	2.05x1.0x8.93	1	MeshPart	2.0 x 0.5 x 10.0	Neon	#a3a2a5	0.2			script	SlashEffect	Effects.SlashEffect
+7001758539	reference game	50.0x5.0x50.0	1	MeshPart	9.7 x 0.7 x 9.3	Ice	#f8f8f8				script	IceSheet2	Effects.IceSheet2

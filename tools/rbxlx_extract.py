@@ -18,7 +18,7 @@ import base64, json, os, re, struct, sys
 import xml.etree.ElementTree as ET
 
 SKIP_PROPS = {"SourceAssetId", "Tags", "UniqueId", "HistoryId", "DefinesCapabilities", "Capabilities",
-              "ScriptGuid", "ModelMeshData", "PhysicalConfigData", "InitialSize", "ModelMeshCFrame",
+              "ScriptGuid", "ModelMeshData", "PhysicalConfigData", "ModelMeshCFrame",
               "ModelMeshSize", "LinkedSource", "PhysicsData", "MeshData", "ChildData", "AeroMeshData",
               "FluidFidelityInternal", "VertexCount", "HasJointOffset", "HasSkinnedMesh", "JointOffset"}
 

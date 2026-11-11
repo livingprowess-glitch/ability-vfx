@@ -233,6 +233,9 @@ def cmd_merge(o):
             if r.get("id") and (r.get("grade") or "").strip().upper()[:1] in GRADES:
                 vis[r["id"].strip()] = r
     out = []
+    for i in vis:  # graded by eye but never measured (assets added after the metrics run)
+        if i not in met:
+            met[i] = {"id": i, "tech_grade": "", "tech_score": "", "flags": ""}
     for i, m in met.items():
         v = vis.get(i, {})
         vg = (v.get("grade") or "").strip().upper()[:1]

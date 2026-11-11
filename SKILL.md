@@ -1,23 +1,31 @@
 ---
 name: ability-vfx
-description: Build, script, review and tune Roblox front-end ability VFX at shipped-game quality, from a measured study of a full client effect system (217 ability modules, 14,900 particle emitters, 549 mesh layers, 770 beams) plus a searchable catalog of 3,941 textures and 180 VFX meshes with thumbnails. Use whenever asked to make or script an ability effect on the client (beam, projectile, slash, slam, dash, grab, aura, transformation, hit effect, ultimate, cutscene), to write the effect dispatcher / EmitParticles / mesh-emit runtime, to add camera shake, FOV, blur, flashes, highlights, lights or a distortion bubble to an ability, to choose particle textures or VFX meshes, or to explain why an effect's timing, lighting, camera, mesh rotation/size/position or particle property is what it is. Also use when an ability "has no impact", looks flat, cheap or mistimed.
+description: Build, script, review and tune Roblox front-end ability VFX at shipped-game quality, from a measured study of a full client effect system (217 ability modules, 14,900 particle emitters, 549 mesh layers, 770 beams) plus the mesh-first house style from the user's vfx-artist study (12-16 tweened mesh layers per hero hit, decal-on-mesh with HDR glow, mesh flipbooks) and a searchable catalog of 3,988 quality-graded textures and 220 VFX meshes with native sizes and thumbnails. Use whenever asked to make or script an ability effect on the client (beam, projectile, slash, slam, dash, grab, aura, transformation, hit effect, ultimate, cutscene), to write the effect dispatcher / EmitParticles / mesh-emit runtime, to add camera shake, FOV, blur, flashes, highlights, lights or a distortion bubble to an ability, to choose particle textures or VFX meshes, or to explain why an effect's timing, lighting, camera, mesh rotation/size/position or particle property is what it is. Also use when an ability "has no impact", looks flat, cheap or mistimed.
 ---
 
 # Ability VFX (front-end effects and the scripting that drives them)
 
-Everything here was measured from one shipped combat game's client effect system and written up in our own
-words. Numbers are medians and ranges across real abilities, not taste. Reasons marked `(inferred)` in the
-references were not provable from the code.
+Two sources. The references, breakdowns and catalog were measured from one shipped combat game's client effect
+system and written up in our own words; numbers are medians and ranges across real abilities, and reasons marked
+`(inferred)` were not provable from the code. That game is particle-carried. The **house style** comes from the
+user's `vfx-artist` study (github.com/livingprowess-glitch/vfx-artist) and is **mesh-carried**: it is in
+`reference/mesh_first.md` and it wins wherever the two disagree.
 
-**Two hard rules**
+**Three hard rules**
 
 1. **Never guess an asset id.** Every texture and mesh id you put in an effect comes from `tools/pick.py`, and
    you have **Read the pick sheet image** it wrote and can say in one line why that asset fits. If nothing fits,
    say so; do not invent an id or reuse one from memory.
    **Use only grade A and B textures.** A grade C texture is a last resort: use it only when the picker shows
    it as LAST RESORT and no A/B texture can do the job, and tell the user which one and why. Never use grade D.
-2. **Read before you build.** Find the closest reference ability in `breakdowns/INDEX.md`, read its breakdown,
-   then read the reference file for each layer type you will use. Quote the numbers you are borrowing.
+2. **Meshes carry hero effects.** Any hit, slam, burst, charge, pillar, dash or ultimate is designed **mesh stack
+   first**, as a band table (hot 0.1-0.2 s / body 0.3-0.7 s / residue 1-2 s) with the layer budget for its weight
+   class (heavy hit 8-12 layers, slam 12-16, ultimate 16-25, dark twins included). Particles are added afterwards
+   as accents: impact flash, sparks, smoke, debris, strobes. If the effect's shape and direction stop reading when
+   every particle is removed, it is built wrong. Read `reference/mesh_first.md` before every build.
+3. **Read before you build.** Find the closest reference ability in `breakdowns/INDEX.md` and the closest mesh
+   recipe in `reference/mesh_first.md` section 7, read them, then read the reference file for each layer type you
+   will use. Quote the numbers you are borrowing.
 
 ## Workflow for a new ability effect
 
@@ -27,13 +35,17 @@ references were not provable from the code.
    the cast, "AoE slam" at the impact). The row fixes the shake, flash, blur, FOV and light budget.
 2. **Find 1-3 reference abilities**: `grep -i <category or technique> breakdowns/INDEX.md`, read those files.
 3. **Write the beat sheet** before any instance: wind-up → impact frame (t = 0) → +0.05-0.15 s echo → 0.25-0.5 s
-   screen effects end → 1-3 s residue → cleanup. Each beat lists particles, meshes, sound, camera, light.
-4. **Pick assets by looking** (see below). One pick per role in the stack.
-5. **Author templates** (disabled emitters with `EmitCount` / `EmitDelay` / `EmitDuration` attributes; mesh layers
-   as `Start` + `End` Models with `Duration`): `reference/runtime.md` §5, `reference/mesh_vfx.md` §1.
-6. **Script the module** against the runtime contract (`Fire(params)`, cull, clone, emit, schedule destroy):
+   screen effects end → 1-3 s residue → cleanup. Each beat lists meshes first, then particles, sound, camera, light.
+4. **Design the mesh stack** for each beat: a table of layers (mesh, decal + HDR colour or Neon colour, start ->
+   end size per axis, move, yaw, duration, start transparency, band) built from `reference/mesh_first.md`
+   sections 6-7. Only then list the particle accents.
+5. **Pick assets by looking** (see below). One pick per role in the stack; meshes with `pick.py mesh`, decals for
+   meshes with `pick.py tex <words> --class Decal`.
+6. **Author templates** (mesh layers as `Start` + `End` Models with the attributes in `reference/mesh_first.md`
+   section 9; disabled emitters with `EmitCount` / `EmitDelay` / `EmitDuration`): `reference/runtime.md` §5.
+7. **Script the module** against the runtime contract (`Fire(params)`, cull, clone, emit, schedule destroy):
    `reference/runtime.md` §2-§9 has an original reference implementation to adapt to the project's own pipeline.
-7. **Self-check** with the checklist at the bottom, then capture or playtest it.
+8. **Self-check** with the checklist at the bottom, then capture or playtest it.
 
 Work in the project through whichever Studio tooling the session has; the `ro-dev` skill covers safe Studio
 editing. This skill does not need Studio to be read.
@@ -48,6 +60,9 @@ python tools/pick.py tex smoke --flipbook 8x8 --min-uses 3
 ```
 ```bash
 python tools/pick.py mesh swirl --family "wind swirl"
+```
+```bash
+python tools/pick.py tex "ring|swirl|spike" --class Decal
 ```
 ```bash
 python tools/pick.py id 8501563708 134323380005873
@@ -90,7 +105,9 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
 | `reference/runtime.md` | Dispatcher, module contract, culling distances, clone/destroy lifecycle, the full emit attribute schema, sound, threading, animation sync, reference implementation |
 | `reference/utilities.md` | DistortionBubble and DistortionBubbleTrack (glass refraction), MeshEmitModule, Tween, ground rocks/crater debris, physics sparks, lightning, blood, screen helpers: parameters, real call values, re-implementations |
 | `reference/camera_screen_lighting.md` | Shake, FOV, blur, colour correction, flashes, bloom, highlights, point lights, lighting swaps, cutscene camera: measured distributions, timing vs the hit, per-class lookup table |
-| `reference/mesh_vfx.md` | Mesh layers: Start/End authoring, both runtimes, size ratios, rotation, position, duration, easing, transparency, materials, per-family reasons, 12+ worked examples |
+| `reference/mesh_first.md` | **The house style. Read first.** Why meshes lead, layer budgets per weight class, decal-on-mesh with HDR glow, mesh flipbooks, the 14 movement rules, the three bands, 20 exact recipes, the mesh library by role with native sizes, the mesh-layer runtime (pulse, hold-snap, flipbook) and its checklist |
+| `reference/vfx_artist_mesh_layers.md` | Every mesh layer of the 11 vfx-artist reference effects with exact numbers (mesh, decal, HDR colour, sizes, motion, rotation, timing, easing, transparency) |
+| `reference/mesh_vfx.md` | How the measured game used meshes: Start/End authoring, both of its runtimes, size ratios, rotation, position, duration, easing, transparency, materials, per-family reasons, 12+ worked examples |
 | `reference/particles.md` | Roles, every ParticleEmitter property with values per role and why, one full recipe per role, dark layers |
 | `reference/particle_stacks.md` | How roles combine in a burst, size/lifetime ladders, EmitDelay staggering, value structure, element palettes, worked stacks |
 | `reference/beams_trails.md` | Beam layering, attribute animation, trails on weapons, limbs and projectiles |
@@ -124,15 +141,22 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
   with LightEmission -1 and Brightness 10-25, or Brightness 0, or black. Without it the effect washes out.
 - Smoke and dust take scene light (LightEmission 0.1-0.5, LightInfluence 0.35-0.7) and never go below ~0.3 transparency.
 
-**Meshes**
-- A layer is a `Start` pose and an `End` pose tweened Cubic Out; templates are stored invisible.
-- Scale non-uniformly (83% do): grow the travel axes 3-5x, collapse a ring's thin axis to 0.05-0.2x.
-- Stagger by duration, not delay: 3-5 layers, 3+ different meshes, 0.1-0.25 s flash / 0.3-0.6 s body / 0.7-1.3 s tail.
-- Rotate what has streaks (swirls 90-180° about their axis; use 175, not 180), never plain rings.
-- Every layer moves about half its size: rings and domes sink into the floor, swirls and pillars rise, directed
-  layers push along the attack line.
-- Meshes stay white/grey and translucent (neon volumes start at 0.7-0.9 transparency); hue comes from HDR decals
-  (2-10x) on an invisible shell mesh and from particles. Negative start transparency (-1 to -3) = hold then fade.
+**Meshes (they lead; full rules in `reference/mesh_first.md`)**
+- 12-16 mesh layers per hero hit in three bands: hot 0.1-0.2 s (the only layers allowed near solid: spike crown
+  pop, needle, black shell), body 0.3-0.7 s (HDR decal rings and domes + black twins, grey Neon swirls, slam ring +
+  pulse), residue 1-2 s (white sheen at 0.93, swirl ghost at 0.9-0.96).
+- A layer is a `Start` pose and an `End` pose; templates are stored invisible. Neon volume (grey #A3A2A5, black,
+  white only as a 0.9+ sheen) or decal-on-mesh (invisible part + SpecialMesh + Decal, only the decal fades, HDR
+  `Decal.Color3` 2-22 or one channel ~10 for saturated glow, black decal = free twin, negative Scale to see a tube
+  from inside). Size SpecialMeshes by native size (`pick.py mesh` prints it).
+- Anti-correlated scale is the motion: one axis x0.02-0.4 while another grows x1.5-9 (ring <-> needle,
+  column -> disc, lens -> dome, torus stretched Y x5 -> column). Kill layers by thinning an axis to 0.
+- Shape finishes early (75% in the first 20-40%, Cubic/Quart/Quint Out); hot layers fade linearly.
+- Every broken or streaked layer rotates 40-195 degrees with a random start yaw; spin decays, never constant.
+- Push-pull: half the layers expand or travel forward, half implode or travel back. Ground rings drop as they
+  expand; rising bands start under the floor and twist ~165 degrees.
+- Pulse rings by re-emitting at Rate 5-10 with random yaw and random duration; dashes leave world-anchored stamps.
+- Pillars hold then snap on Quint In. Directional shells are thrown along the action line, lengthening while pinching.
 
 **Camera, screen, light**
 - Shake at the impact point with a range, on the impact frame, as (duration, intensity): light hit (0.15 s, 15), heavy
@@ -164,7 +188,9 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
   with), the catalog row is the measurement; say which you followed.
 
 ## Never ship
+- A hero effect whose main shape is particle cards; fewer mesh layers than its weight-class budget.
 - One emitter or one mesh doing a whole role; a uniform-scale opaque Neon sphere; a ring that only scales.
+- A small decal stretched over a long or thin mesh (it pixelates); saturated Neon on a layer that lives past 0.2 s.
 - Additive-only stacks with no dark layer; hue on the big shapes.
 - `task.wait` chains for stagger; emitting from templates; destroying a live emitter's parent to stop it.
 - Shake on wind-up, FOV restored to a constant, edits to the map's main ColorCorrection, bloom without a stack guard.
@@ -173,8 +199,11 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
 
 ## Checklist before showing an effect
 - [ ] Beat sheet exists; every hit-frame element fires in the same call; cleanup time set at creation.
-- [ ] 5-9 particle roles, one hue, a dark twin, ladder of lifetimes (big short, small long).
-- [ ] 3-5 mesh layers, 3+ meshes, non-uniform scale, different durations, each one moves; streaked ones rotate.
+- [ ] Mesh stack designed first as a band table; layer count meets the weight-class budget; 3+ different meshes,
+      at least one decal-on-mesh layer and one Neon volume; every layer scales non-uniformly, moves, and (if
+      streaked) rotates with a random start yaw; only 0.1-0.2 s layers start near solid.
+- [ ] Remove every particle in your head: the shape and direction still read from the meshes alone.
+- [ ] Particle accents: one hue, a dark twin, ladder of lifetimes (big short, small long).
 - [ ] Camera/screen/light values taken from the lookup table for this weight class, all over by ~0.5 s.
 - [ ] Every texture and mesh id came from a pick sheet you read; each has a one-line reason.
 - [ ] Every texture is grade A or B (any grade C is named to the user with the reason); no grade D.

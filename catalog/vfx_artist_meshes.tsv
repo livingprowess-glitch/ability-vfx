@@ -1,0 +1,54 @@
+id	name	family	native_size	seen_in
+136867373491158	mesh_bowl_shallow	dome/hemisphere	10.83x3.87x10.85	StarStruck
+103992871225921	mesh_cone_frustum_open	cone/tornado	200.00x200.00x200.00	StarStruck
+903888897	mesh_crown_crater_ring	ring	229.48x42.70x286.00	lightning stuff/Lightning Drop
+119075613348711	mesh_crumpled_cylinder_wrap	cylinder/tube	50.00x32.50x49.45	VFX2
+71849885439764	mesh_crumpled_shell_cracked	shards/rocks	3.43x3.04x3.16	MeshFlipSUCCESS
+137685697016553	mesh_cylinder_tall	cylinder/tube	200.00x575.10x200.00	MeshFlipSUCCESS
+106381405601872	mesh_cylinder_twisted_column	cylinder/tube	313.95x871.52x313.95	MeshFlipSUCCESS
+8501563708	mesh_dome_shell_heightX	dome/hemisphere	37.79x50.00x50.00	Dash,ShapeAndValue2,StarStruck,Startup,VFX1,VFX2,arrow
+127337314726509	mesh_egg_dome_smooth	dome/hemisphere	196.16x100.00x196.16	lightning stuff/AwaLightning
+117825344749393	mesh_flared_bowl_twisted	dome/hemisphere	49.87x19.25x50.00	VFX1
+7423457269	mesh_flat_cone_disc	disc	7.59x2.20x7.59	ShapeAndValue2
+125349505454888	mesh_funnel_bowl_deep	dome/hemisphere	15.10x10.00x15.10	Startup
+4316118084	mesh_ground_spike_crown_wide	spikes	50.00x23.24x50.00	lightning stuff/Lightning Drop
+117547468732069	mesh_ground_tiles_debris	shards/rocks	1.41x0.50x1.07	spin 
+122638957149603	mesh_hemisphere_dome	dome/hemisphere	200.00x100.00x200.00	StarStruck
+8089863097	mesh_hoop_vertical_ellipse	ring	0.05x2.45x2.45	VFX1,VFX2
+18434669670	mesh_hoop_vertical_thinX	ring	0.27x2.00x2.00	Dash
+9729834399	mesh_lens_disc_flat	disc	50.00x8.84x50.00	ShapeAndValuePractice
+7183193418	mesh_lightning_strands_tall	other	1266.66x1832.84x1312.96	lightning stuff/AwaLightning
+5694662480	mesh_line_streak_thin	crescent/slash	7.32x0.73x0.67	lightning stuff/Lightning Drop
+12070899434	mesh_open_band_ring_low	ring	2.41x0.38x2.41	VFX1,VFX2
+113793875136271	mesh_ribbon_rings_layered	ring	2.46x0.46x2.45	spin 
+5139788115	mesh_rock_spike_cluster	spikes	16.49x14.49x15.15	lightning stuff/Lightning Drop
+11121744036	mesh_scary_face_relief	prop/model	0.89x0.81x0.21	Effects/Characters
+95063569401865	mesh_short_band_wall	ring	50.00x5.87x50.00	StarStruck
+137603874842453	mesh_sphere	sphere	200.00x200.00x200.00	MeshFlipSUCCESS
+81705790953891	mesh_sphere_faceted_cut	sphere	10.58x10.58x10.71	lightning stuff/Lightning Drop
+6572843980	mesh_sphere_smooth_b	sphere	50.00x50.00x50.00	Effects/Parts
+14656986703	mesh_spike_burst_side_heightX	spikes	9.50x28.98x28.16	lightning stuff/AwaLightning
+1033714	mesh_spike_cone_drill	cone/tornado	2.01x0.75x2.01	Effects/Eye Of Rah
+102470267627424	mesh_spike_crown	spikes	2.50x2.50x2.36	MeshFlipSUCCESS
+5707917123	mesh_spike_fan_burst	spikes	7.41x4.35x6.51	lightning stuff/AwaLightning
+643098245	mesh_spiked_ring_shockwave_flat	ring	257.38x28.55x257.38	Effects/Characters
+7211026250	mesh_swirl_ribbon_spread	wind swirl	11.13x8.67x11.34	VFX1
+113725566783994	mesh_swirl_ribbon_wisp_c	wind swirl	2.87x1.85x3.10	lightning stuff/AwaLightning
+74181482131152	mesh_swirl_ribbons_broken	wind swirl	48.80x41.68x50.00	StarStruck
+76812637992657	mesh_swirl_ring_torn_fan	ring	50.00x33.98x47.16	Dash
+7472102456	mesh_thin_flat_ring	ring	2.00x0.06x2.00	Dash
+5518998253	mesh_thin_ring_faint_wide	ring	49.18x8.03x50.00	lightning stuff/Lightning Drop
+6026279643	mesh_thin_ring_flat_b	ring	1.01x0.10x1.03	lightning stuff/Lightning Drop
+5922911630	mesh_thin_wavy_ring_faint	ring	6.59x0.98x6.32	StarStruck
+129778117978668	mesh_torn_swirl_ring	ring	2.41x0.56x2.48	MeshFlipSUCCESS
+6351288405	mesh_torn_wind_ring_shards	ring	18.99x5.14x20.99	ShapeAndValuePractice,Startup
+7722530552	mesh_torus_flat	ring	1.95x0.26x1.95	ShapeAndValue2
+128408217404396	mesh_twisted_blob_vortex	other	48.48x48.71x50.00	VFX1,VFX2
+81511712010328	mesh_unknown_no_thumbnail	other	0.01x0.00x0.00	arrow
+137720542631888	mesh_vortex_ring_dark_torn	ring	50.00x11.40x49.95	lightning stuff/AwaLightning
+122217820569960	mesh_wavy_rings_layered_b	ring	2.41x0.48x2.46	lightning stuff/AwaLightning
+87273433428492	mesh_wavy_rings_tilted_stack	ring	44.37x14.07x50.00	StarStruck
+7430299023	mesh_wavy_tilted_ring	ring	2.60x0.26x2.51	Startup,VFX1
+4681227436	mesh_wind_ribbon_torn_spiral	wind swirl	11.13x8.67x11.34	StarStruck,spin 
+113322248153294	mesh_wind_swirl_ribbon_flat	wind swirl	196.30x78.64x195.93	StarStruck
+7224796099	mesh_wind_swirl_ring_c	ring	13.70x3.82x13.83	lightning stuff/Lightning Drop

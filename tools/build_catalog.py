@@ -29,7 +29,7 @@ TEXKEYS = {("ParticleEmitter", "Texture"): "PE", ("Beam", "Texture"): "Beam", ("
 TEX_COLS = ["id", "name", "grade", "quality", "dup_of", "look", "tags", "role", "uses", "classes", "flipbook", "flip_mode", "fps", "orientation",
             "life_med", "size_peak_med", "speed_med", "light_emission", "colours", "emit_count_med", "names", "modules",
             "notes", "thumb"]
-MESH_COLS = ["id", "name", "look", "tags", "family", "uses", "classes", "size_med", "materials", "colours",
+MESH_COLS = ["id", "name", "look", "tags", "family", "source", "native_size", "uses", "classes", "size_med", "materials", "colours",
              "transparency_med", "textures", "decal_textures", "drive", "names", "modules", "notes", "thumb"]
 
 
@@ -121,6 +121,9 @@ def cmd_usage(o):
                 sz = pp.get("size") or pp.get("Size")
                 if c == "SpecialMesh" and isinstance(p.get("Scale"), list):
                     sz = p["Scale"]
+                ns = pp.get("InitialSize") if c == "MeshPart" else None
+                if isinstance(ns, list) and len(ns) == 3 and any(ns):
+                    d["native"].append(tuple(round(x, 2) for x in ns))
                 if isinstance(sz, list) and len(sz) == 3:
                     d["sx"].append(abs(sz[0])); d["sy"].append(abs(sz[1])); d["sz"].append(abs(sz[2]))
                 if "Material" in pp:
@@ -176,7 +179,9 @@ def cmd_usage(o):
     mrows = []
     for i, d in M.items():
         mrows.append({"id": i, "uses": len(d["cls"]), "classes": top(C(d["cls"]), 2, "+"),
-                      "size_med": f"{med(d['sx'], 1)} x {med(d['sy'], 1)} x {med(d['sz'], 1)}", "materials": top(C(d["mat"]), 3),
+                      "size_med": f"{med(d['sx'], 1)} x {med(d['sy'], 1)} x {med(d['sz'], 1)}",
+                      "native_size": ("x".join(str(v) for v in C(d["native"]).most_common(1)[0][0]) if d["native"] else ""),
+                      "source": "reference game", "materials": top(C(d["mat"]), 3),
                       "colours": top(C(d["col"]), 3, " "), "transparency_med": med(d["tr"]), "textures": top(C(d["tex"]), 3, " "),
                       "decal_textures": top(C(d["decal"]), 3, " "), "drive": top(C(d["drive"]), 3),
                       "names": top(C(d["names"]), 6), "modules": top(C(d["mods"]), 8)})
@@ -247,6 +252,30 @@ def cmd_merge(o):
                 r["notes"] = n.get("typical scale behaviour (e.g. \"x,z grow 6x, y flat\")") or n.get("typical scale behaviour") or n.get("typical_scale_behaviour") or n.get("scale_behaviour") or ""
             st = os.path.exists(vfxcat.thumb_path(kind, r["id"]))
             r["thumb"] = f"thumbs/{'tex' if kind == 'tex' else 'mesh'}/{r['id']}.png" if st else ""
+        # assets studied in the vfx-artist skill (github.com/livingprowess-glitch/vfx-artist), added as a second source
+        extra_file = "vfx_artist_decals.tsv" if kind == "tex" else "vfx_artist_meshes.tsv"
+        have = {r["id"]: r for r in rows}
+        for e in read_tsv(os.path.join(CAT, extra_file)):
+            words = e["name"].split("_", 1)[-1].replace("_", " ")
+            if e["id"] in have:
+                r = have[e["id"]]
+                if kind == "mesh":
+                    r["source"] = "reference game + vfx-artist"
+                    r["native_size"] = r.get("native_size") or e.get("native_size", "")
+                continue
+            r = {c: "" for c in cols}
+            t = tags.get(e["id"], {})
+            r.update(id=e["id"], name=t.get("name") or e["name"], look=t.get("look") or words, tags=t.get("tags") or words.replace(" ", ","),
+                     uses=0, modules="vfx-artist: " + e.get("seen_in", ""), names=e["name"])
+            if kind == "mesh":
+                r.update(family=t.get("family") or e.get("family", ""), source="vfx-artist", native_size=e.get("native_size", ""), classes="Mesh")
+            else:
+                q = quality.get(e["id"], {})
+                r.update(role=t.get("role") or "mesh texture", classes="Decal", grade=q.get("grade", ""),
+                         quality="; ".join(x for x in (q.get("reason", ""), q.get("flags", "")) if x))
+            st = os.path.exists(vfxcat.thumb_path(kind, r["id"]))
+            r["thumb"] = f"thumbs/{'tex' if kind == 'tex' else 'mesh'}/{r['id']}.png" if st else ""
+            rows.append(r)
         out = "textures.tsv" if kind == "tex" else "meshes.tsv"
         write_tsv(os.path.join(CAT, out), rows, cols)
         print(out, len(rows), "rows,", sum(1 for r in rows if r["name"]), "named,", sum(1 for r in rows if r["thumb"]), "with thumbnail")
