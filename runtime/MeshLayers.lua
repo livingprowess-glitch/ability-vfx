@@ -1,12 +1,15 @@
 -- MeshLayers: plays Start/End mesh layers on the Forge mesh model studied in vfx-artist.
 -- One RenderStepped loop steps every live layer. Attributes on the layer Model:
 --   EffectDuration (number or NumberRange), EmitDelay, Rate + EmitDuration (re-emit copies)
---   CFrameEase / SizeEase / ScaleEase     "Style,Direction" (defaults Cubic,Out / Quad,Out / Cubic,Out)
+--   CFrameEase / SizeEase / ScaleEase     "Style,Direction" (defaults Cubic,Out / Cubic,Out on Neon layers,
+--                                         Quad,Out on decal layers / Cubic,Out); ScaleEase only matters with a SpecialMesh
 --   TransparencyKeys "t:v,t:v,..."        e.g. "0:0.7,1:1" or a fade-in "0:1,0.2:0.82,1:1"
 --   TransparencyEase                      easing between keys (default Linear,Out if duration <= 0.2, else Cubic,Out)
 --   RotSpeedStart / RotSpeedEnd (rad/s), RotSpeedEase, RotAxis ("X","Y","Z", default Y)
 --   MaxInitRot (Vector3, degrees)         random initial rotation on each axis, applied to both poses
---   SpreadAngle (Vector2, degrees)        random tilt of the whole layer about the template origin
+--   SpreadAngle (Vector2, degrees)        random tilt of the whole layer about the template origin, on the two
+--                                         axes perpendicular to the mesh axis (RotAxis)
+--   TransparencyKeys default "0:0,1:1"    (a missing start is 0, fully visible); unknown attributes are warned once
 --   Hold / Sink                           keep the end pose Hold seconds, then sink Sink studs while fading out
 --   Flipbook "id id id ..."              decal frames stepped across the life (FlipTime overrides)
 -- Decals: if the Start part has Decals, they carry the transparency and the part stays invisible.
@@ -53,7 +56,7 @@ local function parseKeys(text)
 		table.insert(keys, { tonumber(t), tonumber(v) })
 	end
 	if #keys == 0 then
-		keys = { { 0, 0.8 }, { 1, 1 } }
+		keys = { { 0, 0 }, { 1, 1 } }
 	end
 	return keys
 end
@@ -160,10 +163,21 @@ local function spawnOne(layer, parent, origin)
 	end
 	local init = randomRotation(attr(layer, "MaxInitRot", Vector3.zero))
 	local spread = attr(layer, "SpreadAngle", Vector2.zero)
-	local tilt = CFrame.Angles(math.rad(rng:NextNumber(-spread.X, spread.X)), 0, math.rad(rng:NextNumber(-spread.Y, spread.Y)))
-	-- tilt about the template origin so the whole trajectory leans, not just the part
+	-- tilt about the template origin so the whole trajectory leans, not just the part. The two tilt axes are
+	-- perpendicular to the layer's own mesh axis (RotAxis, default Y; X for the 8501563708 band), so a layer aimed
+	-- along any direction leans sideways and up/down instead of rolling about itself.
+	local along = s.CFrame:VectorToWorldSpace(AXES[attr(layer, "RotAxis", "Y")] or Vector3.yAxis)
+	local side = along:Cross(Vector3.zAxis)
+	if side.Magnitude < 1e-3 then
+		side = along:Cross(Vector3.xAxis)
+	end
+	side = side.Unit
+	local other = side:Cross(along).Unit
+	local tilt = CFrame.fromAxisAngle(side, math.rad(rng:NextNumber(-spread.X, spread.X)))
+		* CFrame.fromAxisAngle(other, math.rad(rng:NextNumber(-spread.Y, spread.Y)))
+	local pivot = CFrame.new(origin.Position)
 	local function place(cf)
-		return origin * tilt * origin:ToObjectSpace(cf) * init
+		return pivot * tilt * pivot:Inverse() * cf * init
 	end
 	local part = s:Clone()
 	local mesh = part:FindFirstChildOfClass("SpecialMesh")
@@ -187,10 +201,13 @@ local function spawnOne(layer, parent, origin)
 		offset0 = mesh and mesh.Offset or Vector3.zero, offset1 = endMesh and endMesh.Offset or Vector3.zero,
 		duration = math.max(duration, 0.01), born = os.clock(),
 		cfEase = easing(attr(layer, "CFrameEase", nil), "Cubic,Out"),
-		sizeEase = easing(attr(layer, "SizeEase", nil), "Quad,Out"),
+		-- Part.Size is the shape on a Neon layer (outCubic, [SS]); on a decal layer it is only the footprint, which
+		-- eases gentler than the mesh scale ([Ar] bezier(0,0,.58,1))
+		sizeEase = easing(attr(layer, "SizeEase", nil), mesh and "Quad,Out" or "Cubic,Out"),
 		scaleEase = easing(attr(layer, "ScaleEase", nil), "Cubic,Out"),
 		fadeEase = easing(attr(layer, "TransparencyEase", nil), duration <= 0.2 and "Linear,Out" or "Cubic,Out"),
-		keys = parseKeys(attr(layer, "TransparencyKeys", "0:0.8,1:1")),
+		-- a missing start transparency means 0, fully visible (mesh_first 2)
+		keys = parseKeys(attr(layer, "TransparencyKeys", "0:0,1:1")),
 		rot0 = attr(layer, "RotSpeedStart", 0), rot1 = attr(layer, "RotSpeedEnd", attr(layer, "RotSpeedStart", 0)),
 		rotEase = easing(attr(layer, "RotSpeedEase", nil), "Cubic,Out"),
 		axis = AXES[attr(layer, "RotAxis", "Y")] or Vector3.yAxis, angle = 0,
@@ -214,7 +231,28 @@ local function spawnOne(layer, parent, origin)
 end
 
 -- origin: the template root's world CFrame (spread tilts about it).
+-- warn once per layer about attributes this runtime does not read (they would silently do nothing)
+local KNOWN = {
+	MeshLayer = true, EffectDuration = true, EmitDelay = true, Rate = true, EmitDuration = true, CFrameEase = true,
+	SizeEase = true, ScaleEase = true, TransparencyKeys = true, TransparencyEase = true, RotSpeedStart = true,
+	RotSpeedEnd = true, RotSpeedEase = true, RotAxis = true, MaxInitRot = true, SpreadAngle = true, Hold = true,
+	Sink = true, Flipbook = true, FlipTime = true,
+}
+local warned = setmetatable({}, { __mode = "k" }) -- keyed by layer instance
+local function checkAttributes(layer)
+	if warned[layer] then
+		return
+	end
+	warned[layer] = true
+	for name in pairs(layer:GetAttributes()) do
+		if not KNOWN[name] then
+			warn(string.format("[MeshLayers] %s: attribute %s is not read by this runtime", layer:GetFullName(), name))
+		end
+	end
+end
+
 function MeshLayers.play(layer, parent, origin)
+	checkAttributes(layer)
 	local function run()
 		if not layer.Parent then
 			return
@@ -222,7 +260,8 @@ function MeshLayers.play(layer, parent, origin)
 		local rate = attr(layer, "Rate", 0)
 		local window = attr(layer, "EmitDuration", 0)
 		if rate > 0 and window > 0 then
-			local n = math.max(1, math.floor(rate * window))
+			-- one copy at t = 0 and every 1/rate inside the window (6/s for 0.45 s = 3 copies, not 2)
+			local n = math.max(1, math.ceil(rate * window - 1e-6))
 			for i = 0, n - 1 do
 				task.delay(i / rate, function()
 					if layer.Parent then
