@@ -30,3 +30,24 @@ Format: date, ability, what the user said, the cause, the rule from now on.
 - **Rules from now on:** the continuity rules in `mesh_first.md` §6 (stream density, trails for gathering lines,
   no twins on random-position streams, fade-in on pulses, flipbooks only at their authored scale and only after
   viewing every frame).
+
+## 2026-11-10 · Getsuga Tensho v2 · "the starting flipbooks look completely janky", "the streaks the slash leaves are mediocre-bad", "the slash itself looks like a cluster of slash particles put together", "one hour on a singular skill is unacceptable"
+- **What was built:** the crescent = 9 FaceCamera beams (3 textures x 3 widths) + a black backing beam, from
+  MaskedWarriorBlast (a particle-led game); hollow lightning strobes = 4x4 OneShot flipbooks living 0.1-0.14 s;
+  ground "needles" = a 100/s stream of 0.06 s shard sprites; black shard sprites thrown sideways at the release;
+  charge rings at the hand re-emitted 8/s.
+- **Causes:**
+  1. The main shape was taken from the measured particle game's beam recipe because mesh_first has no crescent
+     recipe. Nine textured beams on one pair of endpoints read as a pile of slash sprites, not one blade.
+  2. The strobe flipbooks run 16 frames in 0.12 s (133 fps): at 60 fps half the frames are skipped and the rest
+     step unevenly. They come from MaskedWarriorBlast §5 (Lightning / Dark lightning streams); the ledger allowed
+     them as an "intentional strobe".
+  3. The trail behind the slash was a stream of 0.06 s sprite shards (MaskedWarriorBlast "Ground lines"): sprite
+     streaks used as a continuous line, which mesh_first §6.3 already forbids for gathering lines.
+  4. The process: three audit rounds of about 240k tokens each, mostly nits, took about an hour.
+- **Fix (v3):** the crescent is one mesh (86127234895616, catalog crescent/slash) worn the [SS] W2 way (decal
+  9581481497 Face Top, one-channel HDR) with a black x1.15 copy behind it, lit from black over 0.2 s, killed by
+  thinning X to 0. Strobes, needles, sideways sprite streaks and the 8/s charge rings removed. The scar the slash
+  leaves is one trail dragged flat along the floor (ink-plume texture, dark edges built in).
+- **Rules from now on:** PROTOCOL hard bans (hero shape never from beams/sprites; flipbook Lifetime >= frames/60);
+  PROTOCOL Phase 5 (one independent audit, bugs and rule breaks only, no loops) and the time budget.

@@ -48,13 +48,21 @@ In the same ledger, write the design before any code:
 - Use the skill's runtime (`runtime/MeshLayers.lua`) and attribute names; do not invent a simpler runtime that
   drops properties (spin, init rotation, spread, transparency keys, size vs scale curves).
 
-## Phase 5: Audit, twice
+## Phase 5: Audit (one self-audit, one independent audit, no loops)
 1. **Self-audit:** go through every ledger rule and mark PASS or FAIL, quoting the line of code or the table row
    that satisfies it. Fix every FAIL. Run the checklist in `SKILL.md` and `mesh_first.md` §5 the same way.
-2. **Independent audit:** start a fresh subagent with no access to your reasoning. Tell it to read `SKILL.md`,
-   `reference/corrections.md`, `reference/mesh_first.md` and the chosen breakdowns itself (not your summary), then
-   read your build and list every rule the build breaks, with file and line. Fix what it finds; repeat until it
-   finds nothing new. Do not argue the auditor down from memory: check the source.
+2. **Independent audit, ONE round, new abilities only:** start a fresh subagent with no access to your reasoning.
+   Tell it to read `SKILL.md`, `reference/corrections.md`, `reference/mesh_first.md` and the chosen breakdowns itself
+   (not your summary), then read your build and report **bugs and rule breaks only**, with file and line, at most
+   15 findings, most severe first; nits go in one line each at the end. Fix the bugs and rule breaks, list the nits
+   in the report. Do not run a second round. Do not argue the auditor down from memory: check the source.
+3. **Revisions after user feedback** (the user has seen it in Studio): self-audit of the changed layers against
+   corrections.md and the sections that govern them; no independent audit unless the user asks.
+
+## Time budget
+A new hero ability: about 20 minutes to a script the user can run. A revision: about 10. If you are past that,
+stop polishing and hand over what you have with the open items listed. The user's review in Studio is worth more
+than another audit round: one hour on one ability is unacceptable (user, 2026-11-10).
 
 ## Phase 6: Report
 Tell the user: which references and recipes the effect is built from, every INVENTED value and why, every rule you
@@ -66,4 +74,9 @@ could not meet, what you could not verify (e.g. not run in Studio), and the ledg
 - Using a number from memory of an earlier build in this session instead of from the source.
 - Treating an unreviewed showcase or your own earlier work as a reference.
 - Skipping a phase because the change "is small". A fix to one layer still re-reads the corrections and the
-  section that governs that layer, and still gets audited.
+  section that governs that layer, and still gets the self-audit.
+- Building the hero's main shape (the slash, the crescent, the beam body) from beams or sprites borrowed from a
+  particle-led breakdown. If `mesh_first.md` §4 has no recipe for that shape, say so in the ledger and pick a catalog
+  mesh of that family (`pick.py mesh crescent|slash|blade`), worn the decal-on-mesh way.
+- Flipbook particles whose frames outrun the frame rate: a OneShot sheet of N frames needs Lifetime ≥ N / 60 s
+  (16 frames ≥ 0.27 s), or it skips frames and reads as jank.
