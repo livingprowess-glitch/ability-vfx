@@ -139,7 +139,7 @@ def bring_front(h):
 
 
 def record(lab, name, fire=None, study=None, camera="behind,18", slowmo=1.0, isolate=None, seconds=3.0,
-           every=2, face=None, audition=None, variant=None):
+           every=2, face=None, audition=None, variant=None, lean=False):
     out = os.path.join(OUT, name)
     os.makedirs(out, exist_ok=True)
     for f in glob.glob(os.path.join(out, "frames", "*.png")) + glob.glob(os.path.join(out, "frames", "*.bmp")):
@@ -190,7 +190,7 @@ def record(lab, name, fire=None, study=None, camera="behind,18", slowmo=1.0, iso
     lab.cmd("isolate", "")
     lab.cmd("anchor", "")
     frames(out, tail=seconds + 0.6)
-    info = analyse(out, every=every, slowmo=float(slowmo))
+    info = analyse(out, every=every, slowmo=float(slowmo), lean=lean)
     info.update({"fire": fire, "study": study, "camera": camera, "slowmo": slowmo, "isolate": isolate,
                  "caminfo": caminfo, "audition": audition, "variant": variant, "fired": str(fired).strip()})
     json.dump(info, open(os.path.join(out, "info.json"), "w"), indent=1)
@@ -219,6 +219,7 @@ def frames(out, tail=None):
             pre = ["-ss", f"{max(0.0, dur - tail - 1.2):.3f}"]
         except ValueError:
             pre = []
+    json.dump({"offset_s": float(pre[1]) if pre else 0.0}, open(os.path.join(out, "frames_offset.json"), "w"))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *pre, "-i", clip, 
                     os.path.join(d, "%04d.bmp")], check=True)
 
@@ -254,12 +255,15 @@ def marker_frame(files):
     return None, None, None
 
 
-def analyse(out, every=2, slowmo=1.0, span=None):
+def analyse(out, every=2, slowmo=1.0, span=None, lean=False):
     np, Image = _np()
     files = frame_files(out)
     i0, box, mmask = marker_frame(files)
     if i0 is None:
         raise SystemExit("fire marker not found: is the harness running and the viewport visible?")
+    if lean:  # only what `measure` needs: t = 0 and the viewport (skips the coverage pass and the sheet)
+        vx0, vy0, vx1, vy1 = box
+        return {"frames": len(files) - i0, "t0_frame": i0, "crop": [int(vx0 * 2), int(vy0 * 2), int(vx1 * 2), int(vy1 * 2)]}
     base = np.median(np.stack([load(f) for f in files[max(0, i0 - 8):max(1, i0 - 2)]]), axis=0)
     vx0, vy0, vx1, vy1 = box
     seq = files[i0:]

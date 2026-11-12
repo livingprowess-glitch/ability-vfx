@@ -22,7 +22,7 @@ OUT = os.path.join(HERE, "out")
 T = os.path.join(OUT, "taste")
 PAGE = os.path.join(T, "page")
 CLIPS = os.path.join(PAGE, "clips")
-RECORD_DIR = os.path.join(SKILL, "reference", "taste")
+RECORD_DIR = os.environ.get("TASTE_RECORD_DIR") or os.path.join(SKILL, "reference", "taste")
 
 REFS = ["claw_jab", "claw_slash1", "claw_slash2", "fire_charge", "fire_slash", "idfk_jump", "idfk_slam", "idfk_slash"]
 
@@ -81,25 +81,63 @@ def encode(rec, box_half, start, dur, dst):
     import measure as M
     info = json.load(open(os.path.join(OUT, rec, "info.json")))
     cx0, cy0, cx1, cy1 = info["crop"]
-    x0, y0, x1, y1 = (v * 2 for v in box_half)
-    w, h = x1 - x0, y1 - y0
-    # 16:10-ish frame around the box, padded, inside the viewport
-    pad = 0.18
-    w2, h2 = w * (1 + 2 * pad), h * (1 + 2 * pad)
-    if w2 / max(h2, 1) < 1.6:
-        w2 = h2 * 1.6
+    x0, y0, x1, y1 = (v * 2 for v in box_half)  # box relative to the viewport crop, full-res
+    w, h = (x1 - x0) * 1.25, (y1 - y0) * 1.25
+    w, h = max(w, 480), max(h, 300)
+    if w / h < 1.6:
+        w = h * 1.6
     else:
-        h2 = w2 / 1.6
-    vw, vh = cx1 - cx0, cy1 - cy0
-    w2, h2 = min(w2, vw), min(h2, vh)
+        h = w / 1.6
+    # stay inside the viewport, clear of the sync-marker corners and the toolbar (90 px in, 70 px down)
+    lx0, ly0, lx1, ly1 = 90, 70, (cx1 - cx0) - 90, (cy1 - cy0) - 60
+    w, h = min(w, lx1 - lx0), min(h, ly1 - ly0)
+    w2, h2 = w, h
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
-    X = int(max(0, min(vw - w2, cx - w2 / 2))) + cx0
-    Y = int(max(0, min(vh - h2, cy - h2 / 2))) + cy0
+    X = int(max(lx0, min(lx1 - w2, cx - w2 / 2))) + cx0
+    Y = int(max(ly0, min(ly1 - h2, cy - h2 / 2))) + cy0
     W, H = int(w2) // 2 * 2, int(h2) // 2 * 2
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.3f}", "-i",
                     os.path.join(OUT, rec, "clip.mp4"), "-t", f"{dur:.3f}", "-vf",
                     f"crop={W}:{H}:{X}:{Y},scale=640:-2,fps=60", "-an", "-c:v", "libx264", "-preset", "slow",
                     "-crf", "27", "-pix_fmt", "yuv420p", "-movflags", "+faststart", dst], check=True)
+
+
+def frames_offset(rec):
+    """where in clip.mp4 the extracted frames start (the recorder extracts only the tail of the capture)"""
+    p = os.path.join(OUT, rec, "frames_offset.json")
+    if os.path.exists(p):
+        return json.load(open(p))["offset_s"]
+    info = json.load(open(os.path.join(OUT, rec, "info.json")))
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                                "default=nw=1:nk=1", os.path.join(OUT, rec, "clip.mp4")],
+                               capture_output=True, text=True).stdout.strip())
+    # the extracted frames ran to the clip's end: offset = length - (frames before t0 + frames after) / 60
+    return max(0.0, dur - (info["t0_frame"] + info["frames"]) / 60.0)
+
+
+def hit_box(rec, t0, span=0.5):
+    """where the effect is during its first `span` seconds (the hit), in half-res viewport pixels"""
+    import numpy as np
+    info = json.load(open(os.path.join(OUT, rec, "info.json")))
+    cx0, cy0, cx1, cy1 = info["crop"]
+    W, H = (cx1 - cx0) // 4, (cy1 - cy0) // 4
+    def grab(ss, n):
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{max(0, ss):.3f}", "-i",
+                              os.path.join(OUT, rec, "clip.mp4"), "-frames:v", str(n), "-vf",
+                              f"crop={cx1 - cx0}:{cy1 - cy0}:{cx0}:{cy0},scale={W}:{H}", "-f", "rawvideo",
+                              "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+        return np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3).astype(np.int16)
+    base = np.median(grab(t0 - 0.35, 12), axis=0)
+    fr = grab(t0, int(span * 60))
+    m = (np.abs(fr - base).sum(axis=3) > 60).any(axis=0)
+    m[:20, :] = False  # toolbar strip
+    m &= ~(((fr[..., 0] > 170) & (fr[..., 2] > 170) & (fr[..., 1] < 110)).any(axis=0))  # sync markers
+    ys, xs = np.nonzero(m)
+    if len(xs) < 10:
+        return None
+    # quarter-res -> half-res, robust to stray pixels
+    return [int(np.percentile(xs, 1)) * 2, int(np.percentile(ys, 1)) * 2, int(np.percentile(xs, 99)) * 2,
+            int(np.percentile(ys, 99)) * 2]
 
 
 def record_all(only=None, seconds=3.0):
@@ -115,12 +153,12 @@ def record_all(only=None, seconds=3.0):
     for clip in todo:
         ref, vid = clip.split("__")
         rec = "taste__" + clip
-        if clip in metrics and metrics[clip].get("ok") is not None:
-            continue
+        if clip in metrics and metrics[clip].get("ok") is True:
+            continue  # failed or unreliable clips are tried again on the next run
         spec = VARIANTS[vid][0]
         try:
             info = L.record(lab, rec, study=refs[ref]["path"], camera="side,30", seconds=seconds,
-                            variant=spec or None)
+                            variant=spec or None, lean=True)
             m = M.measure(rec)
         except (Exception, SystemExit) as e:
             print(clip, "FAILED", e)
@@ -132,7 +170,7 @@ def record_all(only=None, seconds=3.0):
         if "touched=" in fired:
             touched = int(fired.split("touched=")[1].split()[0])
         m["touched"] = touched
-        m["t0_s"] = info["t0_frame"] / 60.0
+        m["t0_s"] = frames_offset("taste__" + clip) + info["t0_frame"] / 60.0
         m["ok"] = bool(m.get("active")) and (m.get("render_fps") or 0) >= 40
         metrics[clip] = {k: v for k, v in m.items() if k not in ("flicker_at",)}
         json.dump(metrics, open(metrics_path, "w"), indent=1)
@@ -153,10 +191,12 @@ def manifest():
     for clip, m in metrics.items():
         if not m.get("ok") or "union_box" not in m:
             continue
-        ref = clip.split("__")[0]
-        b = m["union_box"]
-        o = boxes.get(ref)
-        boxes[ref] = b if not o else [min(o[0], b[0]), min(o[1], b[1]), max(o[2], b[2]), max(o[3], b[3])]
+        ref, vid = clip.split("__")
+        if vid == "ctrl":
+            # every clip of a reference shares the original's framing: where its hit happens
+            rec = "taste__" + clip
+            t0 = frames_offset(rec) + json.load(open(os.path.join(OUT, rec, "info.json")))["t0_frame"] / 60.0
+            boxes[ref] = hit_box(rec, t0) or m["union_box"]
         durs[ref] = max(durs.get(ref, 0), m.get("t_last", 1.0) + 0.35)
     keep = []
     for c in p["comparisons"]:
@@ -175,7 +215,8 @@ def manifest():
             continue
         m = metrics[clip]
         dur = min(max(durs[ref], 0.8), 3.0)
-        encode("taste__" + clip, boxes[ref], max(0.0, m["t0_s"] - 0.05), dur, dst)
+        t0 = frames_offset("taste__" + clip) + json.load(open(os.path.join(OUT, "taste__" + clip, "info.json")))["t0_frame"] / 60.0
+        encode("taste__" + clip, boxes[ref], max(0.0, t0 - 0.05), dur, dst)
     labels = {k: v[1] for k, v in VARIANTS.items()}
     page = {"generated": time.strftime("%Y-%m-%d %H:%M"), "labels": labels,
             "comparisons": [{**c, "clips": {v: f"clips/{c['ref']}__{v}.mp4" for v in c["options"]}} for c in keep]}
@@ -197,9 +238,16 @@ def ingest(votes_path):
     page = json.load(open(os.path.join(PAGE, "comparisons.json")))
     metrics = json.load(open(os.path.join(T, "metrics.json")))
     comps = {c["id"]: c for c in page["comparisons"]}
-    votes = json.load(open(votes_path))
-    if isinstance(votes, dict):
-        votes = list(votes.values())
+    # a JSON list / dict of votes, or a directory of per-document JSON files (ArtifactData read with out_dir)
+    if os.path.isdir(votes_path):
+        votes = []
+        for f in glob.glob(os.path.join(votes_path, "**", "*.json"), recursive=True):
+            d = json.load(open(f, encoding="utf-8"))
+            votes.append(d.get("data", d) if isinstance(d, dict) else d)
+    else:
+        votes = json.load(open(votes_path, encoding="utf-8"))
+        if isinstance(votes, dict):
+            votes = list(votes.values())
     os.makedirs(os.path.join(RECORD_DIR, "pairs"), exist_ok=True)
     lean = {}
     lines = []

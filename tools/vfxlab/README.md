@@ -67,3 +67,16 @@ vfx_impact set (Part-rooted: their attachment offsets need the root's original p
 they play under the floor) and the MHA M1 hits (emitters on rig parts the dump did not capture). Profile those in
 the place that holds `Workspace.study`: add rows to `style_refs.tsv` with `Workspace.study.<...>` paths and run
 `lab.py profile --only <names>`. Roles still without targets: projectile, dash, finisher.
+
+## Taste training (`taste.py`)
+- `taste.py plan` -> 8 references x 8 dimensions (size, speed, brightness, saturation, dark layers, meshes, smoke,
+  restraint) = 64 blind comparisons of the authored effect vs one-dimension variants (`playStudy` variant specs).
+- `taste.py record` records, measures (composition included) and keeps each clip; failed or < 40 fps clips are retried
+  on the next run. `taste.py manifest` encodes cropped loops and drops comparisons whose variant changed nothing.
+- The voting page (Taste Booth artifact) stores picks in its db collection `votes` (one doc per comparison:
+  pick, chips, reason). Read them with ArtifactData `list` + `out_dir`, then `taste.py ingest <dir>` ->
+  `reference/taste/record.md` (leanings per dimension, every pick with its chosen/rejected frame pair) and
+  `leanings.json`. PROTOCOL Phase 0 step 2b reads it before every build.
+- Composition (in `measure` and `match`): bright spots + dominance (hierarchy), dark/mid/bright at the hit, dark
+  framing vs dark on the core, shapes / elongation / solidity / edge sharpness (shape language), build-up / hold /
+  fade (rhythm), hue count (restraint).
