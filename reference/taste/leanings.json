@@ -1,0 +1,85 @@
+{
+ "brightness": {
+  "ctrl": 2,
+  "variant": 5,
+  "same": 0,
+  "neither": 0,
+  "by_variant": {
+   "hot": 1,
+   "dim": 4
+  },
+  "reasons": []
+ },
+ "dark": {
+  "ctrl": 4,
+  "variant": 3,
+  "same": 1,
+  "neither": 0,
+  "by_variant": {
+   "nodark": 3
+  },
+  "reasons": []
+ },
+ "meshes": {
+  "ctrl": 2,
+  "variant": 2,
+  "same": 1,
+  "neither": 0,
+  "by_variant": {
+   "nomesh": 2
+  },
+  "reasons": []
+ },
+ "residue": {
+  "ctrl": 0,
+  "variant": 5,
+  "same": 1,
+  "neither": 0,
+  "by_variant": {
+   "noresidue": 5
+  },
+  "reasons": []
+ },
+ "restraint": {
+  "ctrl": 5,
+  "variant": 2,
+  "same": 1,
+  "neither": 0,
+  "by_variant": {
+   "restraint": 2
+  },
+  "reasons": []
+ },
+ "saturation": {
+  "ctrl": 2,
+  "variant": 6,
+  "same": 0,
+  "neither": 0,
+  "by_variant": {
+   "vivid": 6
+  },
+  "reasons": []
+ },
+ "size": {
+  "ctrl": 3,
+  "variant": 4,
+  "same": 1,
+  "neither": 0,
+  "by_variant": {
+   "big": 2,
+   "small": 2
+  },
+  "reasons": []
+ },
+ "speed": {
+  "ctrl": 1,
+  "variant": 5,
+  "same": 1,
+  "neither": 0,
+  "by_variant": {
+   "slow": 2,
+   "fast": 3
+  },
+  "reasons": []
+ }
+}

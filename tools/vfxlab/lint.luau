@@ -76,6 +76,14 @@ for _, d in ipairs(root:GetDescendants()) do
 		if d.Enabled or (window > 0.8 and d.Rate * window > 20) then
 			add("WARN", d, string.format("stream: Rate %g for %.2fs (study: bursts, or 0.3-0.5 s strobe windows)", d.Rate, d.Enabled and math.huge or window))
 		end
+		-- lingering smoke: the user removed long unlit smoke in 5 of 6 blind A/B picks (reference/taste/takeaways.md)
+		local maxV = 0
+		for _, k in ipairs(d.Color.Keypoints) do
+			maxV = math.max(maxV, k.Value.R, k.Value.G, k.Value.B)
+		end
+		if d.Lifetime.Max > 0.8 and d.LightEmission < 0.5 and d.Brightness > 0.05 and maxV >= 0.22 then
+			add("WARN", d, string.format("lingering smoke: %.1fs life, unlit (LE %.1f): the user cut this in 5/6 A/B picks; shorten below 0.8s or light and colour it", d.Lifetime.Max, d.LightEmission))
+		end
 		-- coverage: big + opaque + long
 		-- stretch: a texture scaled far past the size the games use it at reads blurry and cheap (Ink Brawler review)
 		local used = USED[texId(d.Texture)]

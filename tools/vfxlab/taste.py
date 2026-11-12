@@ -300,9 +300,16 @@ def ingest(votes_path):
         n = L["ctrl"] + L["variant"] + L["same"] + L["neither"]
         if not n:
             continue
-        top = max(L["by_variant"].items(), key=lambda kv: kv[1])[0] if L["by_variant"] else None
-        verdict = ("keeps the authored version" if L["ctrl"] > L["variant"] else
-                   f"prefers a variant, mostly **{page['labels'][top]}**" if top else "no lean")
+        top, topn = (max(L["by_variant"].items(), key=lambda kv: kv[1]) if L["by_variant"] else (None, 0))
+        decided = max(1, n - L["same"])
+        # a lean needs ONE direction to beat the original and hold at least half the decided picks; opposite
+        # variants splitting the picks (bigger 2, smaller 2) is no lean: the answer depends on the effect
+        if top and topn > L["ctrl"] and topn >= decided / 2:
+            verdict = f"leans **{page['labels'][top]}**"
+        elif L["ctrl"] >= decided / 2:
+            verdict = "keeps the authored version"
+        else:
+            verdict = "no consistent lean: depends on the effect (see takeaways.md)"
         out.append(f"- **{dim}** ({n} picks): {verdict}. original {L['ctrl']}, variants {L['variant']} "
                    f"({', '.join(f'{page['labels'][k]} {v}' for k, v in L['by_variant'].items()) or '-'}), "
                    f"same {L['same']}, neither {L['neither']}")

@@ -11,7 +11,8 @@ Read these in full with the Read tool. Do not grep them for a few lines; read th
 section. If the session was compacted or this is a later turn, read them again: earlier reads do not count.
 1. `SKILL.md`
 2. `reference/corrections.md`: every entry. These are the user's own reviews; they outrank everything else.
-2b. `reference/taste/record.md` (the user's blind A/B picks and which way each dimension leans) and
+2b. `reference/taste/takeaways.md` (the A/B results as numeric build targets: colour over light, no lingering
+   smoke, keep layer richness, lifetimes ~1-1.8 s), `reference/taste/record.md` (every blind pick) and
    `reference/taste/user_verdicts.md` (their verdicts as rejected/accepted frame pairs). Look at the pairs, not only
    the words. Where `record.md` says the user prefers a variant (bigger, faster, brighter, fewer layers...), push
    the build that way past the base reference; where they keep the original, match the base on it.
