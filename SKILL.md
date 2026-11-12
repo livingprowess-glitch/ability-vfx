@@ -235,6 +235,6 @@ python tools/pick.py tex "ice|frost|crystal" --not blood --class PE
 ## Maintaining the study
 `tools/` rebuilds everything from a place file: `rbxlx_extract.py` (place → scripts, instances), `vfxdump.py`
 (compact subtree dump), `build_catalog.py usage|sheets|merge|xlsx`, `fetch_thumbs.py`, `build_index.py`,
-`grade_quality.py` (texture quality grades), `studio.py` (command-line client for the official Roblox Studio MCP). See `tools/README.md`. To add a new
+`grade_quality.py` (texture quality grades), `studio.py` (command-line client for the official Roblox Studio MCP). `vfxlab/lab.py` (record an effect in motion from a fixed camera, frame sheets in ms, coverage per layer group, rule lint, side-by-side against a study effect; see `tools/vfxlab/README.md`). See `tools/README.md`. To add a new
 reference game or new assets: extract, run `usage`, fetch thumbnails, tag the new sheets, grade them
 (`grade_quality.py metrics`, `sheets`, grade by eye, `merge`), then `build_catalog.py merge` and `xlsx`.

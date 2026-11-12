@@ -75,8 +75,19 @@ end
 
 local AXES = { X = Vector3.xAxis, Y = Vector3.yAxis, Z = Vector3.zAxis }
 
+-- lab clock: advances at workspace.VFXTimeScale (VFXLab slow motion; 1 when unset)
+local clock = 0
+local function timeScale()
+	return workspace:GetAttribute("VFXTimeScale") or 1
+end
+local function labDelay(seconds, fn)
+	task.delay(seconds / timeScale(), fn)
+end
+
 local function step(dt)
-	local now = os.clock()
+	dt = dt * timeScale()
+	clock = clock + dt
+	local now = clock
 	for i = #live, 1, -1 do
 		local L = live[i]
 		local age = now - L.born
@@ -199,7 +210,7 @@ local function spawnOne(layer, parent, origin)
 		size0 = s.Size, size1 = e.Size,
 		scale0 = mesh and mesh.Scale or Vector3.one, scale1 = endMesh and endMesh.Scale or Vector3.one,
 		offset0 = mesh and mesh.Offset or Vector3.zero, offset1 = endMesh and endMesh.Offset or Vector3.zero,
-		duration = math.max(duration, 0.01), born = os.clock(),
+		duration = math.max(duration, 0.01), born = clock,
 		cfEase = easing(attr(layer, "CFrameEase", nil), "Cubic,Out"),
 		-- Part.Size is the shape on a Neon layer (outCubic, [SS]); on a decal layer it is only the footprint, which
 		-- eases gentler than the mesh scale ([Ar] bezier(0,0,.58,1))
@@ -236,11 +247,12 @@ local KNOWN = {
 	MeshLayer = true, EffectDuration = true, EmitDelay = true, Rate = true, EmitDuration = true, CFrameEase = true,
 	SizeEase = true, ScaleEase = true, TransparencyKeys = true, TransparencyEase = true, RotSpeedStart = true,
 	RotSpeedEnd = true, RotSpeedEase = true, RotAxis = true, MaxInitRot = true, SpreadAngle = true, Hold = true,
+	VFXLabQuiet = true,
 	Sink = true, Flipbook = true, FlipTime = true,
 }
 local warned = setmetatable({}, { __mode = "k" }) -- keyed by layer instance
 local function checkAttributes(layer)
-	if warned[layer] then
+	if warned[layer] or layer:GetAttribute("VFXLabQuiet") then
 		return
 	end
 	warned[layer] = true
@@ -251,7 +263,36 @@ local function checkAttributes(layer)
 	end
 end
 
+-- VFXLab isolate: workspace.VFXIsolate = "a|b" plays only layers whose full name contains a or b; "!a" excludes
+local function allowed(instance)
+	local pattern = workspace:GetAttribute("VFXIsolate")
+	if not pattern or pattern == "" then
+		return true
+	end
+	local name = instance:GetFullName()
+	local any, hit = false, false
+	for p in string.gmatch(pattern, "[^|]+") do
+		if string.sub(p, 1, 1) == "!" then
+			if string.find(name, string.sub(p, 2), 1, true) then
+				return false
+			end
+		else
+			any = true
+			if string.find(name, p, 1, true) then
+				hit = true
+			end
+		end
+	end
+	return hit or not any
+end
+MeshLayers.allowed = allowed
+MeshLayers.labDelay = labDelay
+MeshLayers.timeScale = timeScale
+
 function MeshLayers.play(layer, parent, origin)
+	if not allowed(layer) then
+		return
+	end
 	checkAttributes(layer)
 	local function run()
 		if not layer.Parent then
@@ -263,7 +304,7 @@ function MeshLayers.play(layer, parent, origin)
 			-- one copy at t = 0 and every 1/rate inside the window (6/s for 0.45 s = 3 copies, not 2)
 			local n = math.max(1, math.ceil(rate * window - 1e-6))
 			for i = 0, n - 1 do
-				task.delay(i / rate, function()
+				labDelay(i / rate, function()
 					if layer.Parent then
 						spawnOne(layer, parent, origin)
 					end
@@ -275,7 +316,7 @@ function MeshLayers.play(layer, parent, origin)
 	end
 	local delay = attr(layer, "EmitDelay", 0)
 	if delay > 0 then
-		task.delay(delay, run)
+		labDelay(delay, run)
 	else
 		run()
 	end

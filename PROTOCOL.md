@@ -60,10 +60,14 @@ In the same ledger, write the design before any code:
 3. **Revisions after user feedback** (the user has seen it in Studio): self-audit of the changed layers against
    corrections.md and the sections that govern them; no independent audit unless the user asks.
 
-4. **Screenshot check (when Studio is reachable):** build it, playtest, and capture the effect at its peak beats
-   from the player's camera. For each capture ask: does one layer cover most of the effect, or hide the layers
-   meant to read (the cut, the flash, the character)? If yes, find it (measure size x life x copies alive, or fire
-   layer groups alone) and fix it before reporting. "Looks energetic" is not a check.
+4. **Motion check with VFXLab (when Studio is reachable; `tools/vfxlab/README.md`):**
+   - `lab.py lint <Templates>` before the first run; fix every WARN or say why it stays.
+   - `lab.py record` from the `behind` camera (the player's view), then READ `sheet.png` frame by frame, not one
+     still: does any moment hide the cut, the flash or the character? Does anything pop in or out?
+   - `lab.py groups` with one group per beat (charge / main / impact): any group marked DOMINATES is fixed or
+     justified before reporting.
+   - When a study effect is the reference: `record --study` it and `compare` against the build.
+   "Looks energetic" is not a check; a sheet you did not read is not a check.
 
 ## Time budget
 A new hero ability: about 20 minutes to a script the user can run. A revision: about 10. If you are past that,
