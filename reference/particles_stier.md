@@ -222,3 +222,13 @@ EmitDelay; decals are HDR 39.2 (44) and 10.0 (8).
     swaps it for a 9-emitter ground kick; HIT3 drops it and tilts the whole package 42° (uppercut line); HIT4 is
     HIT1 scaled x1.159 in size and speed with the same timing and brightness.
 11. **Placement**: every layer is laid out around one strike centre ~3.3 studs in front of the root (feet at y -2.5).
+
+## 13. Lessons caught with VFXLab recordings (Ink Brawler, 2026-11-12; builder's own review, not yet user-graded)
+- M1 flash silhouettes are sparks: 5-7 studs. At 10-14 studs, seen from the behind camera at 16 studs, they covered
+  37 % of the view; at ~6 studs the combo peaks at 15 % and the swing arcs carry each hit.
+- A decal drawn on both faces of a 60-stud lens mesh washes the whole floor; a bright white PointLight does the same
+  on a light floor. Both read as "the screen went pale" for 0.4 s in a frame sheet.
+- A long brush stroke from a beam needs: a beam texture used black (an ink plume on Color black reads as ink, on
+  white as a white ribbon), soft ends in the transparency sequence (0 -> 1 over the first and last ~6 %), and an
+  S-curve (endpoints turned so CurveSize bows the stroke).
+- A dash seen from behind is edge-on: judge dashes from the side camera.
