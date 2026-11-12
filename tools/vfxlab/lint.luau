@@ -10,6 +10,7 @@ for part in string.gmatch("__PATH__", "[^%.]+") do
 end
 
 local FILL = __FILL__ -- texture id -> mean alpha of the image (catalog/texture_fill.tsv)
+local USED = __USED__ -- texture id -> median peak size the games use it at (catalog/textures.tsv size_peak_med)
 local function texId(t)
 	return tonumber(string.match(tostring(t), "(%d%d%d%d%d+)"))
 end
@@ -75,6 +76,11 @@ for _, d in ipairs(root:GetDescendants()) do
 			add("WARN", d, string.format("stream: Rate %g for %.2fs (study: bursts, or 0.3-0.5 s strobe windows)", d.Rate, d.Enabled and math.huge or window))
 		end
 		-- coverage: big + opaque + long
+		-- stretch: a texture scaled far past the size the games use it at reads blurry and cheap (Ink Brawler review)
+		local used = USED[texId(d.Texture)]
+		if used and used > 0 and peak > used * 2 and peak > 3 then
+			add("WARN", d, string.format("texture stretched: peak %.1f studs vs %.1f where the games use it (x%.1f): only soft or clean shapes survive this, justify it", peak, used, peak / used))
+		end
 		-- coverage weighted by how much of the texture is actually filled (a 20-stud thin ring covers little);
 		-- calibrated on the study: fill > 0.3 flags 0.4 % of the 967 S-tier emitters
 		local fill = FILL[texId(d.Texture)]

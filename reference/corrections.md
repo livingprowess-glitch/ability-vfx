@@ -70,3 +70,30 @@ Format: date, ability, what the user said, the cause, the rule from now on.
   as in the study kit. (Seen in the same review shot: the charge glow still alive at 0.85 s also washes the first
   slashes; flagged to the user.)
 - **Rules from now on:** PROTOCOL hard bans "coverage" and "recipe out of context", and the Phase 5 screenshot check.
+
+## 2026-11-12 · Ink Brawler (first build of original particle design) · user review
+User: M1 "cone mesh looks backwards", "the splatter in front looks very tacky", "the splatter on the ground isn't
+levelled and floats"; Dash "feels entirely naked", "the kick-off crown goes unseen", "hoops too thin", "repetitive",
+"splatter would fit 2020-2024 Roblox, not the pinnacle of modern VFX"; Seal Slam "tacky, lacking", "smoke out of
+place", "a rotating slice stretched beyond its means", "the seal doesn't fit", "air splatter loose and naked";
+Final Stroke "the stroke is one of the more innovative pieces", "shards subpar", "the rotated impact mesh doesn't
+fit", "the slash ring stretched beyond its intended use".
+- **Causes (measured against catalog/textures.tsv size_peak_med, the size each texture is used at in the games):**
+  1. Textures stretched 2-5x past their proven size: ink ring 86412025622401 used at ~17 studs, built at 30 and 44;
+     splatter sheet 107890696006145 used at ~2, built at 4-7; paint drops 14198059051 used at ~2, built at 9-11;
+     smoke puff 132035136984347 used at ~3.2, built at 7. Stretched texels read as blurry, cheap, "tacky".
+  2. A dated motif chosen as a main element: decal-style splatter. Nothing in the A+/S study set uses splatter as a
+     lead layer; modern ink reads come from brush crescents, ink slits, hollow black rings and black meshes.
+  3. Orientation never checked from the side (the dome pair), and ground marks placed at a fixed offset instead of
+     raycast to the floor (floating ink).
+  4. Too few mesh layers on the hero moves (Seal Slam lost its only big mesh to a coverage fix; Dash had a crown and
+     a thin hoop), so particles carried them alone ("naked"); style elements (grey lit smoke, a seal) that do not
+     belong to the ink palette.
+  5. Kick-off placed where the camera never sees it: a world-anchored crown behind a character moving 80 studs/s.
+  6. A rotated needle mesh at the stroke's impact added without a reason the shape needs.
+- **Rules from now on:** detailed or ragged textures (splatter, smoke puffs, inked rings) stay near their catalog
+  `size_peak_med`; the study stretches ~10 % of its layers past 2x, but only soft or clean-edged shapes (glows,
+  plain rings) survive it, so the lint warns at 2x and the builder must justify each one;
+  no splatter sheets as a main element; check every mesh's facing in a side-camera recording; raycast every
+  ground layer; hero moves keep their mesh count (SKILL rule 2) even after a coverage fix (replace, don't remove);
+  every layer must belong to the palette and the motif; kick-offs go where the camera is when they fire.

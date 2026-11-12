@@ -381,7 +381,16 @@ def lint(lab, path):
     fill = {r["id"]: float(r["mean_alpha"]) for r in csv.DictReader(
         open(os.path.join(SKILL, "catalog", "texture_fill.tsv")), delimiter="	")}
     table = "{" + ",".join(f"[{k}]={v:.3f}" for k, v in fill.items()) + "}"
-    code = open(os.path.join(HERE, "lint.luau"), encoding="utf-8").read().replace("__PATH__", path).replace("__FILL__", table)
+    used = {}
+    for r in csv.DictReader(open(os.path.join(SKILL, "catalog", "textures.tsv"), encoding="utf-8"), delimiter="	"):
+        try:
+            if int(r.get("uses") or 0) >= 3 and float(r.get("size_peak_med") or 0) > 0:
+                used[r["id"]] = float(r["size_peak_med"])
+        except ValueError:
+            pass
+    utable = "{" + ",".join(f"[{k}]={v:.2f}" for k, v in used.items()) + "}"
+    code = open(os.path.join(HERE, "lint.luau"), encoding="utf-8").read().replace("__PATH__", path).replace(
+        "__FILL__", table).replace("__USED__", utable)
     return lab.lua(code, "Edit")
 
 
