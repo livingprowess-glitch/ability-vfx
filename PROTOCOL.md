@@ -27,6 +27,25 @@ Create `_build/<ability>/ledger.md` in the working folder. In it:
 - A "conflicts" list: anywhere two sources disagree, and which one wins (corrections > mesh_first > breakdowns >
   other references > the measured game's statistics).
 
+## Phase 1b: Fork a base, do not assemble (added 2026-11-12, the user's "build off references better")
+The failure this fixes: layers picked one at a time from notes and rules are each fine and never tuned together, so
+the result reads as a stack of parts, safe but generic. Every build, including one-offs and "independent" designs:
+1. **Pick ONE base reference per beat** (charge / main / impact / travel) from `catalog/style_refs.tsv`, by role
+   first, then look. Record it: `lab.py record ref__X --study <path> --camera side,30` (references are restored into
+   any place with `tools/vfxlab/restore.py`) and READ its `keyframes.png`. Write the base per beat in the ledger.
+2. **Fork the whole base**, every layer at its authored values (particles via the study generator, mesh layers
+   as their full recipe stack), then change it only through **whole-set transforms**: one scale factor k, one time
+   factor, one hue shift. These keep the tuning between layers intact.
+3. **Fork map** in the ledger, one row per layer: `base layer -> kept | changed (what, why) | removed (why)`, and
+   `FOREIGN` for a layer not from the base. At most 2 FOREIGN layers per beat, each with a reason and its own
+   source. More than that is assembling again: pick a closer base instead.
+4. **Context before numbers** (the Hakai orb was a 13-stud charge-up orb reused as a thrown ball): k comes from the
+   role target, not from the base. `catalog/style_targets.tsv` gives the measured size of every reference per
+   role; when the base's role differs from the beat's role, scale to the role's median and say so.
+5. **Textures**: a texture you add or swap must be used by the study games within 0.5-2x of your size, or pass
+   `lab.py audition ID --size S` (read the sheet, then `lab.py verdict ID S ok|bad "why"`). `lint` warns on
+   unseen sizes and BLOCKs a texture auditioned bad at that size.
+
 ## Phase 2: Design with citations
 In the same ledger, write the design before any code:
 - Beat sheet with times.
@@ -69,6 +88,15 @@ In the same ledger, write the design before any code:
    - When a study effect is the reference: `record --study` it and `compare` against the build.
    "Looks energetic" is not a check; a sheet you did not read is not a check.
 
+5. **Match gate (mandatory before the user sees it):** record each beat from the same camera as its base and run
+   `lab.py match BUILD ref__BASE --window a,b --ref-window c,d [--role R]`. It checks size (vs the base, or the role
+   target), duration, bright / dark / blown shares, saturation, flicker dropouts and coverage. Then READ its
+   `side_by_side.png` (large crops, base left, build right) tile by tile and write one line per tile on what differs.
+   - Every FAIL is fixed, or reported to the user word for word with the reason it stays.
+   - `measure` prints `render_fps`; below 40 the clip is unreliable: re-record before judging anything.
+   - Size is judged in studs and character heights (`size_chars_*`), never from how big it looks in a sheet.
+   - Show the user the match table with the report.
+
 ## Time budget
 A new hero ability: about 20 minutes to a script the user can run. A revision: about 10. If you are past that,
 stop polishing and hand over what you have with the open items listed. The user's review in Studio is worth more
@@ -79,6 +107,10 @@ Tell the user: which references and recipes the effect is built from, every INVE
 could not meet, what you could not verify (e.g. not run in Studio), and the ledger path.
 
 ## Hard bans
+- **Assembling instead of forking**: a beat with no base reference in the ledger, or more than 2 FOREIGN layers.
+- **Reporting without a match**: showing the user a build whose `lab.py match` was not run, or hiding a FAIL.
+- **Recipe numbers out of context**: using a reference's authored size for a different role without checking the
+  role target (Hakai orb, 2026-11-12).
 - Describing the skill in general terms ("the skill says meshes should be translucent") without the file and
   section. If you cannot cite it, you have not read it.
 - Using a number from memory of an earlier build in this session instead of from the source.

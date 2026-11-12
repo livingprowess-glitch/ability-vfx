@@ -11,6 +11,15 @@
         -> one recording per group (isolated), coverage of each over time, dominance report (who buries whom)
   lab.py compare NAME_A NAME_B                         side-by-side sheet aligned on the fire marker + coverage overlay
   lab.py lint ReplicatedStorage.BarrageVFX.Templates   rule lint of templates (see lint.luau)
+  lab.py measure NAME [--window 0,1.3]                 numbers from a recording: size in studs/characters, bright/dark/
+                                                       blown shares, saturation, flicker dropouts; keyframes.png (large)
+  lab.py match BUILD BASE [--window a,b] [--ref-window c,d] [--role charge]
+                                                       hold a build to its base reference: PASS/FAIL per check +
+                                                       side_by_side.png (large key frames)
+  lab.py profile [--only kit_slash,claw_jab]           record + measure catalog/style_refs.tsv -> style_targets.tsv
+  lab.py audition ID[,ID] --size 6 [--like Path.To.Emitter] [--color #hex --le 0 --brightness 5 --layout Grid4]
+                                                       a texture moving at 0.5x/1x/2x the size it will be used at
+  lab.py verdict ID SIZE ok|bad "why"                  log the audition result (catalog/auditions.tsv, read by lint)
 
 Recording: ffmpeg gdigrab of the Roblox Studio window at 60 fps. The window is restored and brought to the front for
 the duration of the clip. The harness flashes a magenta square in the viewport's top-right corner on every fire; t=0
@@ -130,30 +139,46 @@ def bring_front(h):
 
 
 def record(lab, name, fire=None, study=None, camera="behind,18", slowmo=1.0, isolate=None, seconds=3.0,
-           every=2, face=None):
+           every=2, face=None, audition=None):
     out = os.path.join(OUT, name)
     os.makedirs(out, exist_ok=True)
     for f in glob.glob(os.path.join(out, "frames", "*.png")):
         os.remove(f)
     if face is not None:
         lab.cmd("face", float(face))
+    # references are framed around the effect itself, builds around the character: the same preset either way
+    lab.cmd("anchor", study or "")
     cam = camera.split(",")
     print(lab.cmd("camera", cam[0], *(float(v) for v in cam[1:])))
+    time.sleep(0.4)  # the scripted camera is applied on the next render step
+    try:
+        caminfo = json.loads(lab.cmd("info").strip().splitlines()[-1])
+    except Exception:
+        caminfo = None
     lab.cmd("slowmo", float(slowmo))
     lab.cmd("isolate", isolate or "")
     lab.cmd("clear")
     x, y, w, h = bring_front(studio_window())
     clip = os.path.join(out, "clip.mp4")
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "gdigrab", "-framerate", "60",
-                           "-offset_x", str(x), "-offset_y", str(y), "-video_size", f"{w}x{h}", "-draw_mouse", "0",
-                           "-i", "desktop", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "16", "-pix_fmt",
-                           "yuv420p", clip], stdin=subprocess.PIPE)
+    # Desktop Duplication (ddagrab) captures every rendered frame; gdigrab managed ~12 unique fps on a maximized
+    # Studio window (measured 2026-11-12), which hid flicker and made timings coarse. gdigrab stays as a fallback.
+    if os.environ.get("VFXLAB_GDI"):
+        src = ["-f", "gdigrab", "-framerate", "60", "-offset_x", str(x), "-offset_y", str(y), "-video_size",
+               f"{w}x{h}", "-draw_mouse", "0", "-i", "desktop"]
+    else:
+        src = ["-f", "lavfi", "-i", f"ddagrab=output_idx=0:framerate=60:draw_mouse=0:offset_x={x}:offset_y={y}:"
+                                    f"video_size={w}x{h},hwdownload,format=bgra"]
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", *src, "-fps_mode", "cfr", "-r", "60", "-c:v",
+                           "libx264", "-preset", "ultrafast", "-crf", "16", "-pix_fmt", "yuv420p", clip],
+                          stdin=subprocess.PIPE)
     # fire only once ffmpeg is really writing frames (a busy machine can take a few seconds to start it)
     t_start = time.time()
     while time.time() - t_start < 15 and (not os.path.exists(clip) or os.path.getsize(clip) < 2000):
         time.sleep(0.1)
     time.sleep(0.8)
-    if study:
+    if audition:
+        print(lab.cmd("audition", json.dumps(audition)))
+    elif study:
         print(lab.cmd("playStudy", study))
     else:
         mod, _, fn = fire.partition(":")
@@ -162,9 +187,11 @@ def record(lab, name, fire=None, study=None, camera="behind,18", slowmo=1.0, iso
     ff.communicate(b"q", timeout=30)
     lab.cmd("slowmo", 1.0)
     lab.cmd("isolate", "")
+    lab.cmd("anchor", "")
     frames(out)
     info = analyse(out, every=every, slowmo=float(slowmo))
-    info.update({"fire": fire, "study": study, "camera": camera, "slowmo": slowmo, "isolate": isolate})
+    info.update({"fire": fire, "study": study, "camera": camera, "slowmo": slowmo, "isolate": isolate,
+                 "caminfo": caminfo, "audition": audition})
     json.dump(info, open(os.path.join(out, "info.json"), "w"), indent=1)
     return info
 
@@ -389,14 +416,93 @@ def lint(lab, path):
         except ValueError:
             pass
     utable = "{" + ",".join(f"[{k}]={v:.2f}" for k, v in used.items()) + "}"
+    aud = {}
+    if os.path.exists(AUD):
+        for r in csv.DictReader(open(AUD, encoding="utf-8"), delimiter="	"):
+            try:
+                aud.setdefault(int(r["id"]), []).append((float(r["size"]), r["verdict"].strip().lower()))
+            except ValueError:
+                pass
+    atable = "{" + ",".join(f"[{k}]={{" + ",".join(f'{{{s:g},"{v}"}}' for s, v in rows) + "}" for k, rows in aud.items()) + "}"
     code = open(os.path.join(HERE, "lint.luau"), encoding="utf-8").read().replace("__PATH__", path).replace(
-        "__FILL__", table).replace("__USED__", utable)
+        "__FILL__", table).replace("__USED__", utable).replace("__AUD__", atable)
     return lab.lua(code, "Edit")
+
+
+# ---------------------------------------------------------------- style targets, auditions
+def profile(lab, only=None, camera="side,40", seconds=3.0):
+    """record + measure every reference in catalog/style_refs.tsv -> catalog/style_targets.tsv (per-role targets)"""
+    import csv
+    import measure as M
+    refs = list(csv.DictReader(open(os.path.join(SKILL, "catalog", "style_refs.tsv"), encoding="utf-8"),
+                               delimiter="	"))
+    if only:
+        refs = [r for r in refs if r["name"] in only.split(",")]
+    path = os.path.join(SKILL, "catalog", "style_targets.tsv")
+    have = {}
+    if os.path.exists(path):
+        have = {r["name"]: r for r in csv.DictReader(open(path, encoding="utf-8"), delimiter="	")}
+    cols = ["name", "role", "path", "duration", "size_studs_max", "size_studs_med", "peak_cov", "bright", "dark",
+            "blown", "sat", "hue", "flicker_events"]
+    def save():
+        with open(path, "w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, cols, delimiter="	")
+            w.writeheader()
+            for v in have.values():
+                w.writerow({k: v.get(k, "") for k in cols})
+    for r in refs:
+        rec = "ref__" + r["name"]
+        try:
+            record(lab, rec, study=r["path"], camera=camera, seconds=seconds)
+            m = M.measure(rec)
+        except (Exception, SystemExit) as e:  # one bad reference must not lose the others
+            print(r["name"], "FAILED:", e)
+            continue
+        if not m.get("active"):
+            print(r["name"], "nothing measurable (check the path / anchor):", rec)
+            continue
+        have[r["name"]] = {"name": r["name"], "role": r["role"], "path": r["path"],
+                           **{k: m.get(k, "") for k in cols[3:]}}
+        save()
+        print(r["name"], r["role"], {k: m.get(k) for k in ("duration", "size_studs_max", "bright", "dark", "blown",
+                                                          "flicker_events", "render_fps")})
+        time.sleep(0.5)
+    return path
+
+
+AUD = os.path.join(SKILL, "catalog", "auditions.tsv")
+
+
+def audition(lab, ids, size, sizes=None, life=0.6, color=None, le=0, brightness=1, layout="None", like=None,
+             count=2):
+    sizes = sizes or [round(size * 0.5, 2), size, round(size * 2, 2)]
+    spec = {"ids": [int(i) for i in ids], "sizes": sizes, "life": life, "count": count, "le": le,
+            "brightness": brightness, "layout": layout}
+    if color:
+        spec["color"] = color
+    if like:
+        spec["like"] = like
+    name = "aud__" + "_".join(str(i) for i in ids)[:60] + f"__{size:g}"
+    dist = max(14.0, max(sizes) * 3.2)
+    info = record(lab, name, camera=f"behind,{dist}", seconds=max(1.5, life + 0.8), every=2, audition=spec)
+    return name, info
+
+
+def verdict(tex, size, ok, note=""):
+    """after READING an audition sheet: record whether this texture holds up at this size"""
+    import datetime
+    new = not os.path.exists(AUD)
+    with open(AUD, "a", encoding="utf-8") as fh:
+        if new:
+            fh.write("id\tsize\tverdict\tdate\tnote\n")
+        fh.write(f"{tex}\t{size}\t{ok}\t{datetime.date.today()}\t{note}\n")
+    return f"{tex} @ {size} studs: {ok}"
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("op", choices=["install", "play", "stop", "cmd", "record", "groups", "compare", "lint", "analyse"])
+    ap.add_argument("op", choices=["install", "play", "stop", "cmd", "record", "groups", "compare", "lint", "analyse",
+                                   "measure", "match", "profile", "audition", "verdict"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--studio")
     ap.add_argument("--fire")
@@ -408,7 +514,31 @@ def main():
     ap.add_argument("--every", type=int, default=2)
     ap.add_argument("--face", type=float)
     ap.add_argument("--group", action="append", default=[])
+    ap.add_argument("--window", help="measure/match: t0,t1 seconds of the build (or the recording)")
+    ap.add_argument("--ref-window", help="match: t0,t1 seconds of the base reference")
+    ap.add_argument("--role", help="match: size target from catalog/style_targets.tsv for this role")
+    ap.add_argument("--only", help="profile: comma list of style_refs names")
+    ap.add_argument("--size", type=float, help="audition: the size (studs) the texture will be used at")
+    ap.add_argument("--sizes", help="audition: explicit comma list of sizes")
+    ap.add_argument("--life", type=float, default=0.6)
+    ap.add_argument("--color")
+    ap.add_argument("--le", type=float, default=0)
+    ap.add_argument("--brightness", type=float, default=1)
+    ap.add_argument("--layout", default="None")
+    ap.add_argument("--like", help="audition: path of an emitter to copy (its curves), texture and size swapped")
     o = ap.parse_args()
+
+    def win(v):
+        return tuple(float(x) for x in v.split(",")) if v else None
+    if o.op in ("measure", "match", "verdict"):
+        import measure as M
+        if o.op == "measure":
+            print(json.dumps(M.measure(o.args[0], win(o.window)), indent=1))
+        elif o.op == "match":
+            print(M.match(o.args[0], o.args[1], win(o.window), win(o.ref_window), o.role))
+        else:
+            print(verdict(o.args[0], o.args[1], o.args[2], " ".join(o.args[3:])))
+        return
     if o.op == "compare":
         print(compare(o.args[0], o.args[1], o.every))
         return
@@ -426,6 +556,13 @@ def main():
         print(lab.cmd(*o.args))
     elif o.op == "lint":
         print(lint(lab, o.args[0]))
+    elif o.op == "profile":
+        print(profile(lab, o.only, o.camera if o.camera != "behind,18" else "side,40", o.seconds))
+    elif o.op == "audition":
+        sizes = [float(x) for x in o.sizes.split(",")] if o.sizes else None
+        name, info = audition(lab, o.args[0].split(","), o.size or 4.0, sizes, o.life, o.color, o.le, o.brightness,
+                              o.layout, o.like)
+        print(f"read out/{name}/sheet.png, then: lab.py verdict ID SIZE ok|bad \"why\"")
     else:
         kw = dict(fire=o.fire, study=o.study, camera=o.camera, slowmo=o.slowmo, seconds=o.seconds, every=o.every,
                   face=o.face)

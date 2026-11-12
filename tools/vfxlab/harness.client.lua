@@ -67,13 +67,61 @@ local function resolve(path)
 	return x
 end
 
--- camera presets around the character's CURRENT pose (frozen when set, so the shot does not drift)
-local function preset(name, dist, focus)
+-- the anchor: what camera presets frame and what `info` measures depth to. The character by default; a study
+-- effect (any instance path) for reference recordings, so references and builds are framed the same way.
+local anchorCF = nil
+local function centreOf(inst)
+	if inst:IsA("PVInstance") and not inst:IsA("Folder") then
+		local ok, p = pcall(function()
+			return inst:GetPivot()
+		end)
+		if ok then
+			-- a Part/Model pivot can sit far from the visible effect: prefer the centre of its parts and attachments
+			local sum, n = Vector3.zero, 0
+			for _, d in ipairs(inst:GetDescendants()) do
+				if d:IsA("BasePart") then
+					sum += d.Position
+					n += 1
+				elseif d:IsA("Attachment") then
+					sum += d.WorldPosition
+					n += 1
+				end
+			end
+			return n > 0 and CFrame.new(sum / n) * p.Rotation or p
+		end
+	end
+	local sum, n = Vector3.zero, 0
+	for _, d in ipairs(inst:GetDescendants()) do
+		if d:IsA("BasePart") then
+			sum += d.Position
+			n += 1
+		elseif d:IsA("Attachment") then
+			sum += d.WorldPosition
+			n += 1
+		end
+	end
+	return CFrame.new(n > 0 and sum / n or Vector3.zero)
+end
+local function anchor()
+	if anchorCF then
+		return anchorCF
+	end
 	local r = root()
-	if not r then
+	return r and r.CFrame
+end
+
+-- camera presets around the anchor's CURRENT pose (frozen when set, so the shot does not drift)
+local function preset(name, dist, focus)
+	local base = anchor()
+	if not base then
 		return "no character"
 	end
-	local base = r.CFrame
+	if math.abs(base.LookVector.Y) > 0.95 then
+		base = CFrame.new(base.Position)
+	end
+	if anchorCF then
+		focus = focus or 0 -- an effect anchor is the effect's centre already
+	end
 	local look = Vector3.new(base.LookVector.X, 0, base.LookVector.Z).Unit
 	local right = look:Cross(Vector3.yAxis)
 	local center = base.Position + look * (focus or 6) + Vector3.new(0, 1.5, 0)
@@ -104,6 +152,114 @@ function handlers.camera(name, dist, focus)
 		return "camera off"
 	end
 	return preset(name, dist, focus)
+end
+function handlers.anchor(path)
+	if path == nil or path == "" then
+		anchorCF = nil
+		return "anchor character"
+	end
+	anchorCF = centreOf(resolve(path))
+	return "anchor " .. path
+end
+-- what the recorder needs to turn pixels into studs: field of view, viewport size, camera and anchor positions
+function handlers.info()
+	local cam = workspace.CurrentCamera
+	local a = anchor()
+	local r = root()
+	local function v(x)
+		return x and { x.X, x.Y, x.Z } or nil
+	end
+	return game:GetService("HttpService"):JSONEncode({
+		fov = cam.FieldOfView,
+		vw = cam.ViewportSize.X,
+		vh = cam.ViewportSize.Y,
+		cam = v(cam.CFrame.Position),
+		anchor = v(a and a.Position),
+		character = v(r and r.Position),
+		characterHeight = (player.Character and player.Character:GetExtentsSize().Y) or 5,
+	})
+end
+-- texture audition: one emitter per (texture, size) in a row in front of the character, each emitting a few
+-- particles with the given look, so a texture is seen moving at the size it will be used before it is chosen.
+-- spec = JSON { ids = {..}, sizes = {..}, life = s, count = n, color = "#hex", le = 0, brightness = 1,
+--               layout = "None"|"Grid4"|"Grid8", fps = n, like = "path to an emitter to copy" }
+function handlers.audition(json)
+	local spec = game:GetService("HttpService"):JSONDecode(json)
+	local r = root()
+	if not r then
+		return "no character"
+	end
+	local debris = workspace:FindFirstChild("VFXDebris") or Instance.new("Folder")
+	debris.Name = "VFXDebris"
+	debris.Parent = workspace
+	local look = Vector3.new(r.CFrame.LookVector.X, 0, r.CFrame.LookVector.Z).Unit
+	local right = look:Cross(Vector3.yAxis)
+	local like = spec.like and spec.like ~= "" and resolve(spec.like) or nil
+	local nIds, nSizes = #spec.ids, #spec.sizes
+	local maxSize = 0
+	for _, s in ipairs(spec.sizes) do
+		maxSize = math.max(maxSize, s)
+	end
+	local gap = maxSize * 1.3
+	local holder = Instance.new("Folder")
+	holder.Name = "Audition"
+	holder.Parent = debris
+	flash()
+	for i, id in ipairs(spec.ids) do
+		for j, size in ipairs(spec.sizes) do
+			local p = Instance.new("Part")
+			p.Anchored, p.CanCollide, p.CanQuery, p.CanTouch = true, false, false, false
+			p.Transparency, p.Size = 1, Vector3.one * 0.2
+			local x = (j - (nSizes + 1) / 2) * gap
+			local y = (i - (nIds + 1) / 2) * -gap
+			p.CFrame = CFrame.new(r.Position + look * (maxSize * 2) + right * x + Vector3.new(0, maxSize * 0.8 + y, 0))
+			p.Parent = holder
+			local e
+			if like then
+				e = like:Clone()
+				local ks = {}
+				local peak = 0
+				for _, k in ipairs(e.Size.Keypoints) do
+					peak = math.max(peak, k.Value)
+				end
+				for _, k in ipairs(e.Size.Keypoints) do
+					table.insert(ks, NumberSequenceKeypoint.new(k.Time, peak > 0 and k.Value / peak * size or size, k.Envelope))
+				end
+				e.Size = NumberSequence.new(ks)
+			else
+				e = Instance.new("ParticleEmitter")
+				e.Size = NumberSequence.new({ NumberSequenceKeypoint.new(0, size * 0.6), NumberSequenceKeypoint.new(1, size) })
+				e.Transparency = NumberSequence.new({ NumberSequenceKeypoint.new(0, 0), NumberSequenceKeypoint.new(0.6, 0.2),
+					NumberSequenceKeypoint.new(1, 1) })
+				e.Lifetime = NumberRange.new(spec.life or 0.6)
+				e.Speed = NumberRange.new(0)
+				e.Rotation = NumberRange.new(0, 360)
+				e.RotSpeed = NumberRange.new(-60, 60)
+				e.LightEmission = spec.le or 0
+				e.LightInfluence = 0
+				e.Brightness = spec.brightness or 1
+				if spec.color then
+					local h = spec.color
+					e.Color = ColorSequence.new(Color3.fromRGB(tonumber(h:sub(2, 3), 16), tonumber(h:sub(4, 5), 16),
+						tonumber(h:sub(6, 7), 16)))
+				end
+				if spec.layout and spec.layout ~= "None" then
+					e.FlipbookLayout = Enum.ParticleFlipbookLayout[spec.layout]
+					e.FlipbookMode = Enum.ParticleFlipbookMode.OneShot
+				end
+			end
+			e.Texture = "rbxassetid://" .. tostring(id)
+			e.Enabled = false
+			e.Parent = p
+			task.delay((j - 1) * 0.02, function()
+				e:Emit(spec.count or 2)
+			end)
+		end
+	end
+	task.delay(6, function()
+		holder:Destroy()
+	end)
+	return "auditioning " .. nIds .. " textures x " .. nSizes .. " sizes"
 end
 function handlers.lookat(eye, target) -- explicit camera: two Vector3s
 	camCF = CFrame.lookAt(eye, target)
@@ -162,8 +318,17 @@ function handlers.playStudy(path, runtimePath)
 			local t1 = d:GetAttribute("Part_Transparency_End") or d:GetAttribute("Decal_Transparency_End") or 1
 			d:SetAttribute("TransparencyKeys", string.format("0:%g,1:%g", t0, t1))
 			if d:GetAttribute("Part_RotSpeed_Start") then
-				d:SetAttribute("RotSpeedStart", d:GetAttribute("Part_RotSpeed_Start"))
-				d:SetAttribute("RotSpeedEnd", d:GetAttribute("Part_RotSpeed_End") or d:GetAttribute("Part_RotSpeed_Start"))
+				local function num(v)
+					if typeof(v) == "NumberRange" then
+						return v.Min + math.random() * (v.Max - v.Min)
+					end
+					return v
+				end
+				-- Forge spins in degrees per second, MeshLayers in radians per second
+				local r0 = num(d:GetAttribute("Part_RotSpeed_Start"))
+				local r1 = num(d:GetAttribute("Part_RotSpeed_End")) or r0
+				d:SetAttribute("RotSpeedStart", math.rad(r0))
+				d:SetAttribute("RotSpeedEnd", math.rad(r1))
 			end
 			d:SetAttribute("VFXLabQuiet", true)
 			MeshLayers.play(d, debris, d:GetPivot())

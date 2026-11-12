@@ -11,6 +11,7 @@ end
 
 local FILL = __FILL__ -- texture id -> mean alpha of the image (catalog/texture_fill.tsv)
 local USED = __USED__ -- texture id -> median peak size the games use it at (catalog/textures.tsv size_peak_med)
+local AUD = __AUD__ -- texture id -> { {size, ok}, ... } from catalog/auditions.tsv (lab.py audition + verdict)
 local function texId(t)
 	return tonumber(string.match(tostring(t), "(%d%d%d%d%d+)"))
 end
@@ -80,6 +81,23 @@ for _, d in ipairs(root:GetDescendants()) do
 		local used = USED[texId(d.Texture)]
 		if used and used > 0 and peak > used * 2 and peak > 3 then
 			add("WARN", d, string.format("texture stretched: peak %.1f studs vs %.1f where the games use it (x%.1f): only soft or clean shapes survive this, justify it", peak, used, peak / used))
+		end
+		-- seen moving at this size? Either the study games use it within 0.5-2x of this size, or an audition at a
+		-- size within 0.5-2x said ok. A "bad" audition near this size blocks it.
+		local id = texId(d.Texture)
+		if id and peak > 1 then
+			local seen = used and used > 0 and peak >= used * 0.5 and peak <= used * 2
+			local verdictNear = nil
+			for _, a in ipairs(AUD[id] or {}) do
+				if peak >= a[1] * 0.5 and peak <= a[1] * 2 then
+					verdictNear = verdictNear == "bad" and "bad" or a[2]
+				end
+			end
+			if verdictNear == "bad" then
+				add("BLOCK", d, string.format("texture %d auditioned BAD near %.1f studs: replace it", id, peak))
+			elseif not seen and verdictNear ~= "ok" then
+				add("WARN", d, string.format("texture %d never seen moving at %.1f studs (study use %s): lab.py audition %d --size %.1f", id, peak, used and string.format("%.1f", used) or "none", id, peak))
+			end
 		end
 		-- coverage weighted by how much of the texture is actually filled (a 20-stud thin ring covers little);
 		-- calibrated on the study: fill > 0.3 flags 0.4 % of the 967 S-tier emitters

@@ -97,3 +97,24 @@ fit", "the slash ring stretched beyond its intended use".
   no splatter sheets as a main element; check every mesh's facing in a side-camera recording; raycast every
   ground layer; hero moves keep their mesh count (SKILL rule 2) even after a coverage fix (replace, don't remove);
   every layer must belong to the palette and the motif; kick-offs go where the camera is when they fire.
+
+## Hakai Ball one-off + "why can't you replicate the reference style on your own work" (2026-11-12)
+- **User:** "use less of your own particle work and build off references better"; then "the black is wayy too
+  thick"; "should be alot smaller, the purple is taking up too much space"; and asked why independent work misses
+  the reference style.
+- **Causes (the builder's own diagnosis, accepted by the user as the list to fix):**
+  1. Values copied without the decisions behind them: layers picked one at a time from notes and rules, never tuned
+     together, so the result reads as a stack of parts.
+  2. Feedback slow and coarse: small frame sheets after the fact. Measured on 2026-11-12: the gdigrab recorder
+     captured only ~11-14 unique frames per second, so the "60 fps" sheets were mostly repeats.
+  3. Rules stop mistakes but do not define a good result: safe, generic output.
+  4. A reference's numbers used outside its context: the [MF] charge orb at its authored ~13 studs (a charge-up
+     that fires a sky beam) reused as a thrown ball; opaque flipbook frames over a black shell flipped the whole
+     ball between pink and black; the authored HDR colour and 5000-brightness light blew it out white.
+  5. Textures chosen by id and thumbnail, never seen moving at the size used.
+- **Fixes (tools + PROTOCOL Phase 1b and the match gate):** fork one base reference per beat and change it only by
+  whole-set transforms with a fork map (max 2 FOREIGN layers); `restore.py` brings the study into any place;
+  `lab.py measure` (studs, character heights, bright/dark/blown shares, flicker dropouts, render fps, large key
+  frames); `lab.py match` against the base (PASS/FAIL, mandatory before showing the user); `lab.py profile` ->
+  `catalog/style_targets.tsv` role size targets; `lab.py audition` + `verdict` for textures, enforced by lint;
+  recorder switched to Desktop Duplication (ddagrab).

@@ -1,0 +1,23 @@
+name	path	role	note
+kit_start	Workspace.study_ref.VFX.Start	charge	VFX kit start-up
+kit_slash	Workspace.study_ref.VFX.Slash	slash	VFX kit slash
+kit_projectile	Workspace.study_ref.VFX.Projectile	projectile	VFX kit projectile body
+kit_explosion	Workspace.study_ref.VFX.Explosion	heavy_impact	VFX kit explosion
+kit_dash	Workspace.study_ref.VFX.Dash	dash	VFX kit dash
+imp_charge	Workspace.study_ref.vfx.charge	charge	vfx_impact charge
+imp_impact	Workspace.study_ref.vfx.impact	heavy_impact	vfx_impact impact
+imp_floor	Workspace.study_ref.vfx.floor	ground	vfx_impact floor
+imp_kill	Workspace.study_ref.vfx.KILL	finisher	vfx_impact KILL
+claw_jab	Workspace.study_ref.claw_ability.Jab	light_hit	claw jab
+claw_slash1	Workspace.study_ref.claw_ability.Slash1	slash	claw slash 1
+claw_slash2	Workspace.study_ref.claw_ability.Slash2	slash	claw slash 2
+fire_charge	Workspace.study_ref.fire_slash.VFX charge	charge	fire_slash charge
+fire_vfx	Workspace.study_ref.fire_slash.VFX	heavy_impact	fire_slash VFX
+fire_slash	Workspace.study_ref.fire_slash.slash	slash	fire_slash slash
+idfk_jump	Workspace.study_ref.idfk.Jump	ground	idfk jump
+idfk_slam	Workspace.study_ref.idfk.Slam	heavy_impact	idfk slam
+idfk_slash	Workspace.study_ref.idfk.Slash	slash	idfk slash
+mha_hit1	Workspace.study_ref.M1s.HIT1	light_hit	MHA M1 hit 1
+mha_hit2	Workspace.study_ref.M1s.HIT2	light_hit	MHA M1 hit 2
+mha_hit3	Workspace.study_ref.M1s.HIT3	light_hit	MHA M1 hit 3
+mha_hit4	Workspace.study_ref.M1s.HIT4	light_hit	MHA M1 hit 4

@@ -26,6 +26,10 @@ local function attr(i, name, default)
 	if v == nil then
 		return default
 	end
+	-- a NumberRange where a number is expected (authored Forge ranges): one random value per spawn
+	if typeof(v) == "NumberRange" and type(default) == "number" then
+		return Random.new():NextNumber(v.Min, v.Max)
+	end
 	return v
 end
 

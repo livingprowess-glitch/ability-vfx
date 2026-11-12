@@ -22,6 +22,20 @@ isolation to reach their layers. Nothing changes for players: the switches are u
 | `record REF --study Workspace.study.vfx` | Plays an authored effect (a study effect) once in place, Forge attributes translated, for comparison. |
 | `compare REF BUILD` | Side-by-side frames aligned on the fire marker + both coverage curves. |
 | `cmd camera side 20` / `cmd face 90` / `cmd slowmo 0.5` / `cmd clear` | Single harness commands. Camera presets: behind (player view), side, front, top, wide. |
+| `measure NAME [--window a,b]` | Numbers from a recording: size in studs and character heights (from the camera's FOV and depth), bright / dark / blown shares of the effect's own pixels, saturation, hue, flicker dropouts, `render_fps` (below 40 the clip is unreliable), `timeline.png`, and `keyframes.png`: six large crops around the effect, not thumbnails. |
+| `match BUILD ref__BASE [--window a,b] [--ref-window c,d] [--role R]` | Holds a build to its base reference: PASS/FAIL on size (vs base, or the role target), duration, bright, dark, blown, saturation, flicker, coverage; `side_by_side.png` with large key frames. Mandatory before the user sees a build (PROTOCOL 5.5). |
+| `profile [--only a,b]` | Records and measures every reference in `catalog/style_refs.tsv` into `catalog/style_targets.tsv` (per-role size, duration, light targets). |
+| `audition ID[,ID] --size S [--like Path.Emitter]` then `verdict ID S ok\|bad "why"` | A texture moving at 0.5x / 1x / 2x the size it will be used at; the verdict goes to `catalog/auditions.tsv`, which lint reads (WARN unseen size, BLOCK a bad one). |
+
+## References in any place
+`python tools/vfxlab/restore.py <dump.json> ...` rebuilds study effects from their dumps (`tools/study/dump.luau`) into
+`Workspace.study_ref` of whatever place is open: every dumped property and attribute, emitters disabled. `record
+--study Workspace.study_ref.X.Y` frames the camera on the effect itself (the `anchor` harness command), so references
+and builds are framed and measured the same way.
+
+## Capture
+The recorder uses Desktop Duplication (`ddagrab`, ffmpeg 6.1+). gdigrab, the old capture, managed ~12 unique frames
+per second on a maximized Studio window: the old sheets were mostly repeated frames. Set `VFXLAB_GDI=1` to fall back.
 
 ## How it works
 - The harness owns the camera (scripted, re-applied every frame, so the MCP's camera reset cannot move it) and
