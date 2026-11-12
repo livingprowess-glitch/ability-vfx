@@ -118,3 +118,27 @@ fit", "the slash ring stretched beyond its intended use".
   frames); `lab.py match` against the base (PASS/FAIL, mandatory before showing the user); `lab.py profile` ->
   `catalog/style_targets.tsv` role size targets; `lab.py audition` + `verdict` for textures, enforced by lint;
   recorder switched to Desktop Duplication (ddagrab).
+
+## Dark Tornado (2026-11-12): built without reading the skill
+- **User:** "where has a charge ever been fucking black"; "random black square bullshit"; "in the earlier version
+  you make the mesh the entirety of the tornado"; "the mesh effects ... are supposed to supplement the particle
+  effects not be the entire effect and if the mesh is the forefront of the effect then it should be textured";
+  "you ask me to 'tell you what to change'".
+- **Causes:**
+  1. PROTOCOL Phase 0 skipped: SKILL.md, corrections.md, mesh_first.md, particles_stier.md were not read; the build
+     started from a grep for "tornado" and one breakdown table.
+  2. An invented recolour rule mapped every white/grey sprite to near-black ("dark body"). The references' white
+     charge and windup glows became black sprites showing their square texture backgrounds. No reference has a
+     black charge.
+  3. Untextured black Neon wrap meshes at 0.3 transparency were the whole tornado, against study_fire_slash rule 22
+     (meshes are faint outer silhouettes, 0.6-0.96 transparency, 1.5-3x the particles; particles carry the value)
+     and mesh_first (solid only a handful of frames; a hero mesh is textured: decal-on-mesh with HDR Color3, or
+     MeshPart TextureID).
+  4. The match gate was never run; the user was asked to review instead.
+- **Rules from now on:**
+  - Phase 0 is a hard gate: no build file is written before those four files are read in full in this session.
+  - "Dark" is never made by blackening a reference's glows. Dark = the reference's own dark layers (black rings,
+    dark partners behind the bright ones) kept or strengthened; glows stay glows, recoloured by hue only.
+  - A mesh that leads the effect is textured (decal + HDR or TextureID) and still sits behind particles that carry
+    the value; an untextured Neon mesh is only ever a faint silhouette or a <= 0.2 s hot layer.
+  - Never end a build by asking the user what to change: run `lab.py match`, fix the FAILs, report the table.

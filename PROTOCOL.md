@@ -119,6 +119,11 @@ Tell the user: which references and recipes the effect is built from, every INVE
 could not meet, what you could not verify (e.g. not run in Studio), and the ledger path.
 
 ## Hard bans
+- **Writing any build file before Phase 0 is done in this session** (SKILL.md, corrections.md, mesh_first.md,
+  particles_stier.md read in full). A grep is not a read. (Dark Tornado, 2026-11-12)
+- **Blackening a reference's glow sprites to make an effect "dark"**: recolour by hue only; darkness comes from the
+  references' own dark layers.
+- **Ending a build with "tell me what to change"**: the match gate and its fixes come first.
 - **Assembling instead of forking**: a beat with no base reference in the ledger, or more than 2 FOREIGN layers.
 - **Reporting without a match**: showing the user a build whose `lab.py match` was not run, or hiding a FAIL.
 - **Recipe numbers out of context**: using a reference's authored size for a different role without checking the
