@@ -9,6 +9,7 @@
 | claw_ability | claw jab + slashes (violet) | 5-silhouette 3-frame core flash at LE -5, single-particle stabs with -50 transparency, 3-flipbook slash, 3-job beams, dark partners everywhere (217 emitters) | `study_claw_ability.md` |
 | fire_slash | fire slash + charge | 100 one-shot flames from burst volumes along the arc, 8 crescent flipbooks and zero beams, black twins with LE darkness dial, strobe charge, ground erosion (311 emitters) | `study_fire_slash.md` |
 | idfk | jump / slash / slam (orange) | 3-frame implosion flash, rotating crescent flipbooks burning to black, dark sandwich clumps, smoke texture pack, inhale-gap-exhale meshes (70 emitters) | `study_idfk.md` |
+| MHA M1s | M1 / light-hit fist combo (4 hits) | One-moment packages (everything at t = 0, timing from lifetime tiers and TimeScale), white from HDR x39 decal meshes and grey/black particles, push/pull dome pairs, black twins with negative LE as ink, heavy-light-light-heavier combo (161 emitters, 48 mesh layers) | `study_mha_m1s.md` |
 
 Synthesis and rules: `reference/particles_stier.md`.
 

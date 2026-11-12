@@ -194,3 +194,31 @@ proven set first; every id there was used by an A+/S effect.
 - [ ] No streams: lines are single particles, burst volumes, beams, trails or rotating crescents.
 - [ ] Smoke/dust lit (LI 0.5-1), a texture pack at n 2, staggered lives, TimeScale/drag so it stops and lingers.
 - [ ] Particles sit at 0.55-0.8x the mesh rings, fire 0.1 s after the mesh beat, and a flash covers each mesh spawn.
+
+## 12. Light hits and M1 combos (Workspace.MHA.M1s, `breakdowns/study_mha_m1s.md`)
+A different budget from hero hits. Verified against the dump: 0 of 161 emitters and 0 of 48 mesh layers use
+EmitDelay; decals are HDR 39.2 (44) and 10.0 (8).
+1. **One package, one moment**: everything fires at t = 0; sequence comes from lifetime tiers (ink 0.05-0.23 s,
+   domes 0.2-0.4 s, swirl 0.9 s, faint air 1-3.8 s) and per-layer TimeScale 0.1-0.95. (The "body 0.1 s late" rule
+   in section 8 is a hero-hit pattern; light hits fire together.)
+2. **White comes from the meshes, value from the particles**: decal meshes at HDR x39 (x10 on the cone) carry the
+   bright; particles are grey or black, with only a few white sparks (Br 5) and one 0.157 s ring at Br 35. No hue.
+3. **Push/pull dome pairs**: a half-sphere decal mesh collapses to a line while moving 3.4-9.7 studs forward while
+   its partner grows from a line moving 2.1-5.9 back, both at once. Spiky-ring decal at 50 % with mostly empty
+   alpha, so even 16-stud domes cover nothing.
+4. **The core cools**: a ray-burst decal runs HDR 39 → x1 while fading over 0.53 s, random 360° roll per hit. Spin
+   comes from Start/End rotation deltas (90-178°), RotSpeed 0.
+5. **Black twins as ink**: 14 of 44 emitters per package are black or Brightness 0; negative LightEmission (-2 to -3)
+   is used on BLACK layers to make the ink darker (section 1 rule 3 covers hot colours; this is the other use).
+6. **Speed lines are single black shots that stop dead**: speed 27-343, Drag 100-401, 0.014-0.13 s real, squash
+   flipping -3 → +3; ink slits are a star sprite squashed to -8.
+7. **Rings and arcs are static sprites that spin (25-1342 °/s) and grow**; flipbooks (18 of 44) are kept for smoke,
+   dust and chips. Size curves median 11 keys, half size by t 0.1-0.2.
+8. **Air is big but faint**: ground ripple ≤ 12 %, smoke ≤ 14 %, echo ring ≤ 20 %, swirl meshes at 95 %
+   transparency; particle rings at 0.44-0.63x the outer swirl mesh.
+9. **Coverage**: combo cadence 0.778 s; nothing above ~20 % opacity outlives it; nothing over 6 studs stays more
+   than 50 % opaque after ~0.06 s; all opaque black is hollow (rings, lines, smears).
+10. **Combo escalation heavy → light → light → heavier**: HIT1 and HIT4 carry an 18-emitter impact package; HIT2
+    swaps it for a 9-emitter ground kick; HIT3 drops it and tilts the whole package 42° (uppercut line); HIT4 is
+    HIT1 scaled x1.159 in size and speed with the same timing and brightness.
+11. **Placement**: every layer is laid out around one strike centre ~3.3 studs in front of the root (feet at y -2.5).

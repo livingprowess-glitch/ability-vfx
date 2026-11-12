@@ -308,3 +308,46 @@ id	uses	effects	role_guess	classes	flipbook	LE_values	Br_median	life_median	size
 125314922601956	1	idfk	?	ParticleEmitterx1		0	50	0.4	4.781	Tewak		
 123537613064060	1	idfk	?	ParticleEmitterx1		0	1	0.2	7.5	Glass Shatter		
 112043969867945	1	idfk	ground	ParticleEmitterx1		-1	20	0.2	7.5	Ground18		
+16924719592	2	MHA_M1s	m1	ParticleEmitterx2	4x4/OneShot	0	1	1.08		ParticleEmitter		
+87128959035627	2	MHA_M1s	m1	ParticleEmitterx2	4x4/OneShot	1	2	0.995		Wind		
+100350775095893	2	MHA_M1s	m1	ParticleEmitterx2	4x4/OneShot	1	0.05	0.368		ParticleEmitter		
+128859179370323	2	MHA_M1s	m1	ParticleEmitterx2		1	1	0.282		ParticleEmitter		
+122122787872645	2	MHA_M1s	m1	ParticleEmitterx2	4x4/OneShot	1	0.1	0.535		ParticleEmitter		
+10529371971	10	MHA_M1s	m1	ParticleEmitterx2,Decalx8		1	35	0.055		Decal; Full Shockwave		
+117280660128652	2	MHA_M1s	m1	ParticleEmitterx2		0.5	0	0.082		Shockwave_13_centered		
+119754361449831	2	MHA_M1s	m1	ParticleEmitterx2		1	1	1.104		Wind (2)		
+82060642272888	2	MHA_M1s	m1	ParticleEmitterx2		1	0.2	1.932		Crescents		
+8512404223	2	MHA_M1s	m1	ParticleEmitterx2		1	1	0.251		2		
+74764595506045	6	MHA_M1s	m1	ParticleEmitterx6		0	1	0.163		BlackImpacto		
+134995055182525	2	MHA_M1s	m1	ParticleEmitterx2		1	0.2	3.764		Crescents		
+7216849703	4	MHA_M1s	m1	ParticleEmitterx4		0	0	0.125		Lines		
+5699911427	4	MHA_M1s	m1	ParticleEmitterx4		0	1	0.376		BlackLines		
+10213978205	8	MHA_M1s	m1	ParticleEmitterx8		0.8	5	0.94		Color		
+96805822157121	8	MHA_M1s	m1	ParticleEmitterx8		0.5	1	0.696		okamiswhitestuffwind		
+98810796648814	4	MHA_M1s	m1	ParticleEmitterx4		-2.5	0	0.168		ExtraSpinDetails		
+12738486019	4	MHA_M1s	m1	ParticleEmitterx4		0.75	5	1.968		1		
+138330501124805	4	MHA_M1s	m1	ParticleEmitterx4		0.5	1	2.483		okamiswhitestuffwind		
+17515545038	16	MHA_M1s	m1	ParticleEmitterx16	4x4/OneShot	0.35	1	1.255		Smoke		
+13853560784	16	MHA_M1s	m1	ParticleEmitterx16	4x4/OneShot	0.35	1	1.255		Smoke		
+18717051505	4	MHA_M1s	m1	ParticleEmitterx4	4x4/OneShot	0	5	1.052		Shock1		
+129562322213239	4	MHA_M1s	m1	ParticleEmitterx4	4x4/OneShot	1	1	0.411		BackFlash		
+15602640682	4	MHA_M1s	m1	ParticleEmitterx4		1	0.6	3.764		Wind2		
+118973615874787	4	MHA_M1s	m1	ParticleEmitterx4		0.2	0.265	1.255		keep		
+15347951850	4	MHA_M1s	m1	ParticleEmitterx4	4x4/Loop	1	0.1	1.232		BackFlash		
+10878727624	4	MHA_M1s	m1	ParticleEmitterx4		1	1	0.627		Wave		
+12262387727	8	MHA_M1s	m1	ParticleEmitterx8		0.85	1	0.251		Shadow		
+111308197408263	32	MHA_M1s	m1	Decalx32						Decal		
+105505134853195	4	MHA_M1s	m1	ParticleEmitterx4	2x2/Loop	0	5	0.041		Black		
+14648623863	4	MHA_M1s	m1	ParticleEmitterx4		0.4	15	0.051		Black		
+14459573612	4	MHA_M1s	m1	ParticleEmitterx4	4x4/OneShot	0	0	0.051		flipdash		
+12972434720	4	MHA_M1s	m1	ParticleEmitterx4		-2	1	0.047		black		
+18700621136	4	MHA_M1s	m1	ParticleEmitterx4	4x4/OneShot	-3	15	0.013		WOW		
+119827538140482	8	MHA_M1s	m1	Decalx8						Decal		
+91166737800498	16	MHA_M1s	m1	Decalx16						Decal		
+133032976369428	1	MHA_M1s	m1	ParticleEmitterx1		0.65	1	1.25		SpecDash		
+80627516996563	1	MHA_M1s	m1	ParticleEmitterx1	4x4/Loop	1	0.1	0.6		Dust		
+131050322930897	2	MHA_M1s	m1	ParticleEmitterx2		0	1.43	0.75		linesmokedash		
+131481307924616	1	MHA_M1s	m1	ParticleEmitterx1		0	1	0.7		1		
+73563407879565	1	MHA_M1s	m1	ParticleEmitterx1	4x4/OneShot	0.7	1	0.7		1		
+77300868538014	1	MHA_M1s	m1	ParticleEmitterx1		0.4	0.5	1.521		okamiswhitestuffwind		
+135987954899051	2	MHA_M1s	m1	ParticleEmitterx2		0.4	3	0.32		Wind		
