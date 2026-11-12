@@ -167,11 +167,49 @@ for _, p in ipairs(pending) do
 	local target = byPath[p[3]]
 	if target then pcall(function() p[1][p[2]] = target end) end
 end
+-- emitters whose real parent was a class the dump did not capture (a union, a wedge, a rig part) sit under a
+-- Model or Folder, where they cannot render: give each a stand-in part at the centre of its nearest model's parts
+local standins = 0
+for _, d in ipairs(root:GetDescendants()) do
+	if (d:IsA("ParticleEmitter") or d:IsA("Attachment")) and not (d.Parent:IsA("BasePart") or d.Parent:IsA("Attachment")) then
+		local host = d.Parent
+		local sum, n = Vector3.zero, 0
+		local scope = host
+		while scope and scope ~= holder and n == 0 do
+			for _, q in ipairs(scope:GetDescendants()) do
+				if q:IsA("BasePart") then sum += q.Position; n += 1 end
+			end
+			scope = scope.Parent
+		end
+		local p = Instance.new("Part")
+		p.Name = d.Name .. "_host"
+		p.Anchored, p.CanCollide, p.CanQuery, p.CanTouch = true, false, false, false
+		p.Transparency, p.Size = 1, Vector3.one * 0.5
+		p.CFrame = CFrame.new(n > 0 and sum / n or TARGET)
+		p.Parent = host
+		d.Parent = p
+		standins += 1
+	end
+end
+-- Part roots: attachment offsets can put the particles under the floor; lift the root so the particles' centre
+-- sits at character-root height (attachments follow the root; mesh templates are played at the particles anyway)
+if data.class == "Part" then
+	local sum, n = 0, 0
+	for _, d in ipairs(root:GetDescendants()) do
+		if d:IsA("ParticleEmitter") and d.Parent:IsA("Attachment") then
+			sum += d.Parent.WorldPosition.Y
+			n += 1
+		end
+	end
+	if n > 0 then
+		root.CFrame = root.CFrame + Vector3.new(0, TARGET.Y - sum / n, 0)
+	end
+end
 root.Parent = holder
 local kids = {}
 for _, c in ipairs(root:GetChildren()) do table.insert(kids, c.Name) end
-return string.format("restored Workspace.study_ref.%s: %d instances (%d properties refused); children: %s",
-	data.name, made, skipped, table.concat(kids, ", "))
+return string.format("restored Workspace.study_ref.%s: %d instances (%d properties refused, %d stand-in hosts); children: %s",
+	data.name, made, skipped, standins, table.concat(kids, ", "))
 '''
 
 

@@ -276,11 +276,18 @@ def match(build, ref, build_win=None, ref_win=None, role=None):
     # size: against the role's target when the base comes from another role (context), else against the base
     tgt = role_target(role) if role else None
     if "size_studs_max" in B and (tgt or "size_studs_max" in R):
-        goal = tgt["median"] if tgt else R["size_studs_max"]
-        src = f"role '{role}' median of {tgt['n']} refs ({tgt['lo']:.1f}-{tgt['hi']:.1f})" if tgt else "base"
-        ratio = B["size_studs_max"] / max(goal, 1e-3)
-        row("size", TOL["size"][0] <= ratio <= TOL["size"][1],
-            f"build {B['size_studs_max']:.1f} st ({B['size_chars_max']:.1f} chars) vs {goal:.1f} st from {src}: x{ratio:.2f}")
+        if tgt:
+            # a role spans a range in the references: inside it (with a little margin) passes
+            lo, hi = tgt["lo"] * 0.8, tgt["hi"] * 1.25
+            ok = lo <= B["size_studs_max"] <= hi
+            row("size", ok, f"build {B['size_studs_max']:.1f} st ({B['size_chars_max']:.1f} chars) vs role '{role}' "
+                            f"range {tgt['lo']:.1f}-{tgt['hi']:.1f} st over {tgt['n']} refs" +
+                            ("" if tgt["n"] >= 3 else "  (few refs: also compare to the base by eye)"))
+        else:
+            goal = R["size_studs_max"]
+            ratio = B["size_studs_max"] / max(goal, 1e-3)
+            row("size", TOL["size"][0] <= ratio <= TOL["size"][1],
+                f"build {B['size_studs_max']:.1f} st ({B['size_chars_max']:.1f} chars) vs base {goal:.1f} st: x{ratio:.2f}")
     else:
         lines.append("SKIP  size       no camera info (re-record with the current lab.py)")
     ratio = B["duration"] / max(R["duration"], 1e-3)

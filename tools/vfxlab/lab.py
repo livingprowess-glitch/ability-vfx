@@ -461,6 +461,9 @@ def profile(lab, only=None, camera="side,40", seconds=3.0):
         if not m.get("active"):
             print(r["name"], "nothing measurable (check the path / anchor):", rec)
             continue
+        if (m.get("render_fps") or 0) < 40 or (m.get("duration") or 0) < 0.05:
+            print(r["name"], f"unreliable (render {m.get('render_fps')} fps, {m.get('duration')} s): not kept", rec)
+            continue
         have[r["name"]] = {"name": r["name"], "role": r["role"], "path": r["path"],
                            **{k: m.get(k, "") for k in cols[3:]}}
         save()

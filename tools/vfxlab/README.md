@@ -59,3 +59,11 @@ viewport against ~12 % for the slashes. That is the charge aura burying the slas
 - Studio renders the playtest at ~30 fps in the window, so 60 fps captures show each frame twice.
 - Screen effects (contrast flash, flares, highlights) are not template layers: `groups` records them alone (the
   "shared" run) and removes their pixels from every group frame by frame.
+
+## Style targets status (2026-11-12)
+`catalog/style_targets.tsv` holds 9 references measured in prowess workshop from restored dumps: claw jab / slash 1 /
+slash 2, fire_slash charge / VFX / slash, idfk jump / slam / slash. Not measurable from dumps: the VFX kit and the
+vfx_impact set (Part-rooted: their attachment offsets need the root's original position, which the dump lacks, so
+they play under the floor) and the MHA M1 hits (emitters on rig parts the dump did not capture). Profile those in
+the place that holds `Workspace.study`: add rows to `style_refs.tsv` with `Workspace.study.<...>` paths and run
+`lab.py profile --only <names>`. Roles still without targets: projectile, dash, finisher.

@@ -1,0 +1,10 @@
+name	role	path	duration	size_studs_max	size_studs_med	peak_cov	bright	dark	blown	sat	hue	flicker_events
+claw_jab	light_hit	Workspace.study_ref.claw_ability.Jab	0.783	47.76	23.82	0.064	0.148	0.0	0.0	0.531	276.8	0
+claw_slash1	slash	Workspace.study_ref.claw_ability.Slash1	0.7	18.85	16.07	0.025	0.14	0.0	0.0	0.459	300.4	0
+claw_slash2	slash	Workspace.study_ref.claw_ability.Slash2	0.417	15.41	14.54	0.024	0.265	0.0	0.0	0.509	301.6	0
+fire_charge	charge	Workspace.study_ref.fire_slash.VFX charge	2.333	39.02	25.14	0.108	0.042	0.065	0.0	0.222	359.4	0
+fire_vfx	heavy_impact	Workspace.study_ref.fire_slash.VFX	0.15	12.01	11.93	0.006	0.0	0.0	0.0	0.051	278.8	1
+fire_slash	slash	Workspace.study_ref.fire_slash.slash	1.867	57.34	30.05	0.073	0.172	0.047	0.0	0.416	5.1	0
+idfk_jump	ground	Workspace.study_ref.idfk.Jump	0.933	54.69	42.24	0.305	0.137	0.0	0.0	0.426	226.5	1
+idfk_slam	heavy_impact	Workspace.study_ref.idfk.Slam	0.883	71.45	47.49	0.377	0.132	0.002	0.0	0.466	226.0	0
+idfk_slash	slash	Workspace.study_ref.idfk.Slash	0.267	35.29	31.73	0.108	0.404	0.082	0.0	0.709	356.1	0

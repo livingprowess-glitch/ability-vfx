@@ -70,7 +70,29 @@ end
 -- the anchor: what camera presets frame and what `info` measures depth to. The character by default; a study
 -- effect (any instance path) for reference recordings, so references and builds are framed the same way.
 local anchorCF = nil
+-- where the particles of a subtree spawn: Forge plays mesh templates at the emit point, so this is the effect's
+-- real centre even when its mesh templates are stored somewhere else (the Part-rooted study kits)
+local function emitterCentre(inst)
+	local sum, n = Vector3.zero, 0
+	for _, d in ipairs(inst:GetDescendants()) do
+		if d:IsA("ParticleEmitter") then
+			local p = d.Parent
+			if p:IsA("Attachment") then
+				sum += p.WorldPosition
+				n += 1
+			elseif p:IsA("BasePart") then
+				sum += p.Position
+				n += 1
+			end
+		end
+	end
+	return n > 0 and sum / n or nil
+end
 local function centreOf(inst)
+	local ec = emitterCentre(inst)
+	if ec then
+		return CFrame.new(ec)
+	end
 	if inst:IsA("PVInstance") and not inst:IsA("Folder") then
 		local ok, p = pcall(function()
 			return inst:GetPivot()
@@ -153,12 +175,29 @@ function handlers.camera(name, dist, focus)
 	end
 	return preset(name, dist, focus)
 end
+local homeCF = nil
 function handlers.anchor(path)
+	local r = root()
 	if path == nil or path == "" then
 		anchorCF = nil
+		if homeCF and r then
+			r.CFrame = homeCF
+			r.Anchored = false
+		end
+		homeCF = nil
 		return "anchor character"
 	end
 	anchorCF = centreOf(resolve(path))
+	-- streaming only loads parts near the character: park the character beside the reference, out of shot
+	-- (60 studs off, below the floor line of every preset), until the anchor is reset
+	if r then
+		homeCF = homeCF or r.CFrame
+		r.Anchored = true
+		r.CFrame = CFrame.new(anchorCF.Position + Vector3.new(0, -40, 60))
+		pcall(function()
+			player:RequestStreamAroundAsync(anchorCF.Position, 5)
+		end)
+	end
 	return "anchor " .. path
 end
 -- what the recorder needs to turn pixels into studs: field of view, viewport size, camera and anchor positions
@@ -303,6 +342,7 @@ function handlers.playStudy(path, runtimePath)
 	debris.Parent = workspace
 	local copy = src:Clone()
 	copy.Parent = debris
+	local centre = emitterCentre(copy)
 	flash()
 	for _, d in ipairs(copy:GetDescendants()) do
 		if d:IsA("ParticleEmitter") then
@@ -331,6 +371,11 @@ function handlers.playStudy(path, runtimePath)
 				d:SetAttribute("RotSpeedEnd", math.rad(r1))
 			end
 			d:SetAttribute("VFXLabQuiet", true)
+			-- a template stored away from its particles plays where the particles spawn (Forge plays templates at
+			-- the emit point)
+			if centre and (d:GetPivot().Position - centre).Magnitude > 15 then
+				d:PivotTo(CFrame.new(centre) * d:GetPivot().Rotation)
+			end
 			MeshLayers.play(d, debris, d:GetPivot())
 		end
 	end
