@@ -11,6 +11,10 @@ Read these in full with the Read tool. Do not grep them for a few lines; read th
 section. If the session was compacted or this is a later turn, read them again: earlier reads do not count.
 1. `SKILL.md`
 2. `reference/corrections.md`: every entry. These are the user's own reviews; they outrank everything else.
+2b. `reference/taste/record.md` (the user's blind A/B picks and which way each dimension leans) and
+   `reference/taste/user_verdicts.md` (their verdicts as rejected/accepted frame pairs). Look at the pairs, not only
+   the words. Where `record.md` says the user prefers a variant (bigger, faster, brighter, fewer layers...), push
+   the build that way past the base reference; where they keep the original, match the base on it.
 3. `reference/mesh_first.md`: all sections (property model, rules, recipes, continuity, checklist).
 3b. `reference/particles_stier.md` in full before any particle layer, and the closest `breakdowns/study_*.md`.
 4. The 1-3 closest abilities: `breakdowns/INDEX.md`, then each chosen breakdown in full.
@@ -96,6 +100,13 @@ In the same ledger, write the design before any code:
    - `measure` prints `render_fps`; below 40 the clip is unreliable: re-record before judging anything.
    - Size is judged in studs and character heights (`size_chars_*`), never from how big it looks in a sheet.
    - Show the user the match table with the report.
+   - The match also checks composition at the hit frame (hierarchy: number of bright spots and how much the
+     biggest dominates; value structure; whether dark layers frame the core or sit on it; shape language:
+     elongation, solidity, edge sharpness; rhythm: build-up / hold / fade; restraint: hues). A FAIL there is a
+     taste problem, not a bug: fix it toward the base, or toward the user's leaning in `taste/record.md`.
+6. **Taste loop:** when the user reviews a build, turn each verdict into a pair in `taste/user_verdicts.md` (the
+   rejected frame next to the fixed one, their words under it). For open questions of taste (two credible
+   directions), add them to the A/B page (`tools/vfxlab/taste.py`) instead of guessing.
 
 ## Time budget
 A new hero ability: about 20 minutes to a script the user can run. A revision: about 10. If you are past that,

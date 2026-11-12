@@ -139,10 +139,10 @@ def bring_front(h):
 
 
 def record(lab, name, fire=None, study=None, camera="behind,18", slowmo=1.0, isolate=None, seconds=3.0,
-           every=2, face=None, audition=None):
+           every=2, face=None, audition=None, variant=None):
     out = os.path.join(OUT, name)
     os.makedirs(out, exist_ok=True)
-    for f in glob.glob(os.path.join(out, "frames", "*.png")):
+    for f in glob.glob(os.path.join(out, "frames", "*.png")) + glob.glob(os.path.join(out, "frames", "*.bmp")):
         os.remove(f)
     if face is not None:
         lab.cmd("face", float(face))
@@ -177,30 +177,50 @@ def record(lab, name, fire=None, study=None, camera="behind,18", slowmo=1.0, iso
         time.sleep(0.1)
     time.sleep(0.8)
     if audition:
-        print(lab.cmd("audition", json.dumps(audition)))
+        fired = lab.cmd("audition", json.dumps(audition))
     elif study:
-        print(lab.cmd("playStudy", study))
+        fired = lab.cmd("playStudy", study, "", json.dumps(variant) if variant else "")
     else:
         mod, _, fn = fire.partition(":")
-        print(lab.cmd("fire", mod, fn or "Play"))
+        fired = lab.cmd("fire", mod, fn or "Play")
+    print(fired)
     time.sleep(seconds)
     ff.communicate(b"q", timeout=30)
     lab.cmd("slowmo", 1.0)
     lab.cmd("isolate", "")
     lab.cmd("anchor", "")
-    frames(out)
+    frames(out, tail=seconds + 0.6)
     info = analyse(out, every=every, slowmo=float(slowmo))
     info.update({"fire": fire, "study": study, "camera": camera, "slowmo": slowmo, "isolate": isolate,
-                 "caminfo": caminfo, "audition": audition})
+                 "caminfo": caminfo, "audition": audition, "variant": variant, "fired": str(fired).strip()})
     json.dump(info, open(os.path.join(out, "info.json"), "w"), indent=1)
     return info
 
 
-def frames(out):
+def frame_files(out):
+    """recorded frames, BMP (fast to decode) for new recordings, PNG for older ones"""
+    d = os.path.join(out, "frames")
+    return sorted(glob.glob(os.path.join(d, "*.bmp"))) or sorted(glob.glob(os.path.join(d, "*.png")))
+
+
+def frames(out, tail=None):
+    """extract frames; with `tail` (seconds), only the last `tail` seconds plus 1.2 s before them: the capture
+    starts several seconds before the fire (ffmpeg warm-up), and decoding that pre-roll was most of the cost"""
     d = os.path.join(out, "frames")
     os.makedirs(d, exist_ok=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(out, "clip.mp4"),
-                    os.path.join(d, "%04d.png")], check=True)
+    for f in glob.glob(os.path.join(d, "*.png")) + glob.glob(os.path.join(d, "*.bmp")):
+        os.remove(f)
+    clip = os.path.join(out, "clip.mp4")
+    pre = []
+    if tail:
+        try:
+            dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                                        "default=nw=1:nk=1", clip], capture_output=True, text=True).stdout.strip())
+            pre = ["-ss", f"{max(0.0, dur - tail - 1.2):.3f}"]
+        except ValueError:
+            pre = []
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *pre, "-i", clip, 
+                    os.path.join(d, "%04d.bmp")], check=True)
 
 
 # ---------------------------------------------------------------- analysis
@@ -213,7 +233,9 @@ def _np():
 def load(p, scale=0.5):
     np, Image = _np()
     im = Image.open(p).convert("RGB")
-    if scale != 1:
+    if scale == 0.5:
+        im = im.reduce(2)  # box filter: several times faster than resize and enough for masks and colour stats
+    elif scale != 1:
         im = im.resize((int(im.width * scale), int(im.height * scale)))
     return np.asarray(im).astype(np.int16)
 
@@ -234,7 +256,7 @@ def marker_frame(files):
 
 def analyse(out, every=2, slowmo=1.0, span=None):
     np, Image = _np()
-    files = sorted(glob.glob(os.path.join(out, "frames", "*.png")))
+    files = frame_files(out)
     i0, box, mmask = marker_frame(files)
     if i0 is None:
         raise SystemExit("fire marker not found: is the harness running and the viewport visible?")
@@ -364,7 +386,7 @@ def compare(a, b, every=2):
     infos = [json.load(open(os.path.join(o, "info.json"))) for o in outs]
     seqs = []
     for o, inf in zip(outs, infos):
-        files = sorted(glob.glob(os.path.join(o, "frames", "*.png")))[inf["t0_frame"]:]
+        files = frame_files(o)[inf["t0_frame"]:]
         seqs.append(files)
     n = min(len(s) for s in seqs)
     picks = list(range(0, n, every))[:24]
@@ -443,7 +465,9 @@ def profile(lab, only=None, camera="side,40", seconds=3.0):
     if os.path.exists(path):
         have = {r["name"]: r for r in csv.DictReader(open(path, encoding="utf-8"), delimiter="	")}
     cols = ["name", "role", "path", "duration", "size_studs_max", "size_studs_med", "peak_cov", "bright", "dark",
-            "blown", "sat", "hue", "flicker_events"]
+            "blown", "sat", "hue", "flicker_events", "bright_spots", "bright_dominance", "hit_dark", "hit_mid",
+            "hit_bright", "dark_framing", "dark_on_core", "shapes", "elongation", "solidity", "edge_sharpness",
+            "buildup_share", "hold_s", "fade_share", "hue_count"]
     def save():
         with open(path, "w", encoding="utf-8", newline="") as fh:
             w = csv.DictWriter(fh, cols, delimiter="	")

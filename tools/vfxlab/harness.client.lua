@@ -334,15 +334,175 @@ function handlers.fire(modulePath, fnName)
 end
 -- play any authored effect subtree (e.g. a study effect) once, in place: emitters by EmitCount/EmitDelay and
 -- Start/End mesh models through MeshLayers with Forge attribute names translated.
-function handlers.playStudy(path, runtimePath)
+-- taste variants: one controlled change to an authored effect, so an A/B pick says which way the viewer's taste
+-- leans on one dimension. spec (JSON): scale, speed, bright, sat (factors, 1 = authored), and booleans
+-- noDark (drop dark layers), noMeshes, noResidue (drop long, unlit smoke), restraint (drop the weaker half of the
+-- particle layers). Returns how many instances the change touched (0 = the variant equals the original).
+local function colourValue(cs)
+	local v = 0
+	for _, k in ipairs(cs.Keypoints) do
+		v = math.max(v, k.Value.R, k.Value.G, k.Value.B)
+	end
+	return v
+end
+local function peakSize(e)
+	local p = 0
+	for _, k in ipairs(e.Size.Keypoints) do
+		p = math.max(p, k.Value)
+	end
+	return p
+end
+local function isMeshLayer(d)
+	return d:IsA("Model") and d:FindFirstChild("Start") and d:FindFirstChild("End")
+end
+local function applyVariant(copy, spec)
+	local touched = 0
+	local k = spec.scale or 1
+	local s = spec.speed or 1
+	local b = spec.bright or 1
+	local sat = spec.sat or 1
+	local emitters, meshes = {}, {}
+	for _, d in ipairs(copy:GetDescendants()) do
+		if d:IsA("ParticleEmitter") then
+			table.insert(emitters, d)
+		elseif isMeshLayer(d) then
+			table.insert(meshes, d)
+		end
+	end
+	local function drop(inst)
+		inst:Destroy()
+		touched += 1
+	end
+	if spec.noMeshes then
+		for _, m in ipairs(meshes) do
+			drop(m)
+		end
+		meshes = {}
+	end
+	local kept = {}
+	for _, e in ipairs(emitters) do
+		local dark = e.Brightness <= 0.05 or colourValue(e.Color) < 0.22 or e.LightEmission < -0.5
+		local life = e.Lifetime.Max
+		local residue = life > 0.8 and e.LightEmission < 0.5 and not dark
+		if (spec.noDark and dark) or (spec.noResidue and residue) then
+			drop(e)
+		else
+			table.insert(kept, e)
+		end
+	end
+	if spec.restraint then
+		-- weaker half: smallest (count x peak size x opacity) contribution
+		table.sort(kept, function(a, c)
+			local function score(e)
+				local op = 1 - (e.Transparency.Keypoints[1].Value + e.Transparency.Keypoints[#e.Transparency.Keypoints].Value) / 2
+				return (e:GetAttribute("EmitCount") or 1) * peakSize(e) * math.max(op, 0.05)
+			end
+			return score(a) < score(c)
+		end)
+		local n = math.floor(#kept / 2)
+		for i = 1, n do
+			drop(kept[i])
+		end
+		local rest = {}
+		for i = n + 1, #kept do
+			table.insert(rest, kept[i])
+		end
+		kept = rest
+	end
+	for _, e in ipairs(kept) do
+		if k ~= 1 then
+			local ks = {}
+			for _, p in ipairs(e.Size.Keypoints) do
+				table.insert(ks, NumberSequenceKeypoint.new(p.Time, p.Value * k, p.Envelope * k))
+			end
+			e.Size = NumberSequence.new(ks)
+			e.Speed = NumberRange.new(e.Speed.Min * k, e.Speed.Max * k)
+			e.Acceleration *= k
+			if e.Parent:IsA("Attachment") then
+				e.Parent.Position *= k
+			end
+			touched += 1
+		end
+		if s ~= 1 then
+			e.TimeScale = e.TimeScale * s
+			e:SetAttribute("EmitDelay", (e:GetAttribute("EmitDelay") or 0) / s)
+			touched += 1
+		end
+		if b ~= 1 then
+			e.Brightness = e.Brightness * b
+			touched += 1
+		end
+		if sat ~= 1 then
+			local ks = {}
+			for _, p in ipairs(e.Color.Keypoints) do
+				local c = p.Value
+				local l = 0.299 * c.R + 0.587 * c.G + 0.114 * c.B
+				local function f(x)
+					return math.clamp(l + (x - l) * sat, 0, 1)
+				end
+				table.insert(ks, ColorSequenceKeypoint.new(p.Time, Color3.new(f(c.R), f(c.G), f(c.B))))
+			end
+			e.Color = ColorSequence.new(ks)
+			touched += 1
+		end
+	end
+	for _, m in ipairs(meshes) do
+		local pivot = m:GetPivot()
+		if k ~= 1 then
+			for _, part in ipairs({ m.Start, m.End }) do
+				local rel = pivot:ToObjectSpace(part.CFrame)
+				part.Size *= k
+				part.CFrame = pivot * (rel - rel.Position + rel.Position * k)
+				local sm = part:FindFirstChildOfClass("SpecialMesh")
+				if sm then
+					sm.Scale *= k
+				end
+			end
+			touched += 1
+		end
+		if s ~= 1 then
+			local dur = m:GetAttribute("EffectDuration")
+			if typeof(dur) == "NumberRange" then
+				m:SetAttribute("EffectDuration", NumberRange.new(dur.Min / s, dur.Max / s))
+			elseif type(dur) == "number" then
+				m:SetAttribute("EffectDuration", dur / s)
+			else
+				m:SetAttribute("EffectDuration", 0.5 / s)
+			end
+			m:SetAttribute("EmitDelay", (m:GetAttribute("EmitDelay") or 0) / s)
+			touched += 1
+		end
+		if b ~= 1 or sat ~= 1 then
+			for _, dec in ipairs(m:GetDescendants()) do
+				if dec:IsA("Decal") then
+					local c = dec.Color3
+					local l = 0.299 * c.R + 0.587 * c.G + 0.114 * c.B
+					local function f(x)
+						return math.max(0, (l + (x - l) * sat) * b)
+					end
+					dec.Color3 = Color3.new(f(c.R), f(c.G), f(c.B))
+					touched += 1
+				end
+			end
+		end
+	end
+	return touched
+end
+
+function handlers.playStudy(path, runtimePath, variantJson)
 	local src = resolve(path)
-	local MeshLayers = require(resolve(runtimePath or "ReplicatedStorage.VFXLabRuntime.MeshLayers"))
+	local MeshLayers = require(resolve((runtimePath ~= nil and runtimePath ~= "") and runtimePath
+		or "ReplicatedStorage.VFXLabRuntime.MeshLayers"))
 	local debris = workspace:FindFirstChild("VFXDebris") or Instance.new("Folder")
 	debris.Name = "VFXDebris"
 	debris.Parent = workspace
 	local copy = src:Clone()
 	copy.Parent = debris
 	local centre = emitterCentre(copy)
+	local touched = nil
+	if variantJson and variantJson ~= "" then
+		touched = applyVariant(copy, game:GetService("HttpService"):JSONDecode(variantJson))
+	end
 	flash()
 	for _, d in ipairs(copy:GetDescendants()) do
 		if d:IsA("ParticleEmitter") then
@@ -382,7 +542,7 @@ function handlers.playStudy(path, runtimePath)
 	task.delay(6, function()
 		copy:Destroy()
 	end)
-	return "played " .. path
+	return "played " .. path .. (touched and (" touched=" .. touched) or "")
 end
 
 call.OnInvoke = function(cmd, ...)

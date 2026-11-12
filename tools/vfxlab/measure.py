@@ -24,7 +24,9 @@ def _np():
 def _load(p, scale=0.5):
     np, Image = _np()
     im = Image.open(p).convert("RGB")
-    if scale != 1:
+    if scale == 0.5:
+        im = im.reduce(2)  # box filter: several times faster than resize and enough for masks and colour stats
+    elif scale != 1:
         im = im.resize((int(im.width * scale), int(im.height * scale)))
     return np.asarray(im).astype(np.int16)
 
@@ -47,18 +49,23 @@ def series(name, window=None):
     np, _ = _np()
     d = os.path.join(OUT, name)
     info = json.load(open(os.path.join(d, "info.json")))
-    files = sorted(glob.glob(os.path.join(d, "frames", "*.png")))
+    files = (sorted(glob.glob(os.path.join(d, "frames", "*.bmp"))) or sorted(glob.glob(os.path.join(d, "frames", "*.png"))))
     i0 = info["t0_frame"]
     slowmo = float(info.get("slowmo") or 1.0)
     base = np.median(np.stack([_load(f) for f in files[max(0, i0 - 8):max(1, i0 - 2)]]), axis=0)
     x0, y0, x1, y1 = (v // 2 for v in info["crop"])
     spp, char_h = _studs_per_half_px(info)
     rows = []
-    for k, f in enumerate(files[i0:]):
+    seq = files[i0:]
+    picks = [k for k in range(len(seq)) if not window or window[0] <= k / 60.0 * slowmo <= window[1]]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:  # decoding dominates; PIL releases the GIL while decoding
+        loaded = dict(zip(picks, ex.map(lambda k: _load(seq[k])[y0:y1, x0:x1], picks)))
+    for k, f in enumerate(seq):
         t = k / 60.0 * slowmo
-        if window and not (window[0] <= t <= window[1]):
+        if k not in loaded:
             continue
-        a = _load(f)[y0:y1, x0:x1]
+        a = loaded.pop(k)
         b = base[y0:y1, x0:x1]
         m = np.abs(a - b).sum(axis=2) > 60
         if k < 20:  # the sync markers are not the effect
@@ -97,6 +104,137 @@ def series(name, window=None):
                 r["w_studs"], r["h_studs"] = w * spp, h * spp
         rows.append(r)
     return info, rows, spp, char_h
+
+
+def composition(name, rows, spp):
+    """taste measurements at the hit frame (the frame with the most light) and over the whole effect:
+    hierarchy (separate bright spots, how much the biggest dominates), value structure (dark / mid / bright and
+    whether the dark frames the bright or sits on it), shape language (distinct shapes, how thin, how sharp the
+    edges), rhythm (build-up / hold / fade) and restraint (distinct hues)"""
+    np, _ = _np()
+    from scipy import ndimage as ndi
+    act = [r for r in rows if r["cov"] > 0.004 and "mass" in r]
+    if not act:
+        return {}
+    d = os.path.join(OUT, name)
+    info = json.load(open(os.path.join(d, "info.json")))
+    files = (sorted(glob.glob(os.path.join(d, "frames", "*.bmp"))) or sorted(glob.glob(os.path.join(d, "frames", "*.png"))))
+    i0 = info["t0_frame"]
+    base = np.median(np.stack([_load(f) for f in files[max(0, i0 - 8):max(1, i0 - 2)]]), axis=0)
+    x0, y0, x1, y1 = (v // 2 for v in info["crop"])
+    hit = max(act, key=lambda r: r["mass"])
+    a = _load(hit["file"])[y0:y1, x0:x1].astype(np.float32)
+    b = base[y0:y1, x0:x1].astype(np.float32)
+    m = np.abs(a - b).sum(axis=2) > 60
+    m &= ~((a[:, :, 0] > 170) & (a[:, :, 2] > 170) & (a[:, :, 1] < 110))  # the sync markers are not the effect
+    mx = a.max(axis=2)
+    out = {"t_hit": round(hit["t"], 3)}
+    boxes = [r["box"] for r in act if "box" in r]
+    if boxes:
+        out["union_box"] = [min(q[0] for q in boxes), min(q[1] for q in boxes), max(q[2] for q in boxes),
+                            max(q[3] for q in boxes)]
+    eff = int(m.sum())
+    if eff < 40:
+        return out
+    # hierarchy: bright = the top of the effect's value range (within 12 % of its brightest, and above 200)
+    top = np.percentile(mx[m], 99)
+    bright = m & (mx >= max(200, top * 0.88))
+    lab, n = ndi.label(ndi.binary_opening(bright, iterations=1))
+    sizes = np.bincount(lab.ravel())[1:] if n else np.array([])
+    keep = sizes[sizes >= max(6, eff * 0.002)] if n else sizes
+    out["bright_spots"] = int(len(keep))
+    out["bright_dominance"] = round(float(keep.max() / keep.sum()), 3) if len(keep) else 0.0
+    # value structure at the hit
+    dark = m & (mx < 60)
+    hi = m & (mx > 220)
+    out["hit_dark"] = round(float(dark.sum() / eff), 3)
+    out["hit_bright"] = round(float(hi.sum() / eff), 3)
+    out["hit_mid"] = round(1 - out["hit_dark"] - out["hit_bright"], 3)
+    # dark role: dark pixels in a band around the bright core (framing it) vs on the core's own area
+    core = ndi.binary_fill_holes(ndi.binary_closing(m & (mx > 160), iterations=3))
+    ring = ndi.binary_dilation(core, iterations=max(4, int(0.04 * max(m.shape)))) & ~core
+    if dark.sum() > 20:
+        out["dark_framing"] = round(float((dark & ring).sum() / dark.sum()), 3)
+        out["dark_on_core"] = round(float((dark & core).sum() / dark.sum()), 3)
+    # shape language over the effect mask at the hit
+    # (on the readable shapes: value above 120, so faint haze does not merge everything into one blob)
+    lab2, _n2 = ndi.label(ndi.binary_opening(m & (mx > 120), iterations=1))
+    shapes, thin, solid = 0, [], []
+    for i, sl in enumerate(ndi.find_objects(lab2), start=1):
+        if sl is None:
+            continue
+        comp = lab2[sl] == i
+        area = int(comp.sum())
+        if area < max(10, eff * 0.003):
+            continue
+        shapes += 1
+        ys, xs = np.nonzero(comp)
+        if len(xs) > 5:
+            ev = np.linalg.eigvalsh(np.cov(np.vstack([xs, ys])))
+            thin.append(float(np.sqrt(max(ev[1], 1e-6) / max(ev[0], 1e-6))))
+        solid.append(float(area / comp.size))
+    out["shapes"] = shapes
+    out["elongation"] = round(float(np.median(thin)), 2) if thin else 0.0  # 1 = round blob, 5+ = streak / sliver
+    out["solidity"] = round(float(np.median(solid)), 2) if solid else 0.0  # low = spiky / ragged, high = fat
+    # edge sharpness: luminance gradient across the effect's outline (high = crisp cut shapes, low = soft glow)
+    lum = 0.299 * a[:, :, 0] + 0.587 * a[:, :, 1] + 0.114 * a[:, :, 2]
+    gy, gx = np.gradient(lum)
+    edge = ndi.binary_dilation(m) & ~ndi.binary_erosion(m)
+    out["edge_sharpness"] = round(float(np.hypot(gx, gy)[edge].mean()), 1) if edge.any() else 0.0
+    # rhythm from the light curve
+    mass = np.array([r["mass"] for r in act])
+    t = np.array([r["t"] for r in act])
+    pk = mass.max()
+    hold = t[mass >= 0.8 * pk]
+    t0, t1, tp = t[0], t[-1], t[int(mass.argmax())]
+    total = max(t1 - t0, 1e-3)
+    out["buildup_share"] = round(float((tp - t0) / total), 3)
+    out["hold_s"] = round(float(hold[-1] - hold[0]), 3) if len(hold) else 0.0
+    out["fade_share"] = round(float((t1 - tp) / total), 3)
+    # restraint: distinct hues (30-degree bins holding >= 6 % of the coloured pixels) at the hit
+    px = a[m]
+    R, G, B = px[:, 0], px[:, 1], px[:, 2]
+    mxp, mnp = px.max(axis=1), px.min(axis=1)
+    col = (mxp > 60) & ((mxp - mnp) / np.maximum(mxp, 1) > 0.3)
+    if col.sum() > 20:
+        ang = (np.degrees(np.arctan2(np.sqrt(3) * (G - B), 2 * R - G - B)) + 360) % 360
+        hist = np.bincount((ang[col] // 30).astype(int) % 12, minlength=12) / col.sum()
+        out["hue_count"] = int((hist >= 0.06).sum())
+    else:
+        out["hue_count"] = 0
+    return out
+
+
+COMP_KEYS = ("t_hit", "bright_spots", "bright_dominance", "hit_dark", "hit_mid", "hit_bright", "dark_framing",
+             "dark_on_core", "shapes", "elongation", "solidity", "edge_sharpness", "buildup_share", "hold_s",
+             "fade_share", "hue_count")
+
+
+def composition_checks(B, R, row):
+    if not ("bright_spots" in B and "bright_spots" in R):
+        return
+    row("hierarchy", B["bright_spots"] <= R["bright_spots"] + 1 and B["bright_dominance"] >= R["bright_dominance"] - 0.2,
+        f"build {B['bright_spots']} bright spots, the biggest holds {B['bright_dominance'] * 100:.0f}% of the bright "
+        f"area vs base {R['bright_spots']} / {R['bright_dominance'] * 100:.0f}% (one clear brightest element)")
+    row("value@hit", abs(B["hit_dark"] - R["hit_dark"]) <= 0.15 and abs(B["hit_bright"] - R["hit_bright"]) <= 0.15,
+        f"build dark/mid/bright {B['hit_dark'] * 100:.0f}/{B['hit_mid'] * 100:.0f}/{B['hit_bright'] * 100:.0f}% vs base "
+        f"{R['hit_dark'] * 100:.0f}/{R['hit_mid'] * 100:.0f}/{R['hit_bright'] * 100:.0f}%")
+    if "dark_on_core" in B:
+        base_core = R.get("dark_on_core", 0.0)
+        row("dark role", B["dark_on_core"] <= base_core + 0.2,
+            f"build dark on the bright core {B['dark_on_core'] * 100:.0f}% (framing it {B.get('dark_framing', 0) * 100:.0f}%) "
+            f"vs base {base_core * 100:.0f}% (framing {R.get('dark_framing', 0) * 100:.0f}%)")
+    row("shapes", abs(B["elongation"] - R["elongation"]) <= max(1.0, R["elongation"] * 0.4)
+        and abs(B["solidity"] - R["solidity"]) <= 0.2,
+        f"build {B['shapes']} shapes, elongation {B['elongation']}, solidity {B['solidity']} vs base {R['shapes']}, "
+        f"{R['elongation']}, {R['solidity']} (elongation 1 = round, 5+ = streak; low solidity = spiky)")
+    row("edges", B["edge_sharpness"] >= R["edge_sharpness"] * 0.6,
+        f"build edge sharpness {B['edge_sharpness']} vs base {R['edge_sharpness']} (crisp cut vs soft glow)")
+    row("rhythm", abs(B["buildup_share"] - R["buildup_share"]) <= 0.2 and abs(B["fade_share"] - R["fade_share"]) <= 0.2,
+        f"build build-up/fade {B['buildup_share'] * 100:.0f}/{B['fade_share'] * 100:.0f}% of its life, hold {B['hold_s']} s "
+        f"vs base {R['buildup_share'] * 100:.0f}/{R['fade_share'] * 100:.0f}%, hold {R['hold_s']} s")
+    row("restraint", B.get("hue_count", 0) <= R.get("hue_count", 0) + 1,
+        f"build {B.get('hue_count')} hues at the hit vs base {R.get('hue_count')}")
 
 
 def summarise(rows, spp, char_h):
@@ -234,6 +372,8 @@ def timeline(rows, out_path, title):
 def measure(name, window=None):
     info, rows, spp, char_h = series(name, window)
     s = summarise(rows, spp, char_h)
+    if s.get("active"):
+        s.update(composition(name, rows, spp))
     s["name"] = name
     s["camera"] = info.get("camera")
     s["study"] = info.get("study")
@@ -304,6 +444,9 @@ def match(build, ref, build_win=None, ref_win=None, role=None):
         ratio = B["peak_cov"] / max(R["peak_cov"], 1e-3)
         row("coverage", TOL["cov"][0] <= ratio <= TOL["cov"][1],
             f"build peak {B['peak_cov'] * 100:.0f}% vs base {R['peak_cov'] * 100:.0f}% of the screen: x{ratio:.2f}")
+    B.update(composition(build, brows, bspp))
+    R.update(composition(ref, rrows, rspp))
+    composition_checks(B, R, row)
     if "hue" in B and "hue" in R:
         lines.append(f"INFO  hue        build {B['hue']:.0f} deg vs base {R['hue']:.0f} deg (a recolour is allowed)")
     verdict = "MATCH" if fails == 0 else f"{fails} FAIL"
