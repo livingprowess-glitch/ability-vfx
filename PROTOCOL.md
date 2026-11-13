@@ -32,9 +32,22 @@ Create `_build/<ability>/ledger.md` in the working folder. In it:
 - A "conflicts" list: anywhere two sources disagree, and which one wins (corrections > mesh_first > breakdowns >
   other references > the measured game's statistics).
 
-## Phase 1b: Fork a base, do not assemble (added 2026-11-12, the user's "build off references better")
-The failure this fixes: layers picked one at a time from notes and rules are each fine and never tuned together, so
-the result reads as a stack of parts, safe but generic. Every build, including one-offs and "independent" designs:
+## Phase 1b: Original by default, fork when asked (2026-11-13; fork rule added 2026-11-12)
+**Default: an original design** (user, 2026-11-13: "decent enough stage to create your own original vfx without
+forking the references", after Riptide Lance and Ember Comet). An original build still:
+- designs from the rules with a citation for every value: mesh layers are mesh_first §4 recipes scaled by one k,
+  particle values come from a study emitter or a particles_stier rule, INVENTED values are listed (more than three
+  in a hero ability = designing from habit);
+- tunes the stack as one effect, not a pile of parts: one hue family, one scale factor per beat, a band table, push-pull,
+  and dark layers that frame the core;
+- picks a **role reference** per beat from `catalog/style_refs.tsv` (by role) and runs the Phase 5.5 match against it
+  as a measurement; composition FAILs that come from a deliberate design difference are reported, not flattened;
+- checks the misses seen in the first originals before reporting: dark twins on the core or outliving their bright
+  layer (coverage), point lights washing the floor, texture sizes outside 0.5-2x of the study's use (1b.5 below).
+
+**Fork when the user asks for it** (or for a recreation of a reference). The failure forking fixes: layers picked one
+at a time from notes and rules are each fine and never tuned together, so the result reads as a stack of parts, safe
+but generic. A forked build:
 1. **Pick ONE base reference per beat** (charge / main / impact / travel) from `catalog/style_refs.tsv`, by role
    first, then look. Record it: `lab.py record ref__X --study <path> --camera side,30` (references are restored into
    any place with `tools/vfxlab/restore.py`) and READ its `keyframes.png`. Write the base per beat in the ledger.
@@ -47,7 +60,7 @@ the result reads as a stack of parts, safe but generic. Every build, including o
 4. **Context before numbers** (the Hakai orb was a 13-stud charge-up orb reused as a thrown ball): k comes from the
    role target, not from the base. `catalog/style_targets.tsv` gives the measured size of every reference per
    role; when the base's role differs from the beat's role, scale to the role's median and say so.
-5. **Textures**: a texture you add or swap must be used by the study games within 0.5-2x of your size, or pass
+5. **Textures** (originals and forks): a texture you add or swap must be used by the study games within 0.5-2x of your size, or pass
    `lab.py audition ID --size S` (read the sheet, then `lab.py verdict ID S ok|bad "why"`). `lint` warns on
    unseen sizes and BLOCKs a texture auditioned bad at that size.
 
@@ -124,7 +137,8 @@ could not meet, what you could not verify (e.g. not run in Studio), and the ledg
 - **Blackening a reference's glow sprites to make an effect "dark"**: recolour by hue only; darkness comes from the
   references' own dark layers.
 - **Ending a build with "tell me what to change"**: the match gate and its fixes come first.
-- **Assembling instead of forking**: a beat with no base reference in the ledger, or more than 2 FOREIGN layers.
+- **Assembling instead of designing**: in a fork, a beat with no base reference in the ledger or more than 2 FOREIGN
+  layers; in an original, layers with no citation or more than three INVENTED values in a hero ability.
 - **Reporting without a match**: showing the user a build whose `lab.py match` was not run, or hiding a FAIL.
 - **Recipe numbers out of context**: using a reference's authored size for a different role without checking the
   role target (Hakai orb, 2026-11-12).
