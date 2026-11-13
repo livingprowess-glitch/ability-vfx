@@ -55,6 +55,11 @@ not `Impact` (study emitters are called things like `Impact6122` and would join 
 viewport against ~12 % for the slashes. That is the charge aura burying the slashes, which the user had seen.
 
 ## Known limits
+- `lint` reads used sizes from `catalog/textures.tsv` only, so study-only textures (in `catalog/study_textures.tsv`,
+  e.g. the kit speed line and ground smoke) WARN "never seen moving" even at their exact study size: check their
+  `size` column there before auditioning.
+- Without a playtest (or in a place without `Workspace.study`) nothing can be recorded or matched; say so in the
+  report and verify numerically in Edit (spawned layer sizes, transparencies, cleanup).
 - Recording takes over the screen for ~5 s per clip (window maximised and fronted). Don't type during it.
 - Studio renders the playtest at ~30 fps in the window, so 60 fps captures show each frame twice.
 - Screen effects (contrast flash, flares, highlights) are not template layers: `groups` records them alone (the

@@ -209,6 +209,12 @@ continuous thing, not a series of blinks.
    mesh near the camera. At least 16 frames per second of life, or use a static decal with RotSpeed instead.
 7. **Charges spin up, impacts spin down:** a charge swirl's RotSpeed rises (6 → 18) as the charge builds; impact
    and residue spin decays (5 → 0.3, 15 → 0).
+8. **Held movement states (sprint, run auras) fork the [Da] ConstantVFX rig, not a one-shot dash** (2026-11-13,
+   sprint build): mesh stamps re-emitted at Rate 5-7 with a fade-in, world-anchored, spacing = speed. Re-emitting the
+   0.06 s speed-line sprites with the stamps leaves 0.3 alive (blinking): keep them on the one-shot kick-off only.
+   Count the stamp's real size first: 8501563708 is 37.79 x 50 x 50 native, so the [Da] DASH scale (0.578, 0.482,
+   0.482) is a 24-stud dome; a state held most of the time gets a whole-set scale (0.6 was used) and fainter decal.
+   Dark twins of streaks stay co-located (speed 0): a twin thrown back at 150 studs/s flies into the player's camera.
 
 ## 7. Runtime
 `runtime/MeshLayers.lua` plays this model: one RenderStepped loop; CFrame and Part.Size and SpecialMesh.Scale/Offset

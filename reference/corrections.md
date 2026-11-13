@@ -151,3 +151,21 @@ fit", "the slash ring stretched beyond its intended use".
   cutout, and a texture id that is not an image id never loads.
 - **Rule:** mesh_first §2 "Textured lead meshes": SurfaceAppearance flipbook (one SA per frame in `SAFrames`,
   AlphaMode Transparency, Color tint), stepped by MeshLayers; only frames with real alpha; verify in Play.
+
+## 2026-11-13 · Nenxiety fists M1 hit / hit slash · "HIT EFFECTS ... I DONT NEED SWING EFFECTS LIKE M1 COMBO"; "DONT USE A REFERENCE FOR ANY OF THESE MAKE THEM ORIGINAL"; "do you know how hit effects are supposed to be done? check blunt and slash particle_effects"
+- **What happened:** for an "M1 hit effect" the builder restored the MHA M1 combo package as the fork base. That package is
+  a swing (lunge domes crossing the body, speedline rig, swing air), not the impact on the victim. After the redirect the
+  next build was original but still hero-scale: decal domes, a 14-16 stud Neon shock band, a residue swirl, a target
+  highlight and a camera shake on every M1.
+- **Causes:** (1) the base was picked by role label ("light_hit / M1") instead of by what the brief asked to show (the
+  victim's impact); (2) the project already had hit effects (`storage.particle_effects.blunt` / `slash`) defining the
+  format and scale, and they were not read before designing; (3) mesh_first's hero-hit habits were applied to a hit
+  that the game renders as a small particle burst.
+- **Rules from now on:**
+  - "Hit effect" = the impact on the target at the contact point. Never fork a swing / combo package for it.
+  - Before designing any effect for a project, list the project's existing effects of the same kind (its particle
+    template folder) and read one: match its format (container, attachments, how it is emitted) and its scale
+    (sizes, lifetimes, whether it uses meshes or camera work). The project's existing format outranks the house style.
+  - When the user says to make it original, the Phase 1b fork is waived: design from the rules and cite them.
+  - Hit effects in a combo get no camera shake or highlight from the effect module unless the project's hit effects
+    already do that; the combat system owns those.
