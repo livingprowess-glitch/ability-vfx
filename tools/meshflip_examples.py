@@ -71,10 +71,11 @@ for name, src in pairs({ MeshLayers = MESHLAYERS_SOURCE, Emit = EMIT_SOURCE, Exa
 end
 local T = Instance.new("Folder") T.Name = "Templates" T.Parent = root
 
--- one textured flipbook mesh layer: Neon MeshPart ([Da] implode: Neon + SurfaceAppearance), DoubleSided, Start/End
--- poses, and on Start a SAFrames folder with one SurfaceAppearance per frame (ColorMap = frame, AlphaMode
--- Transparency, Color = the authored hue). Sizes in studs = native x the authored scale.
-local function flipLayer(name, meshId, color, s)
+-- one glowing flipbook mesh layer (the [MF]/[W] DecalMesh way): invisible Part + SpecialMesh (FileMesh) + ONE decal
+-- face carrying the frame. The decal's empty alpha is see-through (the shape is cut out of the mesh) and its Color3
+-- takes HDR values (SurfaceAppearance.Color clamps at 1, tested 2026-11-13), so the mesh glows like the other VFX.
+-- Flipbook = the 16 frame ids stepped across the life; DecalColorKeys = HDR hot -> cool ramp (never one flat colour).
+local function flipLayer(name, meshId, ramp, s)
 	local base = AssetService:CreateMeshPartAsync("rbxassetid://" .. meshId)
 	local native = base.MeshSize
 	local m = Instance.new("Model") m.Name = name
@@ -83,49 +84,40 @@ local function flipLayer(name, meshId, color, s)
 	rootPart.Parent = m m.PrimaryPart = rootPart
 	local layer = Instance.new("Model") layer.Name = name .. "Layer"
 	for _, which in ipairs({ "Start", "End" }) do
-		local p = base:Clone()
+		local p = Instance.new("Part")
 		p.Name = which
 		p.Anchored, p.CanCollide, p.CanQuery, p.CanTouch, p.CastShadow = true, false, false, false, false
-		p.Material = Enum.Material.Neon
-		p.Color = color
-		pcall(function() p.DoubleSided = true end)
+		p.Transparency = 1
 		local sc = which == "Start" and s.scale0 or s.scale1
 		p.Size = Vector3.new(native.X * sc.X, native.Y * sc.Y, native.Z * sc.Z)
 		p.CFrame = which == "Start" and s.cf0 or s.cf1
-		p.Transparency = 1
-		if which == "Start" then
-			local folder = Instance.new("Folder") folder.Name = "SAFrames"
-			for i, id in ipairs(WATER) do
-				local sa = Instance.new("SurfaceAppearance")
-				sa.Name = tostring(i)
-				sa.ColorMap = "rbxassetid://" .. id
-				sa.AlphaMode = Enum.AlphaMode.Transparency
-				pcall(function() sa.Color = color end)
-				sa.Parent = folder
-			end
-			folder.Parent = p
-		end
+		local sm = Instance.new("SpecialMesh") sm.MeshType = Enum.MeshType.FileMesh
+		sm.MeshId = "rbxassetid://" .. meshId sm.Scale = sc sm.Parent = p
+		local d = Instance.new("Decal") d.Face = Enum.NormalId.Top d.Texture = "rbxassetid://" .. WATER[1]
+		d.Transparency = 1 d.Parent = p
 		p.Parent = layer
 	end
 	layer:SetAttribute("MeshLayer", true)
 	layer:SetAttribute("EffectDuration", NumberRange.new(0.5, 0.6)) -- [W] ater: 0.5-0.6 s
 	layer:SetAttribute("TransparencyKeys", "0:1,0.12:0,1:0.97") -- [W] ater: 1 -> 0 -> 0.97
 	layer:SetAttribute("MaxInitRot", Vector3.new(0, 360, 0)) -- [W] ater: RotY random
-	layer:SetAttribute("RotSpeedStart", 5) -- [W] ater: RotSpeed up to 287 deg/s = 5 rad/s
+	layer:SetAttribute("RotSpeedStart", 5) -- [W] ater: up to 287 deg/s = 5 rad/s
 	layer:SetAttribute("RotSpeedEnd", 1.5)
+	layer:SetAttribute("Flipbook", table.concat(WATER, " "))
+	layer:SetAttribute("DecalColorKeys", ramp)
 	layer.Parent = m
 	m.Parent = T
 	return native
 end
 local out = {}
 -- [W] VFX1 ater2: cone 117825344749393, #2C76FF, XZ scale 0.15-0.23 -> 0.3-0.65 (here 0.2 -> 0.5; Y kept proportional)
-local n1 = flipLayer("Cone", 117825344749393, Color3.fromHex("2C76FF"), { scale0 = Vector3.new(0.2, 0.2, 0.2),
+local n1 = flipLayer("Cone", 117825344749393, "0:2,4,10;0.3:0.35,0.47,10;1:0.17,0.46,1", { scale0 = Vector3.new(0.2, 0.2, 0.2),
 	scale1 = Vector3.new(0.5, 0.5, 0.5), cf0 = CFrame.new(0, 1, 0), cf1 = CFrame.new(0, 3, 0) })
 -- [W] VFX1 ater3: twist 128408217404396, #2A6AC4, same scale band
-local n2 = flipLayer("Twist", 128408217404396, Color3.fromHex("2A6AC4"), { scale0 = Vector3.new(0.15, 0.15, 0.15),
+local n2 = flipLayer("Twist", 128408217404396, "0:1.5,3,8;0.35:0.33,0.42,7;1:0.16,0.42,0.77", { scale0 = Vector3.new(0.15, 0.15, 0.15),
 	scale1 = Vector3.new(0.35, 0.35, 0.35), cf0 = CFrame.new(0, 4, 0), cf1 = CFrame.new(0, 7, 0) })
 -- [W] VFX2 ater: mesh 119075613348711, #2C76FF
-local n3 = flipLayer("Sheet", 119075613348711, Color3.fromHex("2C76FF"), { scale0 = Vector3.new(0.2, 0.2, 0.2),
+local n3 = flipLayer("Sheet", 119075613348711, "0:2,4,10;0.3:0.35,0.47,10;1:0.17,0.46,1", { scale0 = Vector3.new(0.2, 0.2, 0.2),
 	scale1 = Vector3.new(0.5, 0.5, 0.5), cf0 = CFrame.new(0, 1, 0), cf1 = CFrame.new(0, 3, 0) })
 root.Parent = ReplicatedStorage
 local test = Instance.new("LocalScript") test.Name = "FlipbookExamplesTest" test.Source = TEST_SOURCE

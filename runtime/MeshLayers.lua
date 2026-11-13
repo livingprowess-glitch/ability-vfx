@@ -15,6 +15,9 @@
 --   Start > Folder "SAFrames" > SurfaceAppearance "1".."N"   textured-mesh flipbook: each frame is a SurfaceAppearance
 --                                        (ColorMap = frame, AlphaMode Transparency, Color = tint); the runtime parents
 --                                        the current frame to the mesh. FlipTime overrides the life; FlipLoop loops.
+--                                        (SurfaceAppearance.Color clamps at 1: no glow. For a glowing flipbook mesh use
+--                                        decals: Flipbook + an HDR DecalColorKeys ramp.)
+--   DecalColorKeys "t:r,g,b;t:r,g,b"     decal Color3 over the life, values above 1 = HDR glow (hot -> cool)
 -- Decals: if the Start part has Decals, they carry the transparency and the part stays invisible.
 local RunService = game:GetService("RunService")
 local TweenService = game:GetService("TweenService")
@@ -91,6 +94,7 @@ local function labDelay(seconds, fn)
 	task.delay(seconds / timeScale(), fn)
 end
 
+local sampleColor
 local function step(dt)
 	dt = dt * timeScale()
 	clock = clock + dt
@@ -138,6 +142,13 @@ local function step(dt)
 			else
 				L.part.Transparency = t
 			end
+			if L.colorKeys then
+				-- HDR colour over life (decal Color3 accepts > 1; SurfaceAppearance.Color clamps at 1): hot -> cool
+				local c = sampleColor(L.colorKeys, a)
+				for _, d in ipairs(L.decals) do
+					d.Color3 = c
+				end
+			end
 			if L.frames then
 				local n = #L.frames
 				local f = math.min(math.floor(math.clamp(age / L.flipTime, 0, 0.9999) * n) + 1, n)
@@ -177,6 +188,38 @@ local function step(dt)
 		connection:Disconnect()
 		connection = nil
 	end
+end
+
+-- "t:r,g,b;t:r,g,b" -> sorted keys; values may exceed 1 (HDR)
+local function parseColorKeys(text)
+	if not text or text == "" then
+		return nil
+	end
+	local keys = {}
+	for item in string.gmatch(text, "[^;]+") do
+		local t, r, g, b = string.match(item, "^%s*([%d%.]+)%s*:%s*([%d%.]+)%s*,%s*([%d%.]+)%s*,%s*([%d%.]+)")
+		if t then
+			table.insert(keys, { tonumber(t), Color3.new(tonumber(r), tonumber(g), tonumber(b)) })
+		end
+	end
+	table.sort(keys, function(x, y)
+		return x[1] < y[1]
+	end)
+	return #keys > 0 and keys or nil
+end
+function sampleColor(keys, a)
+	if a <= keys[1][1] then
+		return keys[1][2]
+	end
+	for i = 2, #keys do
+		if a <= keys[i][1] then
+			local k0, k1 = keys[i - 1], keys[i]
+			local u = (a - k0[1]) / math.max(k1[1] - k0[1], 1e-6)
+			local c0, c1 = k0[2], k1[2]
+			return Color3.new(c0.R + (c1.R - c0.R) * u, c0.G + (c1.G - c0.G) * u, c0.B + (c1.B - c0.B) * u)
+		end
+	end
+	return keys[#keys][2]
 end
 
 local function randomRotation(maxInit)
@@ -264,6 +307,7 @@ local function spawnOne(layer, parent, origin)
 		hold = attr(layer, "Hold", 0), sink = attr(layer, "Sink", 0),
 		frames = frames, flipTime = attr(layer, "FlipTime", duration), frame = 0,
 		saFrames = saFrames, saFolder = saFolder, saFrame = nil, saLoop = attr(layer, "FlipLoop", false),
+		colorKeys = (#decals > 0) and parseColorKeys(attr(layer, "DecalColorKeys", "")) or nil,
 	}
 	part.CFrame = L.cf0
 	local t0 = L.keys[1][2]
@@ -288,7 +332,7 @@ local KNOWN = {
 	SizeEase = true, ScaleEase = true, TransparencyKeys = true, TransparencyEase = true, RotSpeedStart = true,
 	RotSpeedEnd = true, RotSpeedEase = true, RotAxis = true, MaxInitRot = true, SpreadAngle = true, Hold = true,
 	VFXLabQuiet = true,
-	Sink = true, Flipbook = true, FlipTime = true, FlipLoop = true,
+	Sink = true, Flipbook = true, FlipTime = true, FlipLoop = true, DecalColorKeys = true,
 }
 local warned = setmetatable({}, { __mode = "k" }) -- keyed by layer instance
 local function checkAttributes(layer)

@@ -80,6 +80,22 @@ flipbook, not left as plain Neon:
 - Use frame ids as image ids; a decal asset id fails to load as a ColorMap and the mesh renders solid.
 - Proven: `_build/meshflip` examples (2026-11-13), the [W] VFX1 ater2 cone 117825344749393, ater3 twist
   128408217404396, VFX2 ater 119075613348711, each with the water flipbook, recorded in Play at 60 fps.
+- **A SurfaceAppearance cannot glow.** `SurfaceAppearance.Color` clamps every channel at 1 (tested 2026-11-13: set
+  (0.52, 1.39, 3), read back (0.52, 1, 1); 21.78 reads back 1, 1, 1; no bloom). Use the SA path only for flipbook
+  meshes that should read as matte, unlit matter.
+
+**Glowing flipbook meshes: HDR decal + colour ramp (the user's rule, 2026-11-13).** A flipbook mesh glows at the same
+rate as the particles around it, and its colour is never flat across its life:
+- Invisible Part (Transparency 1) + `SpecialMesh` (FileMesh) + ONE `Decal` carrying the frame. The decal's empty
+  alpha is see-through, so the shape is still cut out of the mesh, and `Decal.Color3` takes HDR values (read back 10).
+- `Flipbook` attribute = the frame ids (space separated), stepped across the life by `runtime/MeshLayers.lua`.
+- `DecalColorKeys` attribute = an HDR hot -> cool ramp, `"t:r,g,b;t:r,g,b"`, sampled every frame (values above 1 are
+  kept). Use the repo scale: one channel overdriven to about 10 gives a saturated glow without white-out; a hot
+  start (all channels lifted, e.g. `2,4,10`) and a cool end near 1 ("core cools", as the [MHA] 39 -> 1 cores). Water
+  example: `0:2,4,10;0.3:0.35,0.47,10;1:0.17,0.46,1`.
+- `TransparencyKeys` still drive the fade on the decal.
+- Proven: the same three `_build/meshflip` examples rebuilt this way, recorded in Play at 58 fps: each emission
+  flashes cyan-white, cools to deep blue, cutout intact.
 
 **Mesh 8501563708 is a band/ring with its axis on X**, not a dome. The references turn its parts `(0, 180, −90)` so
 mesh-X is world-up and `Scale.X` is the band height, and use negative scales [Ar]. It appears 52 times in arrow and
