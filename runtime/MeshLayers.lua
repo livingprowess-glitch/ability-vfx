@@ -12,6 +12,9 @@
 --   TransparencyKeys default "0:0,1:1"    (a missing start is 0, fully visible); unknown attributes are warned once
 --   Hold / Sink                           keep the end pose Hold seconds, then sink Sink studs while fading out
 --   Flipbook "id id id ..."              decal frames stepped across the life (FlipTime overrides)
+--   Start > Folder "SAFrames" > SurfaceAppearance "1".."N"   textured-mesh flipbook: each frame is a SurfaceAppearance
+--                                        (ColorMap = frame, AlphaMode Transparency, Color = tint); the runtime parents
+--                                        the current frame to the mesh. FlipTime overrides the life; FlipLoop loops.
 -- Decals: if the Start part has Decals, they carry the transparency and the part stays invisible.
 local RunService = game:GetService("RunService")
 local TweenService = game:GetService("TweenService")
@@ -145,6 +148,21 @@ local function step(dt)
 					end
 				end
 			end
+			if L.saFrames then
+				-- SurfaceAppearance flipbook: ColorMap cannot be set by game scripts, so each frame is its own
+				-- SurfaceAppearance (AlphaMode Transparency cuts the texture's empty alpha out of the mesh); the
+				-- current one is parented to the mesh, the others wait in the SAFrames folder
+				local n = #L.saFrames
+				local f = L.saLoop and (math.floor(age / L.flipTime * n) % n + 1)
+					or math.min(math.floor(math.clamp(age / L.flipTime, 0, 0.9999) * n) + 1, n)
+				if f ~= L.saFrame then
+					if L.saFrame then
+						L.saFrames[L.saFrame].Parent = L.saFolder
+					end
+					L.saFrame = f
+					L.saFrames[f].Parent = L.part
+				end
+			end
 			if a >= 1 then
 				if L.hold > 0 then
 					L.holding = true
@@ -208,6 +226,23 @@ local function spawnOne(layer, parent, origin)
 	if flip ~= "" and #decals > 0 then
 		frames = string.split(flip, " ")
 	end
+	-- SurfaceAppearance flipbook frames (Start part > Folder "SAFrames" > SurfaceAppearance "1".."N")
+	local saFolder = part:FindFirstChild("SAFrames")
+	local saFrames = nil
+	if saFolder then
+		saFrames = saFolder:GetChildren()
+		table.sort(saFrames, function(a, b)
+			return (tonumber(a.Name) or 0) < (tonumber(b.Name) or 0)
+		end)
+		for _, sa in ipairs(part:GetChildren()) do
+			if sa:IsA("SurfaceAppearance") then
+				sa.Parent = saFolder -- only the stepped frame is ever on the mesh
+			end
+		end
+		if #saFrames == 0 then
+			saFrames = nil
+		end
+	end
 	local L = {
 		part = part, mesh = mesh, decals = decals,
 		cf0 = place(s.CFrame), cf1 = place(e.CFrame),
@@ -228,6 +263,7 @@ local function spawnOne(layer, parent, origin)
 		axis = AXES[attr(layer, "RotAxis", "Y")] or Vector3.yAxis, angle = 0,
 		hold = attr(layer, "Hold", 0), sink = attr(layer, "Sink", 0),
 		frames = frames, flipTime = attr(layer, "FlipTime", duration), frame = 0,
+		saFrames = saFrames, saFolder = saFolder, saFrame = nil, saLoop = attr(layer, "FlipLoop", false),
 	}
 	part.CFrame = L.cf0
 	local t0 = L.keys[1][2]
@@ -252,7 +288,7 @@ local KNOWN = {
 	SizeEase = true, ScaleEase = true, TransparencyKeys = true, TransparencyEase = true, RotSpeedStart = true,
 	RotSpeedEnd = true, RotSpeedEase = true, RotAxis = true, MaxInitRot = true, SpreadAngle = true, Hold = true,
 	VFXLabQuiet = true,
-	Sink = true, Flipbook = true, FlipTime = true,
+	Sink = true, Flipbook = true, FlipTime = true, FlipLoop = true,
 }
 local warned = setmetatable({}, { __mode = "k" }) -- keyed by layer instance
 local function checkAttributes(layer)

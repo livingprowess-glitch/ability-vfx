@@ -142,3 +142,12 @@ fit", "the slash ring stretched beyond its intended use".
   - A mesh that leads the effect is textured (decal + HDR or TextureID) and still sits behind particles that carry
     the value; an untextured Neon mesh is only ever a faint silhouette or a <= 0.2 s hot layer.
   - Never end a build by asking the user what to change: run `lab.py match`, fix the FAILs, report the table.
+
+## Mesh texturing (2026-11-13): "the mesh has to be textured with a flipbook"
+- **User:** "When you are making VFX where the mesh is at the forefront or is meant to assist the particles without
+  serving as background, the mesh has to be textured with a flipbook effect", using a SurfaceAppearance with
+  AlphaMode Transparency so the transparent parts of the texture are cut out of the mesh.
+- **Cause of the earlier solid violet cone:** an untested texture path; plain Neon or a TextureID on Neon shows no
+  cutout, and a texture id that is not an image id never loads.
+- **Rule:** mesh_first §2 "Textured lead meshes": SurfaceAppearance flipbook (one SA per frame in `SAFrames`,
+  AlphaMode Transparency, Color tint), stepped by MeshLayers; only frames with real alpha; verify in Play.

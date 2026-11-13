@@ -65,6 +65,22 @@ Only the decal's transparency animates [SS][Ar][Da][St][SVP].
 - Alternatives: `SurfaceAppearance` AlphaMode Transparency with a Color on a MeshPart [Da]; a painted prop's own
   `TextureID` [Sp lotus].
 
+**Textured lead meshes: SurfaceAppearance flipbook (the user's rule, 2026-11-13).** Any mesh at the forefront of an
+effect, or one that assists the particles instead of sitting behind them as faint background, is textured with a
+flipbook, not left as plain Neon:
+- MeshPart (Neon, DoubleSided, as the [Da] implode) + `SurfaceAppearance` with `ColorMap` = the frame,
+  **`AlphaMode = Transparency`** (the texture's empty alpha is cut out of the mesh, so the mesh shows only the
+  painted shape), `Color` = the hue (the frames are grey/white).
+- Flipbook: game scripts cannot set `ColorMap`, so each frame is its own SurfaceAppearance under a `SAFrames` folder
+  on the Start part (named 1..N); `runtime/MeshLayers.lua` parents the current frame to the mesh and steps across
+  the life (`FlipTime`, `FlipLoop`). Part transparency still drives the fade.
+- Frames must have real alpha. Check every frame first: the [W] water set (16 frames: splash grows, tears, breaks
+  into droplets) cuts out cleanly; the [MF] beam set is painted black-and-white with no alpha and stays a solid tube
+  as a SurfaceAppearance (it works only as an HDR decal).
+- Use frame ids as image ids; a decal asset id fails to load as a ColorMap and the mesh renders solid.
+- Proven: `_build/meshflip` examples (2026-11-13), the [W] VFX1 ater2 cone 117825344749393, ater3 twist
+  128408217404396, VFX2 ater 119075613348711, each with the water flipbook, recorded in Play at 60 fps.
+
 **Mesh 8501563708 is a band/ring with its axis on X**, not a dome. The references turn its parts `(0, 180, −90)` so
 mesh-X is world-up and `Scale.X` is the band height, and use negative scales [Ar]. It appears 52 times in arrow and
 in every decal-on-mesh effect, driven only by scale and decal colour.
